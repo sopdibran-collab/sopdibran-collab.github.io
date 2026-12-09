@@ -1307,18 +1307,6 @@ def svc_section(tone, section_id, title, inner, lead="", narrow=True, heading_id
 </section>"""
 
 
-def norms_bar():
-    """Bandeau normes — toutes les pages marketing."""
-    return """<section class="norms-bar site-norms" aria-label="Cadre normatif">
-  <div class="container norms-bar-inner">
-    <ul class="norms-tags">
-      <li>Professionnels qualifiés</li>
-      <li>Assurance RC</li>
-    </ul>
-  </div>
-</section>"""
-
-
 def google_reviews_stats():
     """Note et nombre d'avis Google réels (GOOGLE_REVIEWS) — pas de chiffres inventés."""
     n = len(GOOGLE_REVIEWS)
@@ -1798,7 +1786,6 @@ def service_page(slug, name, title, desc, h1, intro, problems, interventions, cl
 {urgence_html}
 {"".join(sections)}
 {trust_strip()}
-{norms_bar()}
 {cta_band()}"""
     service_schema = {
         "@type": "Service",
@@ -2126,7 +2113,7 @@ def build_home():
     <div class="about-copy">
       <span class="label label--brand">À propos</span>
       <h2 class="section-title" id="about-title">Un interlocuteur, du devis à la mise en service.</h2>
-      <p>Étude, installation et suivi avec devis clairs et respect des normes suisses (SIA, SUVA, AEAI).</p>
+      <p>Étude, installation et suivi avec devis clairs et selon les normes SIA et les directives AEAI applicables.</p>
       <p>Siège à <a href="/romont/">{ADDRESS_FULL}</a> — équipe mobile en Suisse romande.</p>
       <p class="about-copy-links">
         <a href="/a-propos/" class="text-link">Présentation</a>
@@ -2201,7 +2188,6 @@ def build_prestations():
     {faq_html(faq)}
   </div>
 </section>
-{norms_bar()}
 {cta_band()}"""
     crumbs = [("Accueil", "/"), ("Prestations", "/prestations/")]
     presta_title = PAGE_TITLES["prestations"]
@@ -2371,7 +2357,6 @@ def build_about():
   </div>
 </section>
 {trust_strip()}
-{norms_bar()}
 {cta_band()}"""
     crumbs = [("Accueil", "/"), ("À propos", "/a-propos/")]
     about_title = PAGE_TITLES["a-propos"]
@@ -2459,7 +2444,6 @@ def build_contact():
   </div>
 </section>
 {trust_strip()}
-{norms_bar()}
 {cta_band()}"""
     crumbs = [("Accueil", "/"), ("Contact", "/contact/")]
     contact_title = PAGE_TITLES["contact"]
@@ -2634,7 +2618,7 @@ def _premium_equip_visual(gallery_imgs):
     return """<aside class="svc-equip__panel" aria-label="Cadre suisse">
   <p class="svc-equip__panel-label">Cadre suisse</p>
   <ul class="svc-equip__panel-list"><li>SIA</li><li>suva</li><li>AEAI</li></ul>
-  <p class="svc-equip__panel-note">Professionnels qualifiés · Assurance RC</p>
+  <p class="svc-equip__panel-note">Professionnels qualifiés</p>
 </aside>"""
 
 
@@ -2849,7 +2833,6 @@ def write_premium_service_page(cfg):
   </div>
 </section>
 
-{norms_bar()}
 {cta_band(cfg.get("cta_title", "Besoin d'un devis ou d'un dépannage ?"), cfg.get("cta_text", "Décrivez-nous votre besoin. Nous vous répondrons dans les meilleurs délais."))}
 """
 
@@ -4366,7 +4349,6 @@ def build_realisations():
 {duo_san_spr}
 <p class="gallery-legal-note container"><a href="{IMAGE_LICENSE_URL}">Droits et utilisation des images</a> · {IMAGE_COPYRIGHT_NOTICE}</p>
 {trust_strip()}
-{norms_bar()}
 {cta_band()}"""
     crumbs = [("Accueil", "/"), ("Réalisations", "/realisations/")]
     title = PAGE_TITLES.get("realisations", f"Réalisations CVCS, sprinkler et sanitaire | {COMPANY_NAME}")
