@@ -1311,13 +1311,7 @@ def norms_bar():
     """Bandeau normes — toutes les pages marketing."""
     return """<section class="norms-bar site-norms" aria-label="Cadre normatif">
   <div class="container norms-bar-inner">
-    <div class="norms-logos">
-      <span>SIA</span>
-      <span>suva</span>
-      <span>AEAI</span>
-    </div>
     <ul class="norms-tags">
-      <li>Certifié / Conformité</li>
       <li>Professionnels qualifiés</li>
       <li>Assurance RC</li>
     </ul>
