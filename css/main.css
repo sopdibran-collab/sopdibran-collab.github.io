@@ -4033,59 +4033,6 @@ a.about-contact-row:hover .about-contact-row__v { color: var(--c-logo); }
   .equipe-grid { grid-template-columns: 1fr; }
 }
 
-/* Norms / certifications bar */
-.norms-bar {
-  background: #fff;
-  border-top: 1px solid var(--c-border2);
-  border-bottom: 1px solid var(--c-border2);
-  padding: 22px 0;
-}
-.norms-bar-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-.norms-logos {
-  display: flex;
-  gap: 28px;
-  align-items: center;
-}
-.norms-logos span {
-  font-family: var(--font-display);
-  font-weight: 800;
-  letter-spacing: .08em;
-  color: var(--c-sage);
-  font-size: 18px;
-  text-transform: lowercase;
-}
-.norms-logos span:first-child { text-transform: uppercase; }
-.norms-tags {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px 22px;
-  margin: 0;
-  padding: 0;
-  font-size: 13px;
-  color: var(--c-muted);
-}
-.norms-tags li {
-  position: relative;
-  padding-left: 14px;
-}
-.norms-tags li::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 6px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--c-sage);
-}
-
 @media (max-width: 1100px) {
   .about-split-grid { grid-template-columns: 1fr; }
 
@@ -4240,9 +4187,8 @@ a.about-contact-row:hover .about-contact-row__v { color: var(--c-logo); }
 .rule { background: var(--c-logo); }
 /* .text-link : style défini dans le design system (filet cyan + chevron) */
 
-/* Trust + norms on all pages */
-.site-trust,
-.site-norms { display: block; }
+/* Trust bar on all pages */
+.site-trust { display: block; }
 
 /* CTA band: navy primary + cyan outline secondary */
 .cta-band {
@@ -4637,10 +4583,6 @@ header .header-cta .btn-primary {
     min-width: 200px;
     max-width: 240px;
   }
-
-  .norms-bar {
-    padding: 20px 0;
-  }
 }
 
 @media (max-width: 480px) {
@@ -4673,7 +4615,6 @@ header .header-cta .btn-primary {
   .trust-bar-grid,
   .real-tiles,
   .cantons-grid,
-  .norms-bar-inner,
   .magnetic-carousel,
   .magnetic-carousel__track {
     min-width: 0;
@@ -4825,22 +4766,6 @@ header .header-cta .btn-primary {
     flex: 0 0 auto;
     scroll-snap-align: start;
     white-space: nowrap;
-  }
-
-  /* Normes / labels */
-  .norms-bar-inner {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    gap: 16px;
-    max-width: 100%;
-    scrollbar-width: none;
-    padding-bottom: 4px;
-  }
-  .norms-bar-inner::-webkit-scrollbar { display: none; }
-  .norms-logos,
-  .norms-tags {
-    flex: 0 0 auto;
   }
 
   /* Carrousel magnétique : rester dans le viewport */
@@ -6233,7 +6158,6 @@ body.cookie-pending .mobile-quick-bar--sticky { display: none !important; }
 .site-footer__legal a:hover { color: #fff; text-decoration: underline; }
 .site-footer__credit a:hover { color: #fff; text-decoration: underline; }
 .site-footer a:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-.norms-logos > span { color: var(--c-muted); }
 .urgence-band__label { color: #a51d1d; }
 .contact-google-link .cm-value,
 .hub-card .link-arrow,
