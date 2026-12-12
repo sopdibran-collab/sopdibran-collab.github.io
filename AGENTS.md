@@ -12,3 +12,12 @@ This repository is a **static marketing website** for Sopjani-tech Sàrl (HVAC c
 - **No lint/test tooling exists.** Closest to a build/lint check is `python3 -m py_compile build_site.py` plus running the generator.
 - **Contact form:** local-only. `FORM_ENDPOINT` is empty in `build_site.py`, so submitting the contact form shows a local confirmation message ("Merci pour votre message…") and does not send anything. Set `FORM_ENDPOINT` (e.g. a Formspree URL) and regenerate to enable real submissions.
 - **Deployment:** GitHub Pages (`CNAME` → `sopjanitech.ch`); generated files are committed directly.
+
+## Règle éditoriale
+
+Le site parle comme un patron d'entreprise de CVCS et de montage sprinkler en Suisse romande : chauffage, ventilation, climatisation, sanitaire, pose de réseaux sprinkler, chantiers neufs et rénovations. Français sobre, direct, factuel. Pas de page par commune.
+
+- Ne jamais inventer, compléter ou réécrire une phrase lorsque le texte final est fourni dans un prompt. Coller ce texte tel quel.
+- Interdiction absolue des clichés IA : « Un seul interlocuteur du début à la fin », « accompagnement sur mesure », « savoir-faire reconnu », « solutions adaptées à vos besoins », « excellence », « valoriser vos espaces », tournures « pas seulement X, mais aussi Y », tirets cadratins abusifs, cartes toutes calibrées sur la même longueur.
+- Aucun fait inventé sur l'entreprise : pas d'années, de chiffres, de marques, de certifications ou de logos SIA, AEAI ou SUVA qui ne sont pas prouvés dans le repo. Si un bloc n'a pas de fait vérifié, le raccourcir. Ne pas meubler.
+- Ne pas modifier le design, les URLs, ni les balises techniques SEO (`<title>`, meta description, canonical, JSON-LD, sitemap) pour reformuler. Corriger uniquement le texte visible quand il est manifestement au ton IA.

@@ -229,12 +229,12 @@ PAGE_TITLES = {
 }
 
 SERVICES = [
-    ("chauffage", "Chauffage", "Conception, installation et dépannage de systèmes de chauffage."),
-    ("ventilation", "Ventilation", "Conception, installation et équilibrage de systèmes de ventilation."),
-    ("climatisation", "Climatisation", "Étude et installation de systèmes de climatisation."),
-    ("sanitaire", "Sanitaire", "Installations sanitaires, dépannage et rénovations en Suisse romande."),
-    ("depannage-sav", "Dépannage SAV", "Maintenance et dépannage de vos installations CVCS."),
-    ("sprinkler-protection-incendie", "Sprinkler / protection incendie", "Réseaux sprinkler en sous-traitance spécialisée."),
+    ("chauffage", "Chauffage", "Chaudières, pompes à chaleur, réseaux, radiateurs et plancher chauffant. Neuf ou rénovation."),
+    ("ventilation", "Ventilation", "Gaines, monoblocs, équilibrage des débits."),
+    ("climatisation", "Climatisation", "Split, multi-split et pompes à chaleur air-air."),
+    ("sanitaire", "Sanitaire", "Conduites, robinetterie, chauffe-eau. Aussi les fuites et les bouchons."),
+    ("depannage-sav", "Dépannage SAV", "Panne de chauffage, de ventilation, de clim ou de sanitaire. Tous les jours, de 7h à 17h."),
+    ("sprinkler-protection-incendie", "Sprinkler / protection incendie", "Pose de réseaux en sous-traitance, d'après les plans du mandant."),
 ]
 
 # Icônes SVG identiques sur desktop, mobile et pages prestations (Lucide, stroke linéaire).
@@ -461,25 +461,22 @@ WEBSITE_SCHEMA = {
 }
 
 QUI_SOMMES_NOUS_HTML = f"""
-<p>{COMPANY_NAME} est une entreprise active dans les domaines du chauffage, de la ventilation, de la climatisation, du sanitaire, du dépannage SAV et du sprinkler / protection incendie en Suisse romande. Notre siège se trouve à {ADDRESS_FULL}, dans le canton de Fribourg.</p>
-<p>Nous accompagnons nos clients avec une approche simple : comprendre le besoin, proposer une solution adaptée et intervenir avec sérieux selon la nature de la demande.</p>
-<p>Nous intervenons principalement à Genève, dans le canton de Vaud, à Lausanne, à Nyon, ainsi qu'en Valais et à Fribourg. Pour d'autres secteurs en Suisse romande, la possibilité d'intervention peut être étudiée selon le projet.</p>
-<p>Notre activité couvre différents besoins techniques, qu'il s'agisse d'installation, de maintenance ou de dépannage. Nous accordons une attention particulière à la clarté des échanges, à la réactivité et à l'adaptation aux contraintes du terrain.</p>
+<p>{COMPANY_NAME} pose, entretient et dépanne le chauffage, la ventilation, la climatisation et le sanitaire en Suisse romande. Nous posons aussi des réseaux sprinkler, en sous-traitance. Siège : {ADDRESS_FULL}.</p>
+<p>Chantiers neufs et rénovations. Pas d'agence dans les autres cantons : on part de Romont. Pour une commune, appelez.</p>
 <div class="cert-block" style="margin:28px 0;">
   <div class="cert-title">Nos engagements</div>
   <ul class="bullet-list">
-    <li>Devis gratuit et sans engagement</li>
-    <li>Un interlocuteur unique, du premier contact à la fin des travaux</li>
-    <li>Échanges clairs sur la nature et le coût des travaux avant intervention</li>
-    <li>Société à responsabilité limitée inscrite au registre du commerce suisse (UID {COMPANY_UID}, vérifiable sur <a href="https://www.zefix.ch" target="_blank" rel="noopener noreferrer">Zefix</a>)</li>
+    <li>Devis gratuit, sans engagement</li>
+    <li>Le prix et les travaux sont dits avant l'intervention, sauf panne qui ne peut pas attendre</li>
+    <li>Sàrl inscrite au registre du commerce (UID {COMPANY_UID}, <a href="https://www.zefix.ch" target="_blank" rel="noopener noreferrer">Zefix</a>)</li>
   </ul>
   <p style="margin-top:20px;"><a href="{GOOGLE_BUSINESS_URL}" class="text-link track-google" target="_blank" rel="noopener noreferrer">Fiche Google et avis</a></p>
 </div>
-<p>Vous avez une demande en {CVCS_PROSE} ou en dépannage SAV ? <a href="/contact/">Contactez-nous</a> pour échanger sur votre besoin et vérifier la disponibilité d'intervention dans votre zone.</p>
+<p>Demande en {CVCS_PROSE}, en dépannage ou en sprinkler : <a href="/contact/">écrivez</a> ou appelez le {PHONE_DISP}.</p>
 """
 
-HOME_ABOUT_TEASER = """
-<p>Entreprise technique en Suisse romande, nous réalisons installations, maintenance et dépannage CVCS pour bâtiments résidentiels, tertiaires et industriels.</p>
+HOME_ABOUT_TEASER = f"""
+<p>{COMPANY_NAME} pose, entretient et dépanne le CVCS en Suisse romande, et pose des réseaux sprinkler en sous-traitance. Siège à Romont.</p>
 <p><a href="/a-propos/" class="text-link">Présentation</a></p>
 """
 
@@ -491,7 +488,7 @@ def hero_side_panel():
   <div class="panel-body">
     <div class="panel-item">
       <div>
-        <div class="pi-name">Siège — {ADDRESS_LOCALITY}</div>
+        <div class="pi-name">Siège, {ADDRESS_LOCALITY}</div>
         <p class="pi-desc">{ADDRESS_FULL}</p>
       </div>
     </div>
@@ -515,16 +512,16 @@ def hero_side_panel():
 def geo_presence_block(compact=False):
     zones = "".join(f'<a class="zone-pill" href="/{z}/">{n}</a>' for z, n, _ in ZONES)
     lead = (
-        f"Basés à {ADDRESS_FULL}, nous intervenons en Suisse romande pour l'installation, la maintenance et le dépannage CVCS."
+        f"Siège à {ADDRESS_FULL}. Pose, entretien et dépannage CVCS, plus la pose de réseaux sprinkler. Neuf et rénovation."
         if not compact else
-        f"Entreprise CVCS basée à {ADDRESS_LOCALITY}, active en Suisse romande."
+        f"Siège à {ADDRESS_LOCALITY}. Interventions en Suisse romande."
     )
     return f"""<section class="geo-presence content-section{' alt' if not compact else ''}" aria-labelledby="geo-title">
   <div class="container">
     <span class="label">Proximité</span>
     <div class="rule"></div>
-    <h2 class="section-title" id="geo-title">Une entreprise CVCS près de vous en Suisse romande</h2>
-    <p class="section-lead">{lead} Contactez-nous pour vérifier la disponibilité dans votre commune.</p>
+    <h2 class="section-title" id="geo-title">Interventions en Suisse romande</h2>
+    <p class="section-lead">{lead} Appelez avec la commune.</p>
     <div class="zone-links">{zones}</div>
     <p style="margin-top:16px;"><a href="/contact/" class="text-link">Devis ou dépannage</a></p>
   </div>
@@ -538,7 +535,7 @@ def urgence_band():
       {service_icon("depannage-sav", "urgence")}
       <div>
         <p class="urgence-band__label">Dépannage urgent</p>
-        <p class="urgence-band__text">Panne de {CVCS_PROSE} ? Contactez-nous pour évaluer la situation et la disponibilité d'intervention.</p>
+        <p class="urgence-band__text">Panne de {CVCS_PROSE} ? Appelez, dites la commune et ce qui est à l'arrêt.</p>
       </div>
     </div>
     <div class="urgence-band__actions">
@@ -586,7 +583,7 @@ def chauffagiste_local_block():
     )
     pills = "".join(f'<a class="zone-pill" href="{href}">{label}</a>' for label, href in links)
     return f"""<h3>Chauffagiste près de chez vous</h3>
-<p>Vous cherchez un chauffagiste à Nyon, Lausanne, Genève, Romont ou ailleurs en Suisse romande ? Nous intervenons pour l'installation, l'entretien et le dépannage — pompes à chaleur, chaudières et réseaux de chauffage.</p>
+<p>Chauffagiste à Nyon, Lausanne, Genève, Romont, et ailleurs en Suisse romande pour la pose, l'entretien et le dépannage : pompes à chaleur, chaudières, réseaux.</p>
 <div class="zone-links">{pills}</div>
 <p style="margin-top:16px;"><a href="/climatisation/" class="text-link">Climatisation (Nyon, Lausanne, Genève)</a></p>"""
 
@@ -646,7 +643,7 @@ CASE_STUDIES = [
         "location": "Suisse romande",
         "service": "Ventilation",
         "href": "/ventilation/",
-        "summary": "Pose de gaines en acier galvanisé sur chantier tertiaire.",
+        "summary": "Pose de gaines en acier galvanisé.",
         "image": "ventilation-conduit-galvanise-chantier.jpg",
     },
     {
@@ -701,7 +698,7 @@ def case_card_html(case, *, heading="h3"):
     href = case["href"]
     return f"""<article class="case-card">
   <a class="case-card__media" href="/realisations/#cas-chantiers" tabindex="-1">
-    {responsive_img(f"/assets/realisations/{img}", f"{title} — {svc}, {loc}", 640, 480, sizes=CARD_SIZES)}
+    {responsive_img(f"/assets/realisations/{img}", f"{title}, {svc}, {loc}", 640, 480, sizes=CARD_SIZES)}
   </a>
   <div class="case-card__body">
     <p class="case-card__meta"><span>{svc}</span> · <span>{loc}</span></p>
@@ -803,7 +800,7 @@ def magnetic_carousel_html(images, service_name):
         )
     return (
         f'<div class="magnetic-carousel" role="group" '
-        f'aria-label="Galerie réalisations — {service_name}">'
+        f'aria-label="Galerie réalisations : {service_name}">'
         f'<div class="magnetic-carousel__track">{"".join(bars)}</div>'
         f'<div class="magnetic-carousel__backdrop" hidden aria-hidden="true"></div>'
         f"</div>"
@@ -1007,7 +1004,7 @@ def header(*, show_seat=True):
     </div>"""
     if show_seat:
         topbar_left = (
-            f'Société basée à <a href="/romont/">{ADDRESS_LOCALITY}</a> — Interventions en Suisse romande'
+            f'Société basée à <a href="/romont/">{ADDRESS_LOCALITY}</a>. Interventions en Suisse romande'
         )
     else:
         topbar_left = "Interventions en Suisse romande"
@@ -1144,7 +1141,7 @@ def footer():
       <a href="/" class="footer-logo-wrap">
         <img class="logo-img logo-img--responsive" src="{LOGO_FOOTER}" alt="{COMPANY_NAME}" width="120" height="36" loading="lazy" decoding="async">
       </a>
-      <p class="site-footer__tagline">{CVCS_GROUP} · Dépannage SAV · Suisse romande</p>
+      <p class="site-footer__tagline">{CVCS_GROUP} · Sprinkler · Suisse romande</p>
     </div>
     <div class="site-footer__rows">
       <div class="site-footer__row">
@@ -1558,7 +1555,9 @@ def page_hero(label, h1, sub, *, icon_html="", primary_href="/contact/", primary
 </section>"""
 
 
-def cta_band(title="Besoin d'un devis ou d'un dépannage ?", text="Contactez-nous pour décrire votre besoin. Nous vous répondrons dans les meilleurs délais.", *, phone_first=False):
+def cta_band(title="Besoin d'un devis ou d'un dépannage ?", text="", *, phone_first=False):
+    if not text:
+        text = f"Dites la commune, le bâtiment et les travaux, ou la panne. Horaires : {HOURS}."
     if phone_first:
         buttons = f"""<a href="tel:{PHONE}" class="btn btn-urgence track-phone">Appeler · {PHONE_DISP}</a>
     <a href="/contact/#contact-form" class="btn btn-brand btn-brand--on-dark track-devis">Demander un devis</a>"""
@@ -1805,21 +1804,21 @@ def zone_action_paths(place):
     paths = [
         (
             "Climatisation",
-            "Étude, pose et entretien — split, multi-split, PAC air-air.",
+            "Split, multi-split, PAC air-air.",
             "/climatisation/",
             "Voir",
             "",
         ),
         (
             "Chauffage",
-            "Installation, entretien et dépannage — chaudières et pompes à chaleur.",
+            "Chaudière ou pompe à chaleur : pose, entretien, panne.",
             "/chauffage/",
             "Voir",
             "",
         ),
         (
             "Dépannage",
-            "Panne en cours ? Appelez pour une intervention rapide.",
+            "Panne en cours.",
             f"tel:{PHONE}",
             "Appeler",
             "zone-action--urgent",
@@ -1920,7 +1919,7 @@ def zone_page(slug, name, region, title, desc, h1, local_text, faq, svc_slugs, r
     # Hors /romont/, le corps et le bandeau ne citent pas la ville du siège.
     show_seat = slug == "romont"
     seat_note = (
-        f"Siège à <strong>{ADDRESS_FULL}</strong> — équipe mobile. "
+        f"Siège à <strong>{ADDRESS_FULL}</strong>. "
         if show_seat
         else ""
     )
@@ -1932,18 +1931,18 @@ def zone_page(slug, name, region, title, desc, h1, local_text, faq, svc_slugs, r
     <h2 class="section-title" id="local-title">{local_heading or f"Interventions dans {region}"}</h2>
     {local_text}
     {zone_proof_quote()}
-    <p class="geo-local-note">{seat_note}{COMPANY_NAME} intervient dans toute la Suisse romande, y compris {place}. <a href="tel:{PHONE}" class="track-phone">Appelez le {PHONE_DISP}</a> pour discuter de votre projet.</p>
+    <p class="geo-local-note">{seat_note}{COMPANY_NAME} part de Romont et se déplace en Suisse romande, y compris {place}. <a href="tel:{PHONE}" class="track-phone">Appelez le {PHONE_DISP}</a> avec la commune et les travaux.</p>
   </div>
 </section>
 {zone_regional_project_block(ZONE_REGIONAL_PROJECTS.get(slug))}
 {zone_action_paths(place)}
 <section class="faq content-section alt" aria-labelledby="faq-title">
   <div class="container">
-    {faq_section_head(f"FAQ — {name}")}
+    {faq_section_head(f"FAQ {name}")}
     {faq_html(faq_trim)}
   </div>
 </section>
-{cta_band(f"Un projet {place} ?", f"Appelez le {PHONE_DISP} ou décrivez votre besoin par WhatsApp / formulaire.", phone_first=True)}"""
+{cta_band(f"Un chantier {place} ?", f"Appelez le {PHONE_DISP}. Dites la commune, le bâtiment et s'il s'agit d'une pose, d'un entretien ou d'une panne.", phone_first=True)}"""
     graph = base_graph(title, desc, SITE + url, crumbs, faq_trim)
     write_page([slug, "index.html"], page_shell(title, desc, SITE + url, graph, body, crumbs, show_seat=show_seat))
 
@@ -1963,21 +1962,21 @@ def path_strip_html():
     paths = [
         (
             "Installation",
-            "Étude, pose et mise en service de vos systèmes CVCS.",
+            "Neuf ou rénovation.",
             "/contact/#contact-form",
             "Demander un devis",
             "path-card--install",
         ),
         (
             "Maintenance",
-            "Entretien préventif pour fiabilité et conformité.",
+            "Entretien des installations déjà en place, sur rendez-vous.",
             "/contact/#contact-form",
             "Planifier un entretien",
             "path-card--maint",
         ),
         (
             "Dépannage",
-            "Intervention rapide en cas de panne — appelez-nous.",
+            "Panne en cours.",
             f"tel:{PHONE}",
             f"Appeler · {PHONE_DISP}",
             "path-card--urgent",
@@ -1992,11 +1991,11 @@ def path_strip_html():
             f'<span class="path-card__lead">{lead}</span>'
             f'<span class="path-card__cta">{cta} →</span></a>'
         )
-    return f"""<section class="path-strip" aria-label="Comment pouvons-nous vous aider ?">
+    return f"""<section class="path-strip" aria-label="Pose, entretien ou dépannage">
   <div class="container">
     <div class="path-strip__head">
-      <h2 class="section-title">Installation · Maintenance · Dépannage</h2>
-      <p class="section-lead">Choisissez votre besoin — on vous oriente immédiatement.</p>
+      <h2 class="section-title">Installation, entretien, dépannage</h2>
+      <p class="section-lead">Pose, entretien ou panne.</p>
     </div>
     <div class="path-grid">{"".join(cards)}</div>
     <p class="path-strip__more"><a href="/prestations/" class="text-link">Toutes les prestations</a></p>
@@ -2029,7 +2028,7 @@ def smart_contact_form_html():
       <option value="Climatisation">Climatisation</option>
       <option value="Sanitaire">Sanitaire</option>
       <option value="Dépannage">Dépannage</option>
-      <option value="Sprinkler / protection incendie (sous-traitance)">Sprinkler — sous-traitance</option>
+      <option value="Sprinkler / protection incendie (sous-traitance)">Sprinkler, sous-traitance</option>
     </select>
   </div>
   <div class="form-field">
@@ -2043,8 +2042,8 @@ def smart_contact_form_html():
   <fieldset class="form-urgency">
     <legend class="form-urgency__legend">Urgence <span class="form-optional">(optionnel)</span></legend>
     <div class="form-choice-grid form-choice-grid--2" role="radiogroup" aria-label="Urgence">
-      <label class="form-choice form-choice--urgent"><input type="radio" name="urgency" value="Urgent"><span>Oui — panne en cours</span></label>
-      <label class="form-choice"><input type="radio" name="urgency" value="Non urgent"><span>Non — devis / planification</span></label>
+      <label class="form-choice form-choice--urgent"><input type="radio" name="urgency" value="Urgent"><span>Oui, panne en cours</span></label>
+      <label class="form-choice"><input type="radio" name="urgency" value="Non urgent"><span>Non, devis ou planification</span></label>
     </div>
     <div class="form-urgent-cta" data-urgent-cta hidden>
       <p>Pour une panne en cours, appelez-nous directement :</p>
@@ -2072,14 +2071,14 @@ def build_home():
     body = f"""
 <section class="hero hero--photo" aria-labelledby="hero-h1">
   <div class="hero-media">
-    {responsive_img("/assets/heroes/home.png", "Centrale sprinkler installée par Sopjani-tech Sàrl — chantier réel en Suisse romande", 1672, 941, sizes=HERO_SIZES, loading="eager", fetchpriority="high")}
+    {responsive_img("/assets/heroes/home.png", "Centrale sprinkler installée par Sopjani-tech Sàrl, chantier en Suisse romande", 1672, 941, sizes=HERO_SIZES, loading="eager", fetchpriority="high")}
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="container hero-inner">
     <div class="hero-content">
       <p class="hero-eyebrow">Suisse romande</p>
       <h1 id="hero-h1">Chauffage, ventilation, climatisation et sanitaire en Suisse romande</h1>
-      <p class="hero-sub">Projets CVCS de l'étude à la réalisation — villas, immeubles et appels d'offres en Suisse romande.</p>
+      <p class="hero-sub">Chantiers neufs et rénovations. Chauffage, ventilation, climatisation, sanitaire, et pose de réseaux sprinkler.</p>
       <div class="hero-ctas">
         <a href="/contact/#contact-form" class="btn btn-brand btn-brand--on-dark track-devis">Demander un devis</a>
         <a href="tel:{PHONE}" class="btn btn-urgence track-phone">Dépannage urgent</a>
@@ -2087,7 +2086,7 @@ def build_home():
       <ul class="hero-trust">
         <li>Devis gratuit</li>
         <li><a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">{google_reviews_proof_label()}</a></li>
-        <li>Normes suisses</li>
+        <li>Neuf et rénovation</li>
       </ul>
     </div>
   </div>
@@ -2112,9 +2111,9 @@ def build_home():
   <div class="container about-split-grid">
     <div class="about-copy">
       <span class="label label--brand">À propos</span>
-      <h2 class="section-title" id="about-title">Un interlocuteur, du devis à la mise en service.</h2>
-      <p>Étude, installation et suivi avec devis clairs et selon les normes SIA et les directives AEAI applicables.</p>
-      <p>Siège à <a href="/romont/">{ADDRESS_FULL}</a> — équipe mobile en Suisse romande.</p>
+      <h2 class="section-title" id="about-title">Pose, entretien et dépannage.</h2>
+      <p>Chauffage, ventilation, climatisation, sanitaire, et réseaux sprinkler en sous-traitance. Devis gratuit, sans engagement.</p>
+      <p>Siège à <a href="/romont/">{ADDRESS_FULL}</a>. Interventions en Suisse romande.</p>
       <p class="about-copy-links">
         <a href="/a-propos/" class="text-link">Présentation</a>
         <a href="/contact/#contact-form" class="text-link track-devis">Demander un devis</a>
@@ -2149,7 +2148,7 @@ def build_home():
 def build_prestations():
     faq = [
         ("Quelles prestations CVCS proposez-vous ?", f"{CVCS_GROUP}, ainsi que dépannage SAV et sprinkler en sous-traitance."),
-        ("Comment choisir la bonne prestation ?", "Chaque page prestation détaille les problématiques traitées et les interventions courantes. En cas de doute, décrivez votre bâtiment et votre besoin via notre page contact : nous vous orienterons vers la prestation adaptée."),
+        ("Comment choisir la bonne prestation ?", "Dites le bâtiment et les travaux, ou la panne. On vous dit ce qu'on fait. Les pages détaillent le chauffage, la ventilation, la clim, le sanitaire, le dépannage et le sprinkler."),
         ("Intervenez-vous en Suisse romande ?", f"Oui, principalement à Genève, Vaud, Lausanne, Nyon, Valais et Fribourg. Siège à {ADDRESS_LOCALITY}."),
     ]
     # Alternance white ↔ muted : CVCS (blanc) → SAV/sprinkler (.alt) → FAQ (blanc) → normes → CTA
@@ -2163,7 +2162,7 @@ def build_prestations():
     hero = page_hero(
         "Prestations",
         f"Nos prestations en {CVCS_PROSE}",
-        "Sopjani-tech Sàrl conçoit, installe, entretient et dépanne vos installations techniques en Suisse romande.",
+        "Chauffage, ventilation, climatisation, sanitaire, dépannage, et pose de réseaux sprinkler. Neuf et rénovation.",
         image=hero_image_for("prestations"),
     )
     body = f"""
@@ -2198,9 +2197,9 @@ def build_prestations():
 
 def build_zones_hub():
     faq = [
-        ("Dans quelles zones intervenez-vous ?", "Genève, Vaud, Lausanne, Nyon, Valais et Fribourg, ainsi que d'autres secteurs en Suisse romande selon le projet."),
-        ("Comment savoir si vous intervenez chez moi ?", f"Contactez-nous avec votre commune. Nous sommes basés à {ADDRESS_LOCALITY} et nous déplaçons selon la nature des travaux."),
-        ("Avez-vous une agence dans chaque canton ?", f"Non. Nos interventions sont assurées par une équipe mobile depuis notre <a href=\"/romont/\">siège à {ADDRESS_LOCALITY}</a>."),
+        ("Dans quelles zones intervenez-vous ?", "Genève, Vaud, Lausanne, Nyon, Valais, Fribourg, Neuchâtel. Pour une autre commune de Suisse romande, appelez."),
+        ("Comment savoir si vous intervenez chez moi ?", f"Appelez avec la commune. On part de {ADDRESS_LOCALITY}."),
+        ("Avez-vous une agence dans chaque canton ?", f"Non. On part du <a href=\"/romont/\">siège à {ADDRESS_LOCALITY}</a>."),
     ]
     def _zone_hub_blurb(z, r):
         place = ZONE_PLACE.get(z, f"à {r}")
@@ -2214,7 +2213,7 @@ def build_zones_hub():
     hero = page_hero(
         "Géographie",
         "Nos zones d'intervention en Suisse romande",
-        f"Choisissez votre secteur — ou appelez le {PHONE_DISP} pour vérifier la disponibilité.",
+        f"Choisissez un canton, ou appelez le {PHONE_DISP} avec votre commune.",
         primary_href=f"tel:{PHONE}",
         primary_label=f"Appeler · {PHONE_DISP}",
         primary_class="btn-urgence track-phone",
@@ -2228,7 +2227,7 @@ def build_zones_hub():
 {mobile_quick_bar(sticky=True)}
 <section class="content-section zone-hub">
   <div class="container">
-    <p class="section-lead zone-hub__lead">Basés à {ADDRESS_LOCALITY}, équipe mobile en Suisse romande — pas d'agences locales dans chaque canton.</p>
+    <p class="section-lead zone-hub__lead">Siège à {ADDRESS_LOCALITY}. Pas d'agence dans les autres cantons.</p>
     <div class="hub-grid">{cards}</div>
   </div>
 </section>
@@ -2238,7 +2237,7 @@ def build_zones_hub():
     {faq_html(faq)}
   </div>
 </section>
-{cta_band("Votre commune n'est pas listée ?", f"Appelez le {PHONE_DISP} pour vérifier la faisabilité d'une intervention.", phone_first=True)}"""
+{cta_band("Votre commune n'est pas listée ?", f"Appelez le {PHONE_DISP}. On dit si on se déplace.", phone_first=True)}"""
     crumbs = [("Accueil", "/"), ("Zones d'intervention", "/zones-intervention/")]
     zones_title = PAGE_TITLES["zones-intervention"]
     zones_desc = META_DESCRIPTIONS["zones-intervention"]
@@ -2255,7 +2254,7 @@ def build_about():
     hero = page_hero(
         "Entreprise",
         f"À propos de {COMPANY_NAME}",
-        f"Entreprise technique spécialisée en {CVCS_ALL_PROSE} en Suisse romande.",
+        f"Chauffage, ventilation, climatisation, sanitaire et pose de réseaux sprinkler. Siège à Romont. Chantiers neufs et rénovations en Suisse romande.",
         image=hero_image_for("a-propos"),
         subject_right=True,
     )
@@ -2270,9 +2269,8 @@ def build_about():
         <span class="label">Entreprise</span>
         <div class="rule"></div>
         <h2 class="section-title" id="about-who">Qui sommes-nous</h2>
-        <p class="about-lead">En charge des projets CVCS (chauffage, ventilation, climatisation et sanitaire) de l'étude à la réalisation — pour les bâtiments résidentiels, tertiaires et techniques en Suisse romande.</p>
-        <p>Basés à <a href="/romont/"><strong>{ADDRESS_FULL}</strong></a>, nous couvrons le {CVCS_PROSE}, le dépannage SAV et le sprinkler / protection incendie. Approche simple : comprendre le besoin, proposer une solution adaptée, intervenir avec sérieux.</p>
-        <p>Nous privilégions la clarté des échanges, la réactivité et l'adaptation aux contraintes du terrain — installation, maintenance ou dépannage.</p>
+        <p class="about-lead">On pose, on entretient et on dépanne le chauffage, la ventilation, la climatisation et le sanitaire. On pose aussi des réseaux sprinkler, en sous-traitance, d'après les plans du mandant.</p>
+        <p>Siège à <a href="/romont/"><strong>{ADDRESS_FULL}</strong></a>. Pas d'agence ailleurs : on se déplace depuis Romont, pour du neuf et de la rénovation.</p>
         <div class="about-zones">
           <p class="about-zones-label">Zones prioritaires</p>
           <div class="zone-links">{zone_pills}</div>
@@ -2305,12 +2303,12 @@ def build_about():
   <div class="container">
     <span class="label">Méthode</span>
     <div class="rule"></div>
-    <h2 class="section-title" id="method-title">Comment nous menons vos projets</h2>
-    <p class="section-lead">De l'étude à la mise en service, nous assurons le pilotage technique du chantier — sans diluer les responsabilités.</p>
+    <h2 class="section-title" id="method-title">Sur un chantier</h2>
+    <p class="section-lead">Appel, visite si besoin, devis, pose.</p>
     <ul class="check-list about-check">
-      <li>Gestion technique des chantiers, de la conception à la réception</li>
-      <li>Coordination des intervenants CVCS et des autres corps de métier</li>
-      <li>Suivi de la qualité d'exécution et des coûts tout au long du projet</li>
+      <li>On regarde le bâtiment et ce qui est déjà en place avant de chiffrer.</li>
+      <li>Devis écrit avant les travaux. Si la panne ne peut pas attendre, on le dit au téléphone.</li>
+      <li>Pose, mise en service. L'entretien se décide après, s'il est utile.</li>
     </ul>
   </div>
 </section>
@@ -2321,12 +2319,11 @@ def build_about():
       <div class="rule"></div>
       <h2 class="section-title" id="engagements-title">Ce que vous pouvez attendre</h2>
     </header>
-    <p class="section-lead about-engagements-lead">Des échanges nets, un interlocuteur unique et une entreprise enregistrée en Suisse.</p>
+    <p class="section-lead about-engagements-lead">Devis gratuit. Société inscrite au registre du commerce.</p>
     <ul class="check-list about-check">
-      <li>Devis gratuit et sans engagement</li>
-      <li>Un interlocuteur unique, du premier contact à la fin des travaux</li>
-      <li>Échanges clairs sur la nature et le coût avant intervention</li>
-      <li>Sàrl inscrite au registre du commerce (UID {COMPANY_UID} · <a href="https://www.zefix.ch" target="_blank" rel="noopener noreferrer">Zefix</a>)</li>
+      <li>Devis gratuit, sans engagement.</li>
+      <li>Le prix et les travaux sont dits avant l'intervention, sauf urgence.</li>
+      <li>Sàrl, UID {COMPANY_UID}, vérifiable sur <a href="https://www.zefix.ch" target="_blank" rel="noopener noreferrer">Zefix</a>.</li>
     </ul>
     <p class="about-google"><a href="{GOOGLE_BUSINESS_URL}" class="text-link track-google" target="_blank" rel="noopener noreferrer">Fiche Google et avis</a></p>
   </div>
@@ -2336,15 +2333,15 @@ def build_about():
     <span class="label">Équipe</span>
     <div class="rule"></div>
     <h2 class="section-title" id="equipe-title">Sur le terrain et en formation</h2>
-    <p class="section-lead">Des professionnels Sopjani-tech Sàrl, identifiable à notre tenue — intervention technique et formation continue.</p>
+    <p class="section-lead">Deux photos : une soudure sur chantier, une formation. Tenue Sopjani-tech Sàrl.</p>
     <div class="equipe-grid">
       <figure class="gallery-card">
-        {responsive_img("/assets/equipe/equipe-soudure-logo-dos.jpg", "Technicien Sopjani-tech Sàrl en soudure — logo sur la tenue", 900, 900, sizes=TEAM_SIZES)}
-        <figcaption>Intervention terrain — tenue Sopjani-tech Sàrl</figcaption>
+        {responsive_img("/assets/equipe/equipe-soudure-logo-dos.jpg", "Technicien Sopjani-tech Sàrl en soudure, logo sur la tenue", 900, 900, sizes=TEAM_SIZES)}
+        <figcaption>Soudure, tenue Sopjani-tech</figcaption>
       </figure>
       <figure class="gallery-card">
         {responsive_img("/assets/equipe/equipe-formation-logo-dos.jpg", "Collaborateur Sopjani-tech Sàrl en formation sécurité", 775, 1024, sizes=TEAM_SIZES)}
-        <figcaption>Formation continue — normes et sécurité</figcaption>
+        <figcaption>En formation</figcaption>
       </figure>
     </div>
   </div>
@@ -2378,14 +2375,14 @@ def build_contact():
         ("Quelles informations fournir pour un devis ?", "Indiquez votre nom, un téléphone et le type de besoin (chauffage, ventilation, clim, sanitaire ou dépannage). Canton, email et message sont optionnels."),
         ("Horaires de contact", HOURS + ". Pour un dépannage, contactez-nous par téléphone ou WhatsApp."),
         ("Qui appeler en cas de panne CVCS ?", f"Appelez le {PHONE_DISP} ou contactez-nous via WhatsApp en décrivant la panne et votre adresse."),
-        ("Proposez-vous un devis gratuit ?", "Oui, le devis est gratuit et sans engagement. Décrivez votre projet via le formulaire ci-dessus ou par téléphone : nous confirmons la faisabilité et les prochaines étapes."),
+        ("Proposez-vous un devis gratuit ?", "Oui. Le devis est gratuit et sans engagement. Décrivez le bâtiment, la commune et les travaux."),
     ]
     body = f"""
 {urgence_band()}
 {page_hero(
         "Contact",
         f"Contactez {COMPANY_NAME}",
-        "Devis, maintenance ou dépannage : décrivez votre besoin et nous vous orienterons vers la solution adaptée.",
+        "Pose, entretien ou panne. Dites la commune, le bâtiment et ce qui ne va pas.",
         image=hero_image_for("contact"),
         subject_right=True,
     )}
@@ -2395,7 +2392,7 @@ def build_contact():
     <div class="contact-inner">
       <div class="contact-form-section" id="contact-form">
         <h2 class="contact-block-title" id="contact-form-title">Formulaire de demande</h2>
-        <p class="contact-block-lead">Nom, téléphone et besoin — on vous recontacte rapidement. Ou appelez directement.</p>
+        <p class="contact-block-lead">Nom, téléphone, type de travaux. Une panne : appelez, c'est plus court.</p>
         {smart_contact_form_html()}
       </div>
       <div class="contact-details-section">
@@ -2420,14 +2417,14 @@ def build_contact():
             <div><div class="cm-label">Google</div><div class="cm-value">Voir nos avis sur Google</div></div>
           </a>
         </div>
-        <p class="contact-zone-note">Zone desservie : Suisse romande et alentours selon projet.</p>
+        <p class="contact-zone-note">Suisse romande. La commune se confirme par téléphone.</p>
       </div>
     </div>
   </div>
   <div class="contact-map-wrap">
     <iframe
       src="{MAP_EMBED}"
-      title="Localisation de Sopjani-tech Sàrl — {ADDRESS_FULL}"
+      title="Localisation de Sopjani-tech Sàrl, {ADDRESS_FULL}"
       width="1200"
       height="400"
       style="border:0;"
@@ -2468,7 +2465,7 @@ def build_merci():
   <div class="container">
     <p class="hero-eyebrow">Confirmation</p>
     <h1 id="page-h1">Merci, votre demande a bien été envoyée</h1>
-    <p class="hero-sub">Nous vous recontacterons dans les meilleurs délais pour préciser votre besoin. Pour une urgence (panne en cours), appelez-nous.</p>
+    <p class="hero-sub">On vous rappelle pour la commune, le bâtiment et les travaux. Panne en cours : appelez.</p>
     <div class="hero-ctas">
       <a href="tel:{PHONE}" class="btn btn-urgence track-phone">Appeler · {PHONE_DISP}</a>
       <a href="/" class="btn btn-secondary">Retour à l'accueil</a>
@@ -2547,25 +2544,25 @@ def svc_reassure_band():
 
 
 RELATED_SERVICE_BLURBS = {
-    "chauffage": "Installation, entretien et dépannage",
-    "ventilation": "VMC et qualité de l'air",
-    "climatisation": "Confort été et PAC air-air",
-    "sanitaire": "Réseaux eau et dépannage",
-    "depannage-sav": "Remise en service rapide",
-    "sprinkler-protection-incendie": "Réseaux sprinkler",
+    "chauffage": "Chaudières, pompes à chaleur, radiateurs",
+    "ventilation": "Gaines et monoblocs",
+    "climatisation": "Split et PAC air-air",
+    "sanitaire": "Conduites, fuites, chauffe-eau",
+    "depannage-sav": "Panne en cours",
+    "sprinkler-protection-incendie": "Pose selon les plans du mandant",
 }
 
 DEFAULT_PROCESS_STEPS = [
-    "Prise de contact et description du besoin",
-    "Visite ou diagnostic sur place si nécessaire",
-    "Proposition technique et devis détaillé",
-    "Réalisation des travaux et mise en service",
-    "Suivi et maintenance si souhaitée",
+    "Appel ou formulaire : commune, bâtiment, ce qui est en place.",
+    "Visite, si on ne peut pas chiffrer sur plan ou sur photo.",
+    "Devis.",
+    "Pose.",
+    "Mise en service. L'entretien se décide après.",
 ]
 
 DEFAULT_BUILDINGS_NOTE = (
-    "Pour villas, immeubles, PPE, commerces, bureaux, hôtels, bâtiments tertiaires, "
-    "ateliers, halls et bâtiments publics, selon faisabilité technique."
+    "Maisons, immeubles et bâtiments d'activité, en neuf ou en rénovation. "
+    "On confirme au téléphone si on se déplace."
 )
 
 
@@ -2590,8 +2587,8 @@ def _premium_gallery_block(slug, gallery_cat):
     gallery_imgs = carousel_images_for_service(slug, gallery_cat=gallery_cat, limit=6)
     if not gallery_imgs:
         return (
-            '<p class="section-lead">Galerie en cours de mise à jour — '
-            '<a href="/realisations/" class="text-link">toutes les réalisations</a></p>'
+            '<p class="section-lead">Pas de photo pour cette prestation. '
+            'Celles qu\'on a sont sur <a href="/realisations/" class="text-link">les réalisations</a>.</p>'
         ), gallery_imgs
     featured, rest = gallery_imgs[0], gallery_imgs[1:5]
     fn, w, h, alt, cap = featured
@@ -2782,7 +2779,7 @@ def write_premium_service_page(cfg):
 <section class="content-section svc-premium{process_alt}" id="process" aria-labelledby="process-title">
   <div class="container">
     <div class="svc-premium__head svc-premium__head--center">
-      <h2 class="section-title" id="process-title">{cfg.get("process_title", "Une intervention claire, de A à Z")}</h2>
+      <h2 class="section-title" id="process-title">{cfg.get("process_title", "Déroulement")}</h2>
     </div>
     <ol class="svc-timeline">{timeline}</ol>
   </div>
@@ -2833,7 +2830,7 @@ def write_premium_service_page(cfg):
   </div>
 </section>
 
-{cta_band(cfg.get("cta_title", "Besoin d'un devis ou d'un dépannage ?"), cfg.get("cta_text", "Décrivez-nous votre besoin. Nous vous répondrons dans les meilleurs délais."))}
+{cta_band(cfg.get("cta_title", "Besoin d'un devis ou d'un dépannage ?"), cfg.get("cta_text", ""))}
 """
 
     service_schema = {
@@ -2850,129 +2847,108 @@ def write_premium_service_page(cfg):
 
 
 def _premium_service_configs():
-    """Contenus premium pour toutes les pages prestations."""
+    """Textes des pages prestations."""
     return [
         {
             "slug": "chauffage",
             "name": "Chauffage",
             "h1": "Chauffagiste en Suisse romande : conception, installation et dépannage",
             "intro": (
-                "En charge des projets CVCS (chauffage, ventilation, climatisation et sanitaire) "
-                "de l'étude à la réalisation. Nous concevons des installations de chauffage "
-                "performantes et adaptées à chaque projet, en intégrant les exigences techniques, "
-                "énergétiques et réglementaires — villas, PPE, immeubles et appels d'offres. "
-                'Installation et dépannage. Le cadre cantonal est décrit sur les pages de zones, par exemple <a href="/vaud/">le canton de Vaud</a>.'
+                "Pose et dépannage de chauffage en Suisse romande : pompes à chaleur, chaudières, "
+                "réseaux, radiateurs ou plancher chauffant. Chantiers neufs et rénovations. "
+                'Le cadre du canton est sur les pages de zones, par exemple <a href="/vaud/">Vaud</a>.'
             ),
-            "problems_title": "Conception chauffage",
-            "problems_lead": (
-                "Avant la pose : dossier, dimensionnement et choix du système — pour un rendement "
-                "durable et un dossier technique cohérent."
-            ),
+            "problems_title": "Avant de poser",
+            "problems_lead": "On regarde l'existant et le bâtiment. Le système se choisit après.",
             "problems": [
-                ("study", "Étude thermique SIA", "Besoins thermiques calculés selon le cadre SIA du bâtiment."),
-                ("pac", "Choix du système de production", "PAC, chaudière ou solution mixte, selon le projet."),
-                ("balance", "Dimensionnement réseaux et émetteurs", "Distribution et émetteurs dimensionnés au juste besoin."),
-                ("study", "Dossier de mise à l'enquête", "Pièces techniques pour l'autorisation et le suivi du projet."),
-                ("gauge", "Dimensionnement des besoins CVC", "Chauffage, ventilation et climatisation calés ensemble."),
-                ("coord", "Coordination avec les corps de métier CVCS", "Interface claire avec ventilation, clim et sanitaire (plomberie)."),
+                ("study", "Le bâtiment", "Surface, isolation, ce qui est déjà en chaufferie."),
+                ("pac", "PAC ou chaudière", "Sur le dossier du bâtiment."),
+                ("balance", "Réseaux", "Colonnes, collecteurs, radiateurs ou plancher."),
+                ("study", "Mise à l'enquête", "Si le canton demande des pièces sur le chauffage, on les prépare. Le dépôt du permis reste au maître d'ouvrage."),
+                ("gauge", "Avec la ventilation", "Quand les deux sont dans le même chantier, on les cale ensemble."),
+                ("coord", "Eau chaude", "Chauffage et sanitaire se croisent souvent dans la même chaufferie. On le note au devis."),
             ],
-            "services_title": "Réalisation et mise en service",
-            "services_lead": (
-                "De l'installation de production à la mise en service : réseaux, émetteurs, réglages — "
-                "puis entretien et dépannage pour la durée de vie de l'installation."
-            ),
+            "services_title": "Pose, puis entretien",
+            "services_lead": "Production, tuyauterie, émetteurs, réglages. L'entretien vient après, ou un dépannage si ça s'arrête.",
             "services": [
-                ("install", "Installation des systèmes de production", "Pose de pompes à chaleur ou chaudières selon le dossier."),
-                ("pipe", "Pose des réseaux de distribution", "Réseaux hydrauliques réalisés selon la conception."),
-                ("radiator", "Émetteurs : sol, radiateurs, batteries", "Plancher chauffant, radiateurs ou batteries selon le local."),
-                ("maintain", "Mise en service et réglages", "Réglages pour atteindre le rendement prévu."),
-                ("water", "Entretien et détartrage", "Contrôles périodiques pour préserver la performance."),
-                ("repair", "Dépannage et remise en service", "Diagnostic et intervention sur panne en cours."),
+                ("install", "Production", "Pompe à chaleur ou chaudière."),
+                ("pipe", "Tuyauterie", "Préparation en atelier quand c'est plus simple, puis pose sur le chantier."),
+                ("radiator", "Émetteurs", "Plancher chauffant ou radiateurs."),
+                ("maintain", "Mise en service", "Le jour de la mise en route."),
+                ("water", "Entretien", "Contrôle. Détartrage si l'installation le demande."),
+                ("repair", "Panne", "Chaudière, pompe à chaleur ou radiateur à l'arrêt : appelez."),
             ],
             "audience_html": (
-                "<p><strong>Particuliers</strong> — villas, maisons individuelles et PPE : remplacement "
-                "de chaudière, pompe à chaleur, entretien et dépannage, avec orientation sur les aides "
-                "du Programme Bâtiments lorsque le projet s'y prête.</p>"
-                "<p><strong>Professionnels et appels d'offres</strong> — immeubles, bâtiments tertiaires, "
-                "ateliers, halls et zones d'activité : conception et réalisation de chauffage dans ces "
-                "bâtiments. Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le cahier des charges.</p>"
+                "<p><strong>Maison et PPE.</strong> Remplacement, entretien, dépannage.</p>"
+                "<p><strong>Immeuble ou bâtiment d'activité.</strong> Neuf ou rénovation. "
+                "Le sanitaire peut être dans le même devis si les réseaux se font en même temps.</p>"
             ),
-            "process_title": "De l'étude à la mise en service",
+            "process_title": "De l'appel à la mise en service",
             "process_steps": [
-                "Analyse du besoin et dossier de mise à l'enquête",
-                "Dimensionnement CVC et comparaison des solutions techniques",
-                "Conception des réseaux hydrauliques et optimisation du rendement",
-                "Réalisation, coordination CVCS et pose des émetteurs",
-                "Mise en service, réglages et suivi d'entretien",
+                "Commune, bâtiment, ce qui est en chaufferie.",
+                "Visite si on ne peut pas chiffrer sur plan.",
+                "Devis.",
+                "Pose des réseaux et des émetteurs.",
+                "Mise en service. L'entretien se décide après.",
             ],
             "gallery_cat": "chauffage",
-            "gallery_title": "Nos réalisations en chauffage",
-            "gallery_lead": f"Découvrez quelques interventions réalisées par {COMPANY_NAME} en Suisse romande.",
-            "expertise_title": "Production et émetteurs",
-            "expertise_lead": (
-                "Systèmes de production et d'émission courants en Suisse romande — "
-                "conception et réalisation chauffage / CVC, sans spécialités inventées."
-            ),
+            "gallery_title": "Photos chauffage",
+            "gallery_lead": "Tuyauterie préparée en atelier. Peu de photos de pose pour l'instant.",
+            "expertise_title": "Ce qu'on pose",
+            "expertise_lead": "Pompes à chaleur, chaudières, réseaux, plancher chauffant et radiateurs. Le modèle se choisit sur le dossier.",
             "equip": [
-                "Pompes à chaleur air/eau et sol/eau",
-                "Chaudières gaz, mazout, bois et pellets",
-                "Réseaux hydrauliques de distribution",
-                "Plancher chauffant et radiateurs",
-                "Batteries et émetteurs tertiaires",
+                "Pompes à chaleur",
+                "Chaudières",
+                "Réseaux",
+                "Plancher chauffant",
+                "Radiateurs",
             ],
-            "reg_title": "Cadre technique et réglementaire",
-            "reg_lead": "Exigences SIA, autorisations et aides — du dossier à la pose.",
+            "reg_title": "Ce qui se vérifie avant la pose",
+            "reg_lead": "Calcul, permis, subvention, contrôle de combustion.",
             "regulatory": [
-                ("Étude thermique et normes SIA",
-                 "Le dimensionnement et le choix du système s'appuient sur les besoins thermiques du bâtiment et le cadre SIA applicable. Nous intégrons ces exigences dès la conception."),
+                ("Normes SIA",
+                 "Le calcul des besoins suit les normes SIA du projet."),
                 ("Dossier de mise à l'enquête",
-                 "Selon le projet et le canton, un dossier technique peut être requis. Nous préparons les éléments relevant de notre périmètre (production, réseaux, émetteurs)."),
-                ("Subventions Programme Bâtiments",
-                 "Le remplacement d'une chaudière fossile par une pompe à chaleur peut être subventionné via le Programme Bâtiments, avec un barème cantonal. Les conditions évoluent : vérifiez les montants avant les travaux."),
-                ("Contrôle de combustion OPair",
-                 "Le contrôle périodique officiel reste du ressort du maître ramoneur agréé (OPair). Nous intervenons en complément pour l'entretien, le réglage du brûleur et la remise en conformité."),
+                 "Selon le canton et les travaux, des pièces techniques sont demandées. On prépare celles qui concernent le chauffage."),
+                ("Programme Bâtiments",
+                 "Le remplacement d'une chaudière fossile par une pompe à chaleur peut être subventionné. Les montants changent : ils sont sur leprogrammebatiments.ch, à lire avant les travaux."),
+                ("Contrôle de combustion",
+                 "Le contrôle officiel (OPair) est fait par le maître ramoneur agréé. On fait l'entretien et le réglage du brûleur."),
             ],
-            "zones_title": "Chauffagiste en Suisse romande",
-            "zones_lead": (
-                "Sopjani-tech Sàrl intervient comme chauffagiste dans toute la Suisse romande, "
-                "pour la conception, la pose, l'entretien et le dépannage."
-            ),
+            "zones_title": "Où on se déplace",
+            "zones_lead": "Suisse romande, depuis Romont. La commune se confirme par téléphone.",
             "zones_prose": (
-                "<p>Notre bassin d'intervention couvre notamment "
-                '<a href="/geneve/">Genève</a>, <a href="/lausanne/">Lausanne</a>, '
-                '<a href="/fribourg/">Fribourg</a>, <a href="/neuchatel/">Neuchâtel</a>, '
-                "Yverdon, Vevey, Montreux, Monthey, Martigny, Sion et Sierre, ainsi que les cantons "
-                '<a href="/vaud/">Vaud</a>, <a href="/valais/">Valais</a>, '
-                '<a href="/nyon/">Nyon</a> et environs. '
-                "Confirmez la disponibilité via les pages zones ou le formulaire devis.</p>"
-                "<p>Le siège est décrit sur la page <a href=\"/romont/\">Romont</a>. "
-                "Cette adresse n'ouvre pas un second marché : le droit applicable y est celui "
-                "du canton de <a href=\"/fribourg/\">Fribourg</a>.</p>"
+                "<p><a href=\"/geneve/\">Genève</a>, <a href=\"/lausanne/\">Lausanne</a>, "
+                "<a href=\"/nyon/\">Nyon</a>, <a href=\"/vaud/\">Vaud</a>, "
+                "<a href=\"/valais/\">Valais</a>, <a href=\"/fribourg/\">Fribourg</a>, "
+                "<a href=\"/neuchatel/\">Neuchâtel</a>. "
+                "Le siège est à <a href=\"/romont/\">Romont</a>, sous le droit du canton de "
+                "<a href=\"/fribourg/\">Fribourg</a>.</p>"
             ),
             "zone_slugs": ["geneve", "lausanne", "nyon", "vaud", "valais", "fribourg", "neuchatel"],
             "related_svc": ["ventilation", "climatisation", "sanitaire", "depannage-sav"],
-            "cta_title": "Besoin d'un devis chauffage ou d'un AO ?",
+            "cta_title": "Devis chauffage",
             "cta_text": (
-                f"Décrivez votre projet (conception, PAC, chaudière, entretien) ou appelez le {PHONE_DISP}. "
-                "Réponse rapide pour particuliers, régies et entreprises."
+                f"Commune, bâtiment, chaudière ou pompe à chaleur, neuf ou rénovation. "
+                f"Ou appelez le {PHONE_DISP}."
             ),
             "faq": [
                 ("Qui appeler pour un chauffagiste en Suisse romande ?",
-                 f"{COMPANY_NAME} conçoit et réalise des installations de chauffage (étude SIA, PAC, chaudières, réseaux et émetteurs), avec entretien et dépannage. Appelez le {PHONE_DISP} ou demandez un devis."),
-                ("Proposez-vous la conception et le dossier de mise à l'enquête ?",
-                 "Oui. Étude thermique, dimensionnement, comparaison des solutions et éléments techniques du dossier de mise à l'enquête relevant du chauffage / CVC."),
-                ("Intervenez-vous pour les particuliers et les appels d'offres ?",
-                 "Oui. Particuliers (villas, maisons, PPE) et professionnels (immeubles, tertiaire, ateliers, halls, zones d'activité). Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le besoin. Nous répondons aussi aux appels d'offres."),
-                ("Quels émetteurs installez-vous ?",
-                 "Plancher chauffant, radiateurs et batteries — selon le dimensionnement et le type de bâtiment."),
-                ("Intervenez-vous en dépannage chauffage ?",
-                 "Oui, sur chaudières, pompes à chaleur et radiateurs. Appelez-nous pour une panne en cours."),
-                ("Une pompe à chaleur peut-elle être subventionnée ?",
-                 "Oui, sous conditions, via le Programme Bâtiments, avec un barème cantonal. Contactez-nous pour évaluer votre projet."),
-                ("Dans quelles villes intervenez-vous ?",
-                 "Notamment Genève, Lausanne, Fribourg, Neuchâtel, Yverdon, Vevey, Montreux, Monthey, Martigny, Sion et Sierre, ainsi que Vaud, Valais et Nyon."),
-                ("Qui effectue le contrôle officiel de combustion ?",
-                 "Le contrôle OPair est réalisé par le maître ramoneur agréé. Nous intervenons en complément pour l'entretien, le réglage et la remise en conformité."),
+                 f"{COMPANY_NAME}, {PHONE_DISP}. Siège à Romont."),
+                ("Préparez-vous les pièces de mise à l'enquête ?",
+                 "Celles du chauffage, si le canton les demande. Le dépôt du permis reste au maître d'ouvrage ou à son mandataire."),
+                ("Maisons et immeubles ?",
+                 "Oui. Maison, PPE, immeuble, bâtiment d'activité. Neuf et rénovation."),
+                ("Quels émetteurs posez-vous ?",
+                 "Plancher chauffant et radiateurs. Le choix vient du calcul, pas d'un catalogue."),
+                ("Dépannez-vous le chauffage ?",
+                 "Oui. Chaudière, pompe à chaleur, radiateurs. Panne en cours : appelez."),
+                ("Une pompe à chaleur est-elle subventionnée ?",
+                 "Parfois, via le Programme Bâtiments, selon le canton et l'année. Les montants sont sur leprogrammebatiments.ch."),
+                ("Dans quelles villes ?",
+                 "Pages publiées : Genève, Lausanne, Nyon, Vaud, Valais, Fribourg, Neuchâtel, Romont. Autre commune : appelez."),
+                ("Qui fait le contrôle officiel de combustion ?",
+                 "Le maître ramoneur agréé. On fait l'entretien et le réglage."),
             ],
         },
         {
@@ -2980,373 +2956,380 @@ def _premium_service_configs():
             "name": "Ventilation",
             "h1": "Entreprise de ventilation en Suisse romande : conception et installation",
             "intro": (
-                "En charge des projets CVCS (chauffage, ventilation, climatisation et sanitaire) "
-                "de l'étude à la réalisation. Nous concevons des installations de ventilation "
-                "performantes et adaptées à chaque projet — calcul des débits SIA, choix simple ou "
-                "double flux, pose des réseaux et équilibrage."
+                "Pose et équilibrage de ventilation en Suisse romande. Simple flux, double flux, gaines. "
+                "Chantiers neufs et rénovations."
             ),
-            "problems_title": "Conception ventilation",
-            "problems_lead": (
-                "Nous définissons le système adapté au bâtiment : débits, réseaux aérauliques et type "
-                "de ventilation — avant la pose, pour un air sain et un rendement maîtrisé."
-            ),
+            "problems_title": "Avant de poser",
+            "problems_lead": "Débits, parcours des gaines, type de système. On fige ça avant de percer.",
             "problems": [
-                ("fan", "Calcul des débits d'air (SIA)", "Débits dimensionnés selon le cadre SIA et l'usage des locaux."),
-                ("duct", "Dimensionnement des réseaux aérauliques", "Gaines et parcours conçus pour les pertes de charge prévues."),
-                ("balance", "Choix naturel, simple ou double flux", "Avec récupération de chaleur lorsque le projet le justifie."),
-                ("study", "Dossier de mise à l'enquête", "Éléments techniques ventilation pour l'autorisation du projet."),
-                ("gauge", "Dimensionnement des besoins CVC", "Ventilation calée avec chauffage et climatisation."),
-                ("coord", "Coordination avec les corps de métier CVCS", "Interface avec chauffage, clim et sanitaire (plomberie)."),
+                ("fan", "Débits", "Selon l'usage des locaux et la SIA du projet."),
+                ("duct", "Gaines", "Parcours et sections."),
+                ("balance", "Simple ou double flux", "La double flux se pose si le bâtiment est étanche ou si le dossier la demande."),
+                ("study", "Mise à l'enquête", "Les pièces ventilation, quand le dossier en a besoin."),
+                ("gauge", "Avec le chauffage", "On ne calcule pas la ventilation à part si le chauffage est dans le même chantier."),
+                ("coord", "Croisements", "Les gaines et les colonnes sanitaires se gênent. Ça se voit sur place."),
             ],
-            "services_title": "Réalisation et équilibrage",
-            "services_lead": (
-                "De la pose des monoblocs à l'équilibrage des débits : réseaux, gaines, diffuseurs et "
-                "mise en service — puis entretien pour maintenir la qualité de l'air."
-            ),
+            "services_title": "Pose et équilibrage",
+            "services_lead": "Monobloc, gaines, bouches, mesures. Ensuite les filtres, ou une remise en route si le caisson est à l'arrêt.",
             "services": [
-                ("fan", "Monoblocs de ventilation", "Pose des centrales / monoblocs selon le dossier de conception."),
-                ("duct", "Pose des réseaux et gaines", "Réseaux aérauliques réalisés selon le dimensionnement."),
-                ("filter", "Diffuseurs et grilles", "Bouches, diffuseurs et grilles adaptés aux locaux."),
-                ("balance", "Mise en service et équilibrage", "Équilibrage des débits pour atteindre les valeurs prévues."),
-                ("maintain", "Entretien filtres et caissons", "Maintenance pour préserver débit et qualité d'air."),
-                ("repair", "Dépannage et réhabilitation", "Remise en service ou remise à niveau d'installations existantes."),
+                ("fan", "Monobloc", "Pose de la centrale prévue au dossier."),
+                ("duct", "Gaines", "Acier galvanisé, comme sur les photos."),
+                ("filter", "Bouches", "Diffuseurs et grilles, local par local."),
+                ("balance", "Équilibrage", "On mesure les débits à la mise en service."),
+                ("maintain", "Filtres", "À changer. Sinon le débit chute."),
+                ("repair", "Panne", "Caisson à l'arrêt, bruit, ou plus de débit."),
             ],
             "audience_html": (
-                "<p><strong>Particuliers</strong> — villas, maisons et PPE : VMC simple ou double flux, "
-                "entretien des filtres et dépannage, y compris bâtiments Minergie.</p>"
-                "<p><strong>Professionnels et appels d'offres</strong> — immeubles, tertiaire, ateliers, "
-                "halls et zones d'activité : conception et réalisation de ventilation dans ces bâtiments. "
-                "Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le cahier des charges.</p>"
+                "<p><strong>Maison et PPE.</strong> Simple flux ou double flux, changement de filtres, panne.</p>"
+                "<p><strong>Immeuble et bâtiment d'activité.</strong> Neuf ou rénovation. "
+                "Si le projet vise Minergie, la ventilation fait partie du dossier. On ne délivre pas le label.</p>"
             ),
-            "process_title": "De l'étude à l'équilibrage",
+            "process_title": "Du débit à l'équilibrage",
             "process_steps": [
-                "Analyse du besoin et dossier de mise à l'enquête",
-                "Calcul des débits SIA et comparaison des solutions (naturel / simple / double flux)",
-                "Conception des réseaux aérauliques et optimisation énergétique",
-                "Pose des monoblocs, gaines, diffuseurs et coordination CVCS",
-                "Mise en service, équilibrage des débits et suivi d'entretien",
+                "Usage des locaux, état de l'existant, commune.",
+                "Débits selon la SIA du projet. Simple flux ou double flux.",
+                "Tracé des gaines.",
+                "Pose du monobloc, des gaines et des bouches.",
+                "Mesure des débits. Entretien des filtres ensuite, si vous le demandez.",
             ],
             "gallery_cat": "ventilation",
-            "gallery_title": "Nos réalisations en ventilation",
-            "gallery_lead": f"Quelques interventions VMC et réseaux d'air réalisées par {COMPANY_NAME}.",
-            "expertise_title": "Systèmes de ventilation",
-            "expertise_lead": (
-                "Architectures de ventilation courantes en Suisse romande — "
-                "du simple flux au double flux avec récupération de chaleur."
-            ),
+            "gallery_title": "Photos ventilation",
+            "gallery_lead": "Gaines galvanisées, monobloc, local technique avec pompe à chaleur.",
+            "expertise_title": "Trois familles",
+            "expertise_lead": "Naturelle si le projet le permet. Sinon simple flux, ou double flux avec récupération de chaleur.",
             "equip": [
-                "Ventilation naturelle (selon projet)",
-                "VMC simple flux",
-                "VMC double flux avec récupération de chaleur",
-                "Monoblocs et caissons de ventilation",
-                "Réseaux, gaines, diffuseurs et grilles",
+                "Ventilation naturelle, si le projet le permet",
+                "Simple flux",
+                "Double flux avec récupération de chaleur",
+                "Monoblocs",
+                "Gaines, diffuseurs, grilles",
             ],
-            "reg_title": "Cadre technique et entretien",
-            "reg_lead": "Débits SIA, qualité de l'air et maintenance des réseaux.",
+            "reg_title": "Débits, permis, entretien",
+            "reg_lead": "Ce qui guide le choix du système.",
             "regulatory": [
-                ("Calcul des débits et cadre SIA",
-                 "Les débits d'air sont définis selon l'usage des locaux et le cadre SIA applicable. Ce dimensionnement guide le choix du système et la conception des réseaux."),
-                ("Dossier de mise à l'enquête",
-                 "Lorsque le projet l'exige, nous fournissons les éléments techniques ventilation du dossier de mise à l'enquête, en cohérence avec le chauffage et la climatisation."),
-                ("Bâtiments Minergie et étanchéité à l'air",
-                 "Les constructions étanches ou labellisées Minergie nécessitent une ventilation mécanique correctement dimensionnée et entretenue."),
-                ("Entretien et nettoyage des réseaux",
-                 "Le nettoyage périodique des gaines, bouches et filtres préserve les débits prévus et limite la surconsommation des moteurs."),
+                ("SIA",
+                 "Les débits suivent l'usage des locaux et les normes SIA du projet."),
+                ("Mise à l'enquête",
+                 "Si le dossier le demande, on fournit les pièces ventilation."),
+                ("Minergie et bâtiments étanches",
+                 "Un bâtiment étanche, ou qui vise Minergie, a besoin d'une ventilation mécanique dimensionnée. L'entretien des filtres en fait partie."),
+                ("Filtres et gaines",
+                 "Filtres encrassés et gaines sales font chuter le débit et fatiguent le moteur."),
             ],
-            "zones_title": "Entreprise de ventilation en Suisse romande",
-            "zones_lead": (
-                "Sopjani-tech Sàrl conçoit et réalise des installations de ventilation en Suisse romande."
-            ),
+            "zones_title": "Où on se déplace",
+            "zones_lead": "Depuis Romont. La commune se confirme par téléphone.",
             "zones_prose": (
-                "<p>Interventions notamment à "
-                '<a href="/nyon/">Nyon</a>, <a href="/fribourg/">Fribourg</a>, '
-                '<a href="/geneve/">Genève</a>, <a href="/lausanne/">Lausanne</a>, '
-                '<a href="/vaud/">Vaud</a> et <a href="/valais/">Valais</a> — '
-                "villas, immeubles et bâtiments tertiaires. Confirmez la disponibilité via les pages zones.</p>"
-                "<p>À <a href=\"/neuchatel/\">Neuchâtel</a>, une prise d'air visible sur le tissu "
-                "horloger de La Chaux-de-Fonds ou du Locle se concilie avec l'inscription UNESCO, "
-                "en plus de la loi cantonale. Depuis le siège de <a href=\"/romont/\">Romont</a>, "
-                "la même installation suit l'article 16 fribourgeois.</p>"
+                "<p><a href=\"/nyon/\">Nyon</a>, <a href=\"/fribourg/\">Fribourg</a>, "
+                "<a href=\"/geneve/\">Genève</a>, <a href=\"/lausanne/\">Lausanne</a>, "
+                "<a href=\"/vaud/\">Vaud</a>, <a href=\"/valais/\">Valais</a>. "
+                "À <a href=\"/neuchatel/\">Neuchâtel</a>, une grille visible à La Chaux-de-Fonds ou au Locle "
+                "se traite avec le permis. Depuis <a href=\"/romont/\">Romont</a>, c'est la loi fribourgeoise.</p>"
             ),
             "zone_slugs": ["nyon", "fribourg", "valais", "geneve", "lausanne", "vaud"],
             "related_svc": ["chauffage", "climatisation", "sanitaire", "depannage-sav"],
-            "cta_title": "Besoin d'un devis ventilation ou d'un AO ?",
+            "cta_title": "Devis ventilation",
             "cta_text": (
-                f"Décrivez le bâtiment et le type de ventilation souhaité, ou appelez le {PHONE_DISP}. "
-                "Réponse rapide pour particuliers, régies et entreprises."
+                f"Type de bâtiment, simple ou double flux, neuf ou rénovation. "
+                f"Ou appelez le {PHONE_DISP}."
             ),
             "faq": [
-                ("Quelle entreprise de ventilation contacter en Suisse romande ?",
-                 f"{COMPANY_NAME} conçoit et installe la ventilation (débits SIA, simple/double flux, réseaux, équilibrage) à Nyon, Fribourg, Genève, Lausanne, Vaud et Valais."),
-                ("Faites-vous le calcul des débits et le dossier de mise à l'enquête ?",
-                 "Oui. Calcul des débits d'air selon le cadre SIA, dimensionnement des réseaux aérauliques, choix du système et éléments techniques pour le dossier de mise à l'enquête."),
-                ("Quelle différence entre simple flux et double flux ?",
-                 "La VMC simple flux extrait l'air vicié ; la double flux ajoute l'insufflation et, souvent, une récupération de chaleur. Le choix dépend du bâtiment, de l'étanchéité et des objectifs énergétiques."),
-                ("Intervenez-vous pour les particuliers et les appels d'offres ?",
-                 "Oui. Villas et PPE comme immeubles, tertiaire, ateliers et halls. Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le besoin. Nous répondons aussi aux AO."),
-                ("Intervenez-vous en urgence pour une panne VMC ?",
-                 f"Oui — appelez le {PHONE_DISP}. Nous évaluons la disponibilité selon le secteur et la nature de la panne."),
-                ("Comment obtenir un devis ventilation ?",
-                 "Indiquez le type de bâtiment, la surface, l'état de l'existant et si un dossier d'enquête ou un AO est prévu. Devis via la page contact ou par téléphone."),
+                ("Qui pose la ventilation en Suisse romande ?",
+                 f"{COMPANY_NAME} : débits, simple ou double flux, gaines, équilibrage. Siège à Romont, {PHONE_DISP}."),
+                ("Faites-vous les débits et les pièces d'enquête ?",
+                 "Oui pour les débits selon la SIA du projet, le tracé des gaines et les pièces ventilation du dossier. Le dépôt du permis n'est pas de notre ressort."),
+                ("Simple flux ou double flux ?",
+                 "Le simple flux extrait l'air. Le double flux insuffle aussi, souvent avec une récupération de chaleur. Ça dépend du bâtiment et du dossier."),
+                ("Maisons et immeubles ?",
+                 "Oui. Maison, PPE, immeuble, bâtiment d'activité. Neuf et rénovation."),
+                ("Une VMC à l'arrêt ?",
+                 f"Appelez le {PHONE_DISP}. Dites si elle est complètement arrêtée, et la commune."),
+                ("Comment chiffrer ?",
+                 "Bâtiment, surface approximative, installation existante, et si un dossier d'enquête est en cours."),
             ],
         },
-
         {
             "slug": "climatisation",
             "name": "Climatisation",
             "h1": "Climatisation à Nyon, Lausanne et Genève : étude et installation",
-            "intro": "Besoin d'une climatisation à Nyon ou ailleurs en Suisse romande ? Nous réalisons l'étude et l'installation de systèmes adaptés aux particuliers et aux professionnels — split, multi-split et pompes à chaleur air-air.",
-            "problems_title": "Un problème de climatisation ?",
-            "problems_lead": "Diagnostic, entretien et installation de climatisations en Suisse romande.",
+            "intro": (
+                "Étude et pose de climatisation en Suisse romande : split, multi-split, "
+                "pompe à chaleur air-air. Nyon, Lausanne, Genève, et ailleurs après un appel avec la commune."
+            ),
+            "problems_title": "Pannes qu'on voit souvent",
+            "problems_lead": "Décrivez le symptôme et, si vous l'avez, le modèle de l'appareil.",
             "problems": [
-                ("snow", "Climatiseur qui ne refroidit plus", "Perte de froid ou arrêt de production."),
-                ("noise", "Unité extérieure bruyante ou givrée", "Fonctionnement anormal du groupe."),
-                ("leak", "Fuite de gaz réfrigérant", "Circuit frigorifique à contrôler."),
-                ("balance", "Mauvaise répartition du froid", "Pièces trop chaudes ou trop froides."),
-                ("pac", "Besoin d'une PAC air-air", "Appoint chaud/froid réversible."),
-                ("filter", "Filtres et entretien à faire", "Rendement et qualité d'air à préserver."),
+                ("snow", "Plus de froid", "L'unité tourne, ou plus du tout."),
+                ("noise", "Groupe extérieur", "Bruit, givre, arrêt."),
+                ("leak", "Fuite de fluide", "On diagnostique. On ne recharge pas sans savoir d'où ça part."),
+                ("balance", "Mauvaise répartition", "Une pièce reste chaude, l'autre est froide."),
+                ("pac", "PAC air-air", "Chaud et froid, si le local s'y prête."),
+                ("filter", "Filtres sales", "Le débit chute. Ça se voit à l'entretien."),
             ],
-            "services_title": "Étude, installation et entretien",
-            "services_lead": "Du dimensionnement au dépannage, pour le confort d'été et d'hiver.",
+            "services_title": "Pose, entretien, panne",
+            "services_lead": "Du nombre de pièces à la mise en service. Le dépannage, à part, quand c'est déjà posé.",
             "services": [
-                ("study", "Dimensionnement selon les pièces", "Volume, exposition et besoins de confort."),
-                ("install", "Installation split et multi-split", "Pose soignée et mise en service."),
-                ("pac", "PAC air-air réversibles", "Chauffage et rafraîchissement."),
-                ("gauge", "Contrôle et recharge de fluide", "Circuit frigorifique conforme."),
-                ("maintain", "Entretien filtres et unités", "Contrôle de performance annuel."),
-                ("repair", "Dépannage climatisation", "Perte de froid, fuite, unité à l'arrêt."),
+                ("study", "Dimensionnement", "Volume, orientation, vitrages."),
+                ("install", "Split et multi-split", "Pose et mise en service."),
+                ("pac", "PAC air-air", "Réversible."),
+                ("gauge", "Circuit frigorifique", "Diagnostic d'une perte de froid. La manipulation des fluides est encadrée : on dit au téléphone si on intervient sur le circuit."),
+                ("maintain", "Entretien", "Filtres, groupe extérieur, essai de fonctionnement."),
+                ("repair", "Dépannage", "Arrêt, givre, plus de froid."),
             ],
             "show_gallery": False,
             "gallery_cat": None,
-            "expertise_title": "Des solutions adaptées à votre usage",
-            "expertise_lead": "Nous intervenons sur climatisations split, multi-split et PAC air-air — notamment à Nyon, Lausanne et Genève.",
+            "expertise_title": "Split, multi-split, PAC air-air",
+            "expertise_lead": "Nyon, Lausanne et Genève en priorité. Le reste de la Suisse romande : on confirme la commune.",
             "equip": [
-                "Climatiseurs split",
-                "Systèmes multi-split",
+                "Splits",
+                "Multi-splits",
                 "Pompes à chaleur air-air réversibles",
                 "Unités murales et consoles",
                 "Groupes extérieurs",
             ],
-            "reg_title": "Cadre technique et entretien",
-            "reg_lead": "Fluides frigorigènes et bonnes pratiques d'entretien.",
+            "reg_title": "Fluides et entretien",
+            "reg_lead": "Deux points, pas un mode d'emploi.",
             "regulatory": [
-                ("Fluides frigorigènes — cadre suisse",
-                 "La manipulation des fluides réfrigérants est strictement encadrée par la législation suisse sur la protection de l'environnement. Toute intervention sur le circuit frigorifique (recharge, détection de fuite) est réalisée avec le soin et les précautions requises par ce cadre."),
-                ("Entretien recommandé",
-                 "Un contrôle annuel (nettoyage des filtres et de l'unité extérieure, vérification du bon fonctionnement) permet de préserver le rendement énergétique de l'installation et sa durée de vie."),
+                ("Fluides frigorigènes",
+                 "En Suisse, toucher au circuit (recharge, recherche de fuite) est encadré. Avant d'intervenir dessus, on confirme que c'est possible sur cet appareil."),
+                ("Entretien",
+                 "Filtres et groupe extérieur se contrôlent. Sans ça, l'appareil consomme plus et refroidit moins."),
             ],
-            "zones_title": "Climatisation en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Nyon, Lausanne, Genève, en Valais et à Fribourg.",
+            "zones_title": "Où on se déplace",
+            "zones_lead": f"{COMPANY_NAME} part de {ADDRESS_LOCALITY}.",
             "zones_prose": (
-                "<p>Le froid de confort ne suit pas le même article partout. À "
-                '<a href="/fribourg/">Fribourg</a>, la loi cantonale soumet la climatisation '
-                "de locaux à une autorisation. À <a href=\"/geneve/\">Genève</a>, GeniLac peut "
-                "livrer du froid. À <a href=\"/nyon/\">Nyon</a>, ThermorésÔ est un réseau de "
-                "chaleur, pas le rafraîchissement d'une villa. En <a href=\"/valais/\">Valais</a>, "
-                "la plaine et l'altitude ne posent pas le même besoin. <a href=\"/lausanne/\">Lausanne</a> "
-                "et le <a href=\"/vaud/\">canton de Vaud</a> restent sous la loi vaudoise. "
-                "Le siège est à <a href=\"/romont/\">Romont</a>.</p>"
+                "<p>À <a href=\"/fribourg/\">Fribourg</a>, climatiser un local demande une autorisation "
+                "(article 16 de la loi cantonale). À <a href=\"/geneve/\">Genève</a>, GeniLac peut livrer du froid. "
+                "À <a href=\"/nyon/\">Nyon</a>, ThermorésÔ est un réseau de chaleur. "
+                "En <a href=\"/valais/\">Valais</a>, la plaine et l'altitude ne demandent pas la même chose. "
+                "<a href=\"/lausanne/\">Lausanne</a> et le <a href=\"/vaud/\">canton de Vaud</a> suivent la loi vaudoise. "
+                "Siège à <a href=\"/romont/\">Romont</a>.</p>"
             ),
             "zone_slugs": ["geneve", "nyon", "lausanne", "valais", "vaud", "fribourg"],
             "related_svc": ["chauffage", "ventilation", "sanitaire", "depannage-sav"],
+            "cta_title": "Devis climatisation",
+            "cta_text": f"Nombre de pièces, commune, split ou multi-split. Panne : appelez le {PHONE_DISP}.",
             "faq": [
-                ("Installez-vous la climatisation à Nyon ?", "Oui. Nous étudions et installons la climatisation (split, multi-split, PAC air-air) à Nyon et dans les communes voisines (Gland, Rolle, Coppet, Prangins…). Consultez aussi notre page zone Nyon."),
-                ("Quels types de bâtiments équipez-vous ?", "Résidentiel et tertiaire selon faisabilité — villas, appartements, bureaux et commerces."),
-                ("Intervenez-vous en dépannage climatisation ?", "Oui, nous diagnostiquons et réparons les pannes courantes : perte de froid, fuite de fluide réfrigérant, unité extérieure givrée ou bruyante. Contactez-nous avec le modèle de l'appareil si possible."),
-                ("Installez-vous la climatisation près de chez moi ?", f"Nous intervenons en Suisse romande depuis {ADDRESS_LOCALITY}, notamment à Nyon, Lausanne, Genève et en Valais. Contactez-nous avec votre commune."),
-                ("Comment obtenir un devis climatisation ?", "Via notre page contact : précisez le type de bâtiment, la surface et vos besoins de confort."),
+                ("Posez-vous la climatisation à Nyon ?",
+                 "Oui, à Nyon. Pour une commune voisine, appelez : on confirme, il n'y a pas de page par commune."),
+                ("Quels locaux ?",
+                 "Maisons, appartements, bureaux, commerces. On confirme selon le local."),
+                ("Dépannez-vous ?",
+                 "Oui : plus de froid, groupe bruyant ou givré. Donnez le modèle si vous l'avez. Pour une fuite de fluide, on dit d'abord si on peut ouvrir le circuit."),
+                ("Et ailleurs qu'à Nyon ?",
+                 f"Depuis {ADDRESS_LOCALITY}, notamment Lausanne, Genève, Vaud, Valais et Fribourg. Autre commune : appelez."),
+                ("Comment avoir un devis ?",
+                 "Bâtiment, nombre de pièces, commune. Formulaire ou téléphone."),
             ],
         },
         {
             "slug": "sanitaire",
             "name": "Sanitaire",
             "h1": "Installations et dépannages sanitaires en Suisse romande",
-            "intro": f"{COMPANY_NAME} intervient également pour vos installations et dépannages sanitaires en Suisse romande.",
-            "problems_title": "Un problème sanitaire ?",
-            "problems_lead": "Fuites, évacuations, chauffe-eau et rénovations — nous intervenons rapidement.",
+            "intro": (
+                f"{COMPANY_NAME} pose et dépanne le sanitaire en Suisse romande : "
+                "conduites, robinetterie, chauffe-eau, évacuations. Neuf et rénovation."
+            ),
+            "problems_title": "Ce qu'on répare",
+            "problems_lead": "Fuite, bouchon, chauffe-eau, pression. Dites lequel en appelant.",
             "problems": [
-                ("leak", "Fuite sous évier ou en chape", "Recherche et réparation de conduites."),
-                ("flush", "WC qui fuit ou se bouche", "Remise en service des appareils."),
-                ("water", "Chauffe-eau en panne ou qui fuit", "Remplacement ou entretien."),
-                ("gauge", "Pression d'eau insuffisante", "Diagnostic du réseau."),
-                ("pipe", "Canalisation bouchée", "Débouchage des évacuations."),
-                ("study", "Rénovation de salle de bains", "Réseaux et appareils sanitaires."),
+                ("leak", "Fuite", "Sous un évier, ou dans une chape. On cherche avant d'ouvrir."),
+                ("flush", "WC", "Chasse qui fuit, ou bouchon."),
+                ("water", "Chauffe-eau", "En panne, ou qui fuit."),
+                ("gauge", "Pression basse", "On mesure au robinet, puis on remonte vers le compteur."),
+                ("pipe", "Évacuation bouchée", "Branchement ou colonne."),
+                ("study", "Salle de bains", "Réseaux et appareils. L'ampleur, y compris s'il faut ouvrir une paroi, se voit sur place."),
             ],
-            "services_title": "Installation, dépannage et rénovation",
-            "services_lead": "De l'étude des réseaux à la remise en service.",
+            "services_title": "Pose et dépannage",
+            "services_lead": "Du tracé des conduites à la remise en eau.",
             "services": [
-                ("study", "Étude et dimensionnement", "Installations sanitaires adaptées."),
-                ("pipe", "Réseaux EF / EC / évacuation", "Pose et remplacement de conduites."),
-                ("install", "Appareils et robinetterie", "Pose et remplacement soignés."),
-                ("water", "Chauffe-eau et boilers", "Installation et entretien."),
-                ("leak", "Recherche de fuites", "Localisation et réparation."),
-                ("repair", "SAV et dépannage", "Remise en service rapide."),
+                ("study", "Tracé", "Eau froide, eau chaude, évacuations, d'après le plan et l'existant."),
+                ("pipe", "Conduites", "Cuivre, PER ou multicouche, selon ce qui est déjà posé."),
+                ("install", "Appareils", "Robinetterie, WC, douche. Des bâtis-supports Geberit sont sur les photos du site."),
+                ("water", "Chauffe-eau", "Pose ou remplacement."),
+                ("leak", "Recherche de fuite", "Pression et écoute, avant de casser."),
+                ("repair", "Dépannage", "Fuite, bouchon, appareil à l'arrêt."),
             ],
             "gallery_cat": "sanitaire",
-            "gallery_title": "Nos réalisations sanitaires",
-            "gallery_lead": f"Interventions sanitaires réalisées par {COMPANY_NAME} en Suisse romande.",
-            "expertise_title": "Des réseaux adaptés à votre bâtiment",
-            "expertise_lead": "Nous intervenons sur les réseaux eau froide et eau chaude, évacuations, robinetterie et chauffe-eau.",
+            "gallery_title": "Photos sanitaire",
+            "gallery_lead": "Collecteurs, réseaux au plafond et au sol, bâtis-supports, locaux techniques.",
+            "expertise_title": "Réseaux et appareils",
+            "expertise_lead": "Eau froide, eau chaude, évacuations, robinetterie, chauffe-eau.",
             "equip": [
-                "Réseaux cuivre, PER et multicouche",
+                "Cuivre, PER, multicouche",
                 "Évacuations et colonnes",
-                "Robinetterie et appareils sanitaires",
-                "Chauffe-eau et boilers",
+                "Robinetterie et appareils",
+                "Chauffe-eau",
                 "Recherche de fuites",
             ],
-            "reg_title": "Méthodes et bonnes pratiques",
-            "reg_lead": "Limiter les dégâts et cibler l'intervention.",
+            "reg_title": "Avant d'ouvrir une chape",
+            "reg_lead": "Chercher le point de fuite limite la casse.",
             "regulatory": [
-                ("Recherche de fuite non destructive",
-                 "Avant d'ouvrir une chape ou un mur, une recherche de fuite non destructive (contrôle de pression, écoute) permet souvent de localiser précisément le point de fuite et de limiter les travaux de reprise."),
+                ("Recherche de fuite",
+                 "Contrôle de pression et écoute, avant d'ouvrir une chape ou un mur. On ouvre là où la fuite est localisée."),
             ],
-            "zones_title": "Sanitaire en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Genève, Lausanne, Nyon, Fribourg et dans le canton de Vaud.",
+            "zones_title": "Où on se déplace",
+            "zones_lead": f"Depuis {ADDRESS_LOCALITY}. Appelez avec la commune.",
             "zones_prose": (
-                "<p>Les colonnes et les appareils se jugent dans le bâtiment. C'est le circuit "
-                "après l'échangeur à <a href=\"/lausanne/\">Lausanne</a>, l'immeuble à "
-                '<a href="/geneve/">Genève</a>, la villa de <a href="/nyon/">Nyon</a> et la maison '
-                "dans le <a href=\"/vaud/\">canton de Vaud</a> ou à <a href=\"/fribourg/\">Fribourg</a>. "
-                "Le siège, à <a href=\"/romont/\">Romont</a>, ne change pas ce partage.</p>"
+                "<p>Le travail est dans le bâtiment : colonnes, appareils, local technique. "
+                "<a href=\"/lausanne/\">Lausanne</a>, <a href=\"/geneve/\">Genève</a>, "
+                "<a href=\"/nyon/\">Nyon</a>, <a href=\"/vaud/\">Vaud</a>, "
+                "<a href=\"/fribourg/\">Fribourg</a>. Siège à <a href=\"/romont/\">Romont</a>.</p>"
             ),
             "zone_slugs": ["geneve", "lausanne", "nyon", "fribourg", "vaud"],
             "related_svc": ["chauffage", "ventilation", "climatisation", "depannage-sav"],
+            "cta_title": "Devis sanitaire",
+            "cta_text": f"Fuite, rénovation ou chauffe-eau : commune et type de bâtiment. Urgence : {PHONE_DISP}.",
             "faq": [
-                ("Intervenez-vous en dépannage sanitaire ?", "Oui, nous intervenons sur les fuites, canalisations bouchées, chauffe-eau en panne et robinetterie défectueuse. Décrivez le problème lors de votre appel pour évaluer l'urgence."),
-                ("Réalisez-vous des rénovations complètes de salle de bain ?", "Oui pour la partie sanitaire d'une rénovation (réseaux eau chaude/froide, évacuations, robinetterie, WC, douche). Contactez-nous pour décrire votre projet et vérifier la faisabilité selon son ampleur."),
-                ("Comment obtenir un devis sanitaire ?", "Via notre page contact ou par téléphone : précisez le type de bâtiment, la localisation et la nature des travaux."),
+                ("Dépannez-vous le sanitaire ?",
+                 "Oui. Fuites, évacuations bouchées, chauffe-eau, robinetterie. Décrivez le symptôme en appelant."),
+                ("Refaites-vous une salle de bains ?",
+                 "Les réseaux, les évacuations, la robinetterie, les WC et la douche. L'ampleur se confirme sur place."),
+                ("Comment chiffrer ?",
+                 "Bâtiment, commune, nature des travaux. Formulaire ou téléphone."),
             ],
         },
         {
             "slug": "depannage-sav",
             "name": "Dépannage SAV",
             "h1": "Dépannage CVCS et SAV en Suisse romande",
-            "intro": "Panne de chauffage, ventilation, climatisation ou sanitaire ? Intervention SAV pour diagnostiquer et remettre en service — y compris en urgence.",
-            "problems_title": "Une panne sur votre installation ?",
-            "problems_lead": "Urgence ventilation, chauffage, climatisation ou sanitaire — nous diagnostiquons et remettons en service.",
+            "intro": (
+                "Panne de chauffage, de ventilation, de climatisation ou de sanitaire. "
+                "Appelez : commune, et ce qui est à l'arrêt."
+            ),
+            "problems_title": "Ce qu'on nous signale",
+            "problems_lead": "Dites ce qui ne marche plus. On dit si on peut passer.",
             "problems": [
-                ("boiler", "Panne de chaudière ou de PAC", "Absence de chaleur ou arrêt inattendu."),
-                ("fan", "VMC à l'arrêt", "Plus de renouvellement d'air."),
-                ("snow", "Climatiseur hors service", "Plus de froid ou unité bloquée."),
-                ("leak", "Fuite sur réseau sanitaire", "Dégât des eaux ou pression anormale."),
-                ("alert", "Anomalie après un contrôle", "Remise en conformité nécessaire."),
-                ("maintain", "Besoin d'un contrat d'entretien", "Maintenance préventive planifiée."),
+                ("boiler", "Chauffage à l'arrêt", "Chaudière ou pompe à chaleur."),
+                ("fan", "VMC arrêtée", "Plus de débit, ou un bruit nouveau."),
+                ("snow", "Clim en panne", "Plus de froid, groupe bloqué."),
+                ("leak", "Fuite sanitaire", "Eau au sol, ou pression anormale."),
+                ("alert", "Après un contrôle", "Un ramoneur ou un contrôle a noté un défaut. On regarde ce qui est de notre ressort."),
+                ("maintain", "Entretien", "Passage à une date convenue. Les conditions sont dans le devis, pas sur cette page."),
             ],
-            "services_title": "Diagnostic, remise en service et maintenance",
-            "services_lead": "Une intervention claire, du constat à la fiabilisation.",
+            "services_title": "Du constat à la remise en route",
+            "services_lead": "Diagnostic sur place. Devis avant de démonter, sauf si la panne exige d'agir tout de suite.",
             "services": [
-                ("study", "Diagnostic de panne sur site", "Chauffage, VMC, clim, sanitaire."),
-                ("gauge", "Devis avant travaux", "Sauf urgence nécessitant une action immédiate."),
-                ("repair", "Remise en service", "Chaudières, PAC, VMC et climatisateurs."),
-                ("leak", "Intervention fuites sanitaires", "Réseaux et dysfonctionnements."),
-                ("maintain", "Contrats de maintenance", "Prévention et suivi régulier."),
-                ("balance", "Optimisation des réglages", "Réduction de la consommation d'énergie."),
+                ("study", "Diagnostic", "Chauffage, ventilation, clim ou sanitaire, sur place."),
+                ("gauge", "Devis", "Avant les travaux. Exception : la panne qui ne peut pas attendre. On le dit."),
+                ("repair", "Remise en route", "Chaudière, pompe à chaleur, VMC, clim."),
+                ("leak", "Fuite", "On isole, on cherche, on répare quand le défaut est clair."),
+                ("maintain", "Entretien", "Un passage planifié. Pas de grille de prix sur le site."),
+                ("balance", "Réglages", "Après la remise en route, si l'installation le demande."),
             ],
             "show_urgence": True,
             "show_gallery": True,
             "gallery_cat": None,
-            "gallery_title": "Nos interventions sur site",
-            "gallery_lead": f"Exemples d'interventions CVCS réalisées par {COMPANY_NAME}.",
-            "expertise_title": "Un SAV multi-techniques",
-            "expertise_lead": "Nos dépannages couvrent le chauffage, la ventilation, la climatisation et les réseaux sanitaires.",
+            "gallery_title": "Chantiers déjà photographiés",
+            "gallery_lead": "Tuyauterie, gaines, sanitaire. Pas de photo d'un dépannage isolé.",
+            "expertise_title": "Quatre domaines",
+            "expertise_lead": "Chauffage, ventilation, climatisation, sanitaire.",
             "equip": [
                 "Chaudières et pompes à chaleur",
-                "VMC et caissons de ventilation",
-                "Climatisateurs et PAC air-air",
+                "VMC et caissons",
+                "Climatiseurs et PAC air-air",
                 "Réseaux sanitaires",
-                "Contrats de maintenance préventive",
+                "Entretien, sur demande",
             ],
-            "reg_title": "Diagnostic avant travaux",
-            "reg_lead": "Transparence sur le coût et la nature de l'intervention.",
+            "reg_title": "Devis avant de démonter",
+            "reg_lead": "Sauf quand il faut agir tout de suite.",
             "regulatory": [
-                ("Devis avant intervention corrective",
-                 "Sauf urgence nécessitant une action immédiate, nous établissons un diagnostic et un devis avant toute intervention corrective, afin que vous validiez le coût et la nature des travaux avant leur réalisation."),
+                ("Avant les travaux",
+                 "On diagnostique et on chiffre avant une réparation, pour que vous validiez le coût. Si la panne exige d'agir tout de suite, on le dit au téléphone."),
             ],
-            "zones_title": "Dépannage en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Genève, Lausanne, Fribourg, en Vaud et en Valais.",
+            "zones_title": "Où on se déplace",
+            "zones_lead": f"Depuis {ADDRESS_LOCALITY}. Le délai dépend de la panne et du trajet. Rien n'est promis au-delà de l'appel.",
             "zones_prose": (
-                "<p>Le signalement gagne à dire où se trouve l'installation : sous-station à "
-                '<a href="/lausanne/">Lausanne</a>, immeuble raccordé à un réseau structurant à '
-                '<a href="/geneve/">Genève</a>, villa à <a href="/nyon/">Nyon</a>, chaufferie de '
-                'maison depuis le siège de <a href="/romont/">Romont</a>, altitude en '
-                '<a href="/valais/">Valais</a>, cadre du <a href="/vaud/">canton de Vaud</a> ou '
-                'autorisation de l\'article 16 à <a href="/fribourg/">Fribourg</a>. À '
-                '<a href="/neuchatel/">Neuchâtel</a>, précisez si le bâtiment est sous ou au-dessus '
-                "de 800 mètres.</p>"
+                "<p>Au téléphone : commune, bâtiment, ce qui est à l'arrêt. "
+                "Sous-station à <a href=\"/lausanne/\">Lausanne</a>, immeuble à <a href=\"/geneve/\">Genève</a>, "
+                "villa à <a href=\"/nyon/\">Nyon</a>, altitude en <a href=\"/valais/\">Valais</a>, "
+                "<a href=\"/vaud/\">Vaud</a>, autorisation de l'article 16 à <a href=\"/fribourg/\">Fribourg</a>. "
+                "À <a href=\"/neuchatel/\">Neuchâtel</a>, dites si le bâtiment est sous ou au-dessus de 800 m. "
+                "On part de <a href=\"/romont/\">Romont</a>.</p>"
             ),
             "zone_slugs": ["geneve", "lausanne", "fribourg", "vaud", "valais"],
             "related_svc": ["chauffage", "ventilation", "climatisation", "sanitaire"],
-            "cta_title": "Besoin d'un dépannage ?",
-            "cta_text": f"Appelez le {PHONE_DISP} ou décrivez-nous la panne. Nous évaluons la disponibilité selon l'urgence.",
+            "cta_title": "Panne en cours",
+            "cta_text": f"Appelez le {PHONE_DISP}. Commune, et ce qui est à l'arrêt.",
             "faq": [
-                ("Qui appeler en urgence ventilation ?", f"Appelez {COMPANY_NAME} au {PHONE_DISP} ou WhatsApp : indiquez votre adresse et si la VMC / ventilation est totalement à l'arrêt."),
-                ("Comment signaler une urgence ?", f"Appelez le {PHONE_DISP} ou contactez-nous via WhatsApp en décrivant la situation."),
-                ("Quel délai d'intervention ?", "Le délai dépend de la nature de la panne (une absence totale de chauffage en hiver ou une VMC arrêtée est traitée en priorité) et du secteur. Un appel direct permet une évaluation immédiate de la disponibilité."),
-                ("Qui appeler pour un dépannage chauffage ou climatisation ?", f"{COMPANY_NAME} au {PHONE_DISP}. Indiquez votre adresse et le type de panne — notamment à Lausanne, Nyon ou Genève."),
-                ("Intervenez-vous le week-end ?", f"Oui, nos horaires sont : {HOURS}, y compris le week-end. Appelez-nous pour évaluer la disponibilité selon la nature de la panne."),
+                ("VMC à l'arrêt, qui appeler ?",
+                 f"{COMPANY_NAME}, {PHONE_DISP}, ou WhatsApp. Adresse, et si la ventilation est complètement coupée."),
+                ("Comment signaler ?",
+                 f"Téléphone {PHONE_DISP} ou WhatsApp. Décrivez la panne en une phrase."),
+                ("Sous quel délai ?",
+                 "Ça dépend de la panne et du trajet. Une chaufferie à l'arrêt en hiver ou une VMC coupée passe avant un entretien. L'appel dit si quelqu'un peut partir."),
+                ("Chauffage ou clim ?",
+                 f"{PHONE_DISP}. Adresse et type de panne."),
+                ("Le week-end ?",
+                 f"Oui. Horaires : {HOURS}, week-end compris. La disponibilité se dit à l'appel."),
             ],
         },
         {
             "slug": "sprinkler-protection-incendie",
             "name": "Sprinkler / protection incendie",
             "h1": "Sprinkler et protection incendie",
-            "intro": "Intervention en sous-traitance sur des installations sprinkler, avec exécution soignée et coordination chantier.",
-            "problems_title": "Un besoin sprinkler sur chantier ?",
-            "problems_lead": "Nous exécutons les réseaux selon plans et spécifications du mandant.",
+            "intro": (
+                "Pose de réseaux sprinkler, en sous-traitance. On suit les plans et le descriptif du mandant. "
+                "Chantiers neufs et rénovations."
+            ),
+            "problems_title": "Ce qu'on monte",
+            "problems_lead": "Sous eau, sous air ou préaction. Le choix est dans le dossier du bureau d'ingénieurs.",
             "problems": [
-                ("fire", "Montage de réseaux sprinkler", "Sous eau, sous air ou à préaction."),
-                ("coord", "Coordination multi-corps de métier", "Planning et interfaces chantier."),
-                ("study", "Respect des plans du mandant", "Spécifications techniques à suivre."),
-                ("valve", "Finitions et supportage", "Conformité aux exigences du projet."),
-                ("gauge", "Essais avant mise en service", "Pression et débit à valider."),
-                ("install", "Sous-traitance spécialisée", "Pour bureaux d'ingénieurs et EG."),
+                ("fire", "Réseaux", "Sous eau, sous air ou à préaction, selon les plans."),
+                ("coord", "Planning", "On s'insère dans celui de l'entreprise générale."),
+                ("study", "Plans du mandant", "On pose ce qui est dessiné."),
+                ("valve", "Supportage", "Colliers et tiges, comme sur le plan."),
+                ("gauge", "Essais", "Pression et débit, avec le mandant, avant la mise en service."),
+                ("install", "Pour qui", "Bureaux d'ingénieurs et entreprises générales."),
             ],
-            "services_title": "Exécution et coordination chantier",
-            "services_lead": "Pose, raccordements, essais et finitions techniques.",
+            "services_title": "Exécution",
+            "services_lead": "Postes, tuyauterie, essais. La réception se fait sur le dossier du mandant.",
             "services": [
-                ("valve", "Collecteurs et postes de contrôle", "Vannes d'alarme et équipements."),
-                ("pipe", "Raccordements et supportage", "Dont raccords Victaulic."),
-                ("coord", "Sous-traitance pour ingénieurs / EG", "Exécution selon mandats."),
-                ("study", "Coordination chantier", "Interfaces avec les autres corps."),
-                ("gauge", "Essais de pression et de débit", "Avant mise en service."),
-                ("install", "Finitions et mise en conformité", "Selon plans du projet."),
+                ("valve", "Postes", "Collecteurs, vannes d'alarme, manomètres. Les photos du site montrent ce type de local."),
+                ("pipe", "Raccords", "Soudure, filetage, et raccords Victaulic quand le plan les prévoit."),
+                ("coord", "Sous-traitance", "Mandat d'exécution pour un ingénieur ou une entreprise générale."),
+                ("study", "Interfaces", "Avec le gros œuvre et les autres techniques, sur le planning du chantier."),
+                ("gauge", "Essais", "Pression. Débit."),
+                ("install", "Finitions", "Selon le plan, avant la réception."),
             ],
-            "buildings_note": "Bâtiments soumis à des exigences de protection incendie (ERP, hôtels, industriel, logistique), selon obligations applicables.",
+            "buildings_note": (
+                "ERP, hôtels, industriel, logistique : seulement si le dossier d'incendie le prévoit."
+            ),
             "gallery_cat": "sprinkler",
-            "gallery_title": "Nos réalisations sprinkler",
-            "gallery_lead": f"Exemples d'exécutions sprinkler réalisées par {COMPANY_NAME}.",
-            "expertise_title": "Réseaux sprinkler sous-traités",
-            "expertise_lead": "Nous intervenons sur des réseaux sous eau, sous air ou à préaction.",
+            "gallery_title": "Photos sprinkler",
+            "gallery_lead": "Centrales, postes d'alarme sous eau et sous air, essai de débit. Une légende cite la station Parking Nord.",
+            "expertise_title": "Sous eau, sous air, préaction",
+            "expertise_lead": "Trois familles. Celle du chantier est écrite sur le plan.",
             "equip": [
                 "Réseaux sous eau",
                 "Réseaux sous air",
-                "Systèmes à préaction",
+                "Préaction",
                 "Postes de contrôle et vannes d'alarme",
-                "Supportage et raccords Victaulic",
+                "Supportage, raccords Victaulic si le plan les prévoit",
             ],
-            "reg_title": "Cadre AEAI et exécution",
-            "reg_lead": "Exécution selon plans du mandant et directives applicables.",
+            "reg_title": "Directives AEAI",
+            "reg_lead": "La classe de risque est dans les directives et dans le dossier. On pose le réseau.",
             "regulatory": [
-                ("Normes AEAI et classes de risque",
-                 "Les exigences de protection incendie applicables (classes de risque, catégories de bâtiments concernées) sont définies par les directives de l'Association des établissements cantonaux d'assurance incendie (AEAI). Nous exécutons les réseaux selon les plans et spécifications du mandant et du bureau d'ingénieurs en charge du projet."),
+                ("Plans et directives",
+                 "Les directives AEAI fixent les classes de risque et les bâtiments concernés. On exécute les réseaux d'après les plans du mandant et du bureau d'ingénieurs."),
             ],
-            "zones_title": "Intervention sprinkler en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Genève, en Vaud et en Valais.",
+            "zones_title": "Où on se déplace",
+            "zones_lead": f"Sous-traitance en Suisse romande, depuis {ADDRESS_LOCALITY}.",
             "zones_prose": (
-                "<p>Ces interventions restent de la sous-traitance, selon les plans du mandant. "
-                "Le cadre du chauffage, lorsqu'il est distinct, se lit à <a href=\"/geneve/\">Genève</a>, "
-                "dans le <a href=\"/vaud/\">canton de Vaud</a> et en <a href=\"/valais/\">Valais</a>.</p>"
+                "<p>Selon les plans du mandant. "
+                "<a href=\"/geneve/\">Genève</a>, <a href=\"/vaud/\">Vaud</a>, <a href=\"/valais/\">Valais</a>.</p>"
             ),
             "zone_slugs": ["geneve", "vaud", "valais"],
             "related_svc": ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
+            "cta_title": "Réseau sprinkler",
+            "cta_text": f"Plans, lieu, entreprise générale ou bureau d'ingénieurs. {PHONE_DISP}.",
             "faq": [
-                ("Les travaux sprinkler sont-ils réalisés directement ?", "Les interventions sont assurées en sous-traitance spécialisée, selon la nature du projet."),
-                ("Un sprinkler est-il obligatoire ?", "Selon les directives AEAI, certaines catégories de bâtiments peuvent être concernées selon leur classe de risque. Nous pouvons analyser votre situation sur demande."),
+                ("Posez-vous en direct pour un particulier ?",
+                 "Non. C'est de la sous-traitance, selon le projet."),
+                ("Un sprinkler est-il obligatoire ?",
+                 "Ça dépend de la catégorie du bâtiment et de la classe de risque AEAI. On ne tranche pas : c'est le dossier du mandant."),
             ],
         },
     ]
-
-
 def build_services():
     for cfg in _premium_service_configs():
         write_premium_service_page(cfg)
@@ -3373,7 +3356,7 @@ SUBSIDY_NOTE = (
     'dans le cadre du <strong>Programme Bâtiments</strong>, sur <a href="https://www.leprogrammebatiments.ch" target="_blank" rel="noopener noreferrer">leprogrammebatiments.ch</a>. '
     "{extra} Les barèmes et conditions varient chaque année : nous vous recommandons de déposer votre demande "
     "auprès du service cantonal de l'énergie <strong>avant le début des travaux</strong>, et de vérifier les montants en vigueur sur le portail officiel. "
-    "Nous pouvons vous accompagner dans cette démarche.</p>"
+    "La demande se dépose auprès du service cantonal, avant les travaux.</p>"
     "</div>"
     "</details>"
 )
@@ -3433,8 +3416,7 @@ def build_zones():
             '<a href="/chauffage/">chauffage</a>, ainsi qu\'en '
             '<a href="/climatisation/">climatisation</a> et en '
             '<a href="/sanitaire/">sanitaire</a>. L\'emprise du réseau figure sur le plan '
-            "directeur des énergies de réseau. Notre périmètre d'intervention couvre toute la Suisse romande : "
-            "contactez-nous pour discuter de votre projet."
+            "directeur des énergies de réseau. On part de Romont. Appelez avec la commune."
         )
         + p(
             "Une panne sur un circuit déjà en service se décrit sur la page "
@@ -3492,7 +3474,7 @@ def build_zones():
             "La loi sur l'énergie actuelle reste en vigueur jusqu'au 31 décembre 2026. "
             "Le Grand Conseil a adopté le 3 février 2026 la nouvelle loi vaudoise sur l'énergie "
             "(LVLEne). Elle entre en vigueur le 1<sup>er</sup> janvier 2027, avec son règlement "
-            "(RLVLEne), adopté par le Conseil d'État le 7 octobre 2026. Votre interlocuteur est "
+            "(RLVLEne), adopté par le Conseil d'État le 7 octobre 2026. Les dossiers se traitent à "
             "la Direction de l'énergie (DGE-DIREN), qui fait partie de la Direction générale de "
             "l'environnement. Les règles pour les bâtiments suivent le Modèle de prescriptions "
             "énergétiques des cantons (MoPEC), préparé par la Conférence des directeurs cantonaux "
@@ -3505,7 +3487,7 @@ def build_zones():
             "Lausanne et Nyon ont chacune leur page, parce que leurs bâtiments et leurs réseaux "
             "de chaleur sont différents du reste du canton. Cette page présente le cadre commun "
             "pour une villa, un immeuble ou un bâtiment d'activité ailleurs dans le canton. "
-            "Notre équipe mobile intervient dans toute la Suisse romande, y compris dans les communes de ce canton. Contactez-nous pour discuter de votre projet."
+            "On part de Romont. Appelez avec la commune."
         )
         + p(
             "Ce cadre cantonal couvre aussi une "
@@ -3696,10 +3678,9 @@ def build_zones():
         )
         + p(
             "Le relief ajoute ses propres contraintes. En altitude, la protection contre le gel "
-            "et les résidences secondaires occupées une partie de l'année comptent beaucoup quand un chauffagiste étudie une installation de "
+            "et les résidences secondaires occupées une partie de l'année comptent beaucoup pour une installation de "
             '<a href="/chauffage/">chauffage</a>. Dans la plaine du Rhône, on trouve plus '
-            "d'immeubles et de bâtiments d'activité. Notre équipe mobile intervient dans toute la Suisse romande, y compris dans ce secteur. "
-            "commune ou votre station, contactez-nous pour discuter de votre projet."
+            "d'immeubles et de bâtiments d'activité. Pour une commune ou une station, appelez avec l'altitude et l'usage du bâtiment."
         )
         + p(
             "Le même dossier cantonal peut inclure une "
@@ -3992,10 +3973,10 @@ def build_legal_pages():
     <h3>Destinataires et sous-traitants</h3>
     <p>Les données peuvent être accessibles aux collaborateurs habilités de {COMPANY_NAME}, ainsi qu'à nos prestataires techniques dans la mesure nécessaire :</p>
     <ul class="bullet-list">
-      <li><strong>{HOST_NAME}</strong> — hébergement du site ({HOST_ADDRESS}).</li>
-      <li><strong>FormSubmit</strong> — transmission sécurisée des messages du formulaire de contact vers {EMAIL}.</li>
-      {"<li><strong>Google LLC</strong> — mesure d'audience via Google Analytics 4.</li>" if GA4_MEASUREMENT_ID else ""}
-      <li><strong>Microsoft Clarity</strong> — mesure d'audience (pages consultées, clics, défilement). <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Microsoft</a>.</li>
+      <li><strong>{HOST_NAME}</strong> : hébergement du site ({HOST_ADDRESS}).</li>
+      <li><strong>FormSubmit</strong> : transmission des messages du formulaire vers {EMAIL}.</li>
+      {"<li><strong>Google LLC</strong> : mesure d'audience via Google Analytics 4.</li>" if GA4_MEASUREMENT_ID else ""}
+      <li><strong>Microsoft Clarity</strong> : mesure d'audience (pages consultées, clics, défilement). <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Microsoft</a>.</li>
     </ul>
     <h3>Durée de conservation</h3>
     <p>Les demandes de contact sont conservées le temps nécessaire au traitement de votre demande et au suivi commercial, puis archivées ou supprimées selon les obligations légales applicables. Les données de mesure d'audience sont conservées selon les paramètres configurés dans l'outil concerné.</p>
@@ -4224,7 +4205,7 @@ def build_404():
   <main class="page-404__main" aria-labelledby="page-h1">
     <p class="page-404__code" aria-hidden="true">404</p>
     <h1 id="page-h1" class="page-404__title">404 - Mauvais tuyau</h1>
-    <p class="page-404__sub">Résoudre les bugs informatiques n'est pas notre domaine. En revanche, pour la réparation et la maintenance de vos installations CVCS et systèmes Sprinkler, vous êtes au bon endroit.</p>
+    <p class="page-404__sub">Cette adresse ne mène nulle part. Pour le chauffage, la ventilation, la climatisation, le sanitaire ou un réseau sprinkler, revenez à l'accueil.</p>
     <div class="page-404__ctas">
       <a href="/" class="btn page-404__btn page-404__btn--primary">Retourner à l'accueil</a>
       <a href="/contact/" class="btn page-404__btn page-404__btn--secondary track-devis">Demander une intervention CVCS / Sprinkler</a>
@@ -4335,13 +4316,13 @@ def build_realisations():
 {page_hero(
         "Réalisations",
         "Nos réalisations CVCS et sprinkler",
-        f"Projets réalisés par {COMPANY_NAME} en Suisse romande — photos de chantiers réels.",
+        "Photos de chantiers. Le lieu n'est écrit que s'il figure sur la légende d'origine.",
         image=hero_image_for("realisations"),
     )}
 <section class="content-section home-cases" id="cas-chantiers" aria-labelledby="cases-h2">
   <div class="container">
     <h2 class="section-title" id="cases-h2">Cas chantiers</h2>
-    <p class="section-lead">Quelques interventions représentatives — titres concrets, photos prises sur site.</p>
+    <p class="section-lead">Sprinkler, ventilation, sanitaire, tuyauterie de chauffage préparée en atelier.</p>
     {case_studies_grid(CASE_STUDIES, heading="h3")}
   </div>
 </section>
