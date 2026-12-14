@@ -28,7 +28,7 @@ GOOGLE_SITE_VERIFICATION = "ESyhz2gRqYIspy2MPXHOD9v4uMjd_KAdkQjRYWHWinw"
 # Formulaire contact → info@sopjanitech.ch via FormSubmit (AJAX).
 # 1ʳᵉ soumission : confirmer le lien reçu dans la boîte info@ (activation FormSubmit).
 FORM_ENDPOINT = f"https://formsubmit.co/ajax/{EMAIL}"
-FORM_SUBJECT = "Demande de devis — Sopjani-tech"
+FORM_SUBJECT = "Demande via sopjanitech.ch"
 # Logos — variantes officielles Alpë → assets/brand/
 # PRINCIPALE · RESPONSIVE · SUBMARK · FAVICON · grayscale · mono noir/blanc · couleur inversée
 LOGO_HEADER = "/assets/brand/logo-responsive.svg"
@@ -54,7 +54,7 @@ COMPANY_UID = "CHE-177.567.012"
 PUBLICATION_MANAGER = "Shkodran Sopjani"
 HOST_NAME = "GitHub, Inc. (GitHub Pages)"
 HOST_ADDRESS = "88 Colin P. Kelly Jr. St, San Francisco, CA 94107, États-Unis"
-# Horaires canoniques — HTML + JSON-LD (7j/7, 07:00–17:00)
+# Horaires canoniques — HTML + JSON-LD (tous les jours, 07:00–17:00)
 HOURS = "Tous les jours, 7h00 – 17h00"
 HOURS_OPENS = "07:00"
 HOURS_CLOSES = "17:00"
@@ -133,37 +133,34 @@ IMAGE_COPYRIGHT_NOTICE = f"© {COPYRIGHT_YEAR} {COMPANY_NAME}"
 
 CVCS_GROUP = "Chauffage, Ventilation, Climatisation, Sanitaire"
 CVCS_PROSE = "chauffage, ventilation, climatisation et sanitaire"
-CVCS_ALL_PROSE = "chauffage, ventilation, climatisation, sanitaire, dépannage SAV et sprinkler"
+CVCS_ALL_PROSE = "chauffage, ventilation, climatisation, sanitaire et dépannage"
 
 META_DESCRIPTIONS = {
-    "home": "Chauffage, ventilation, climatisation et sanitaire en Suisse romande — de l'étude à la réalisation. Villas, immeubles et appels d'offres. Siège à Romont FR.",
-    "prestations": "Installation, maintenance et dépannage : chauffage, ventilation, climatisation, sanitaire, sprinkler et SAV en Suisse romande. Devis gratuit et sans engagement.",
-    "zones-intervention": f"{COMPANY_NAME} intervient près de vous en Suisse romande : Genève, Vaud, Valais, Fribourg, Romont, Neuchâtel et agglomérations. Siège à {ADDRESS_LOCALITY}.",
-    "a-propos": f"{COMPANY_NAME} (siège à Romont FR) : chauffage, ventilation, climatisation et sanitaire de l'étude à la réalisation en Suisse romande. Pilotage technique de chantier, normes SIA.",
-    "contact": f"Demandez un devis gratuit ou un dépannage urgent (chauffage, clim, ventilation, sanitaire) en Suisse romande. Réponse rapide — {PHONE_DISP}.",
-    "depannage-sav": f"Panne de chauffage, clim, ventilation ou sanitaire ? Dépannage CVCS urgent en Suisse romande, 7j/7 de 7h à 17h. Appelez le {PHONE_DISP}.",
-    "chauffage": "Chauffagiste en Suisse romande : étude et installation de pompes à chaleur et chaudières. Entretien et dépannage pour villas, PPE et immeubles. Devis sur demande.",
-    "ventilation": "Entreprise de ventilation en Suisse romande : conception SIA, VMC simple/double flux, pose de réseaux et équilibrage. Villas, immeubles et AO. Devis gratuit.",
-    "climatisation": "Étude et installation de climatisation split, multi-split et PAC air-air à Nyon, Lausanne et Genève. Entretien et diagnostic par Sopjani-tech.",
-    "sprinkler-protection-incendie": "Réseaux sprinkler en sous-traitance spécialisée : étude et installation pour ERP, parkings et bâtiments industriels en Suisse romande. Normes AEAI respectées.",
-    "sanitaire": "Installation et rénovation sanitaire en Suisse romande : conduites d'eau, robinetterie, chauffe-eau, recherche de fuites et dépannage. Contactez Sopjani-tech.",
-    "geneve": "Chauffage, ventilation, climatisation et sanitaire à Genève. Prestations pour immeubles, PPE et bâtiments professionnels. Contactez Sopjani-tech.",
-    "vaud": "Chauffage, ventilation, climatisation et sanitaire dans le canton de Vaud. Prestations de Sopjani-tech et repères sur le cadre énergétique cantonal.",
-    "lausanne": "Chauffage, ventilation, climatisation et sanitaire à Lausanne. Prestations pour immeubles et bâtiments professionnels, dont ceux raccordés au chauffage à distance.",
-    "nyon": "Chauffage, ventilation, climatisation et sanitaire à Nyon et sur La Côte. Prestations de Sopjani-tech, réseau ThermorésÔ et cadre énergétique vaudois.",
-    "valais": "Chauffage, ventilation, climatisation et sanitaire en Valais. Prestations de Sopjani-tech et règles cantonales pour remplacer une installation de chauffage.",
-    "fribourg": "Chauffage, ventilation, climatisation et sanitaire dans le canton de Fribourg. Prestations de Sopjani-tech et repères sur les règles énergétiques cantonales.",
-    "romont": f"Siège de {COMPANY_NAME} à Romont FR : chauffage, ventilation, climatisation et sanitaire dans toute la Suisse romande. Contactez-nous pour votre projet.",
-    "neuchatel": "Chauffage, ventilation, climatisation et sanitaire dans le canton de Neuchâtel. Prestations de Sopjani-tech et particularités du littoral et des Montagnes.",
-    "mentions-legales": f"Mentions légales de {COMPANY_NAME} : raison sociale, siège à {ADDRESS_FULL}, UID {COMPANY_UID} et contact.",
-    "politique-confidentialite": f"Politique de confidentialité de {COMPANY_NAME} : traitement des données, cookies et droits selon la nLPD suisse.",
-    "plan-du-site": f"Plan du site {COMPANY_NAME} : accès à toutes les pages prestations, zones d'intervention et contact en Suisse romande.",
-    "realisations": "Cas chantiers réels : centrale sprinkler, poste d'alarme sous air, conduits de ventilation, locaux techniques sanitaires. Photos de nos interventions en Suisse romande.",
-    "merci": f"Votre demande a bien été envoyée à {COMPANY_NAME}. Nous vous recontacterons dans les meilleurs délais.",
-    "404": (
-        f"Page introuvable (404). {COMPANY_NAME} — réparation et maintenance CVCS "
-        "et systèmes Sprinkler en Suisse romande."
-    ),
+    "home": "Sopjani-tech Sàrl, entreprise CVCS à Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage dans toute la Suisse romande.",
+    "prestations": "Chauffage, ventilation, climatisation, sanitaire, entretien et dépannage : les prestations CVCS de Sopjani-tech Sàrl, de Romont à la Suisse romande.",
+    "zones-intervention": "Sopjani-tech Sàrl intervient depuis Romont FR dans toute la Suisse romande : Fribourg, Vaud, Lausanne, Nyon, Genève, Valais et Neuchâtel. CVCS et dépannage.",
+    "a-propos": "Sopjani-tech Sàrl, entreprise de chauffage, ventilation, climatisation et sanitaire à Romont (FR). Équipe mobile en Suisse romande. IDE CHE-177.567.012.",
+    "contact": "Contactez Sopjani-tech Sàrl à Romont FR pour un devis ou un dépannage en chauffage, ventilation, climatisation ou sanitaire. Tél. +41 79 932 68 62.",
+    "depannage-sav": "Sopjani-tech Sàrl, entreprise CVCS à Romont FR : dépannage, entretien et SAV de chauffage, ventilation, clim et sanitaire en Suisse romande.",
+    "chauffage": "Sopjani-tech Sàrl, chauffagiste à Romont (FR) : pompes à chaleur air-eau et sol-eau, géothermie, remplacement de chauffage et dépannage en Suisse romande.",
+    "ventilation": "Sopjani-tech Sàrl, entreprise CVCS à Romont FR : ventilation contrôlée simple ou double flux, monoblocs, gaines et équilibrage en Suisse romande.",
+    "climatisation": "Sopjani-tech Sàrl, entreprise CVCS à Romont FR : climatisation split et multi-split, PAC air-air réversibles, entretien et dépannage en Suisse romande.",
+    "sprinkler-protection-incendie": "Sopjani-tech Sàrl, entreprise basée à Romont FR, monte des réseaux sprinkler en sous-traitance en Suisse romande, selon les plans de l'entreprise sprinkler.",
+    "sanitaire": "Sopjani-tech Sàrl, entreprise CVCS à Romont FR : eau potable, eau chaude sanitaire, évacuations, chauffe-eau et adoucisseurs, en neuf et en rénovation.",
+    "geneve": "Sopjani-tech Sàrl, entreprise CVCS de Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage dans le canton de Genève.",
+    "vaud": "Sopjani-tech Sàrl, entreprise CVCS de Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage dans tout le canton de Vaud.",
+    "lausanne": "Sopjani-tech Sàrl, entreprise CVCS de Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage à Lausanne et environs.",
+    "nyon": "Sopjani-tech Sàrl, entreprise CVCS de Romont FR : chauffage, climatisation, ventilation, sanitaire et dépannage à Nyon et sur La Côte.",
+    "valais": "Sopjani-tech Sàrl, entreprise CVCS de Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage dans tout le Valais romand.",
+    "fribourg": "Sopjani-tech Sàrl, entreprise CVCS basée à Romont : chauffage, ventilation, climatisation, sanitaire et dépannage dans le canton de Fribourg.",
+    "romont": "Sopjani-tech Sàrl, entreprise CVCS basée Rue Pierre de Savoie 9 à Romont : chauffage, ventilation, climatisation, sanitaire et dépannage.",
+    "neuchatel": "Sopjani-tech Sàrl, entreprise CVCS de Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage dans le canton de Neuchâtel.",
+    "mentions-legales": "Mentions légales du site sopjanitech.ch : éditeur Sopjani-tech Sàrl, Rue Pierre de Savoie 9, 1680 Romont FR, IDE CHE-177.567.012, hébergement et droits.",
+    "politique-confidentialite": "Comment Sopjani-tech Sàrl, entreprise CVCS à Romont FR, traite les données personnelles collectées sur sopjanitech.ch, conformément à la LPD suisse.",
+    "plan-du-site": "Plan du site de Sopjani-tech Sàrl, entreprise CVCS à Romont FR : prestations, zones d'intervention en Suisse romande, réalisations, contact et pages légales.",
+    "realisations": "Photos de chantiers de Sopjani-tech Sàrl, entreprise CVCS à Romont FR : chauffage, ventilation, sanitaire et réseaux sprinkler montés en Suisse romande.",
+    "merci": "Votre demande a bien été transmise à Sopjani-tech Sàrl, entreprise CVCS à Romont FR. Pour une panne en cours, appelez directement le +41 79 932 68 62.",
+    "404": "Cette page n'existe pas ou a été déplacée. Retrouvez les prestations CVCS de Sopjani-tech Sàrl, entreprise basée à Romont FR, ou appelez le +41 79 932 68 62.",
 }
 
 # H1 des pages de zones — seule /chauffage/ garde « Chauffagiste en Suisse romande ».
@@ -203,18 +200,18 @@ ZONE_PLACE = {
 }
 
 PAGE_TITLES = {
-    "home": "Chauffage, ventilation, climatisation et sanitaire en Suisse romande | Sopjani-tech Sàrl",
-    "a-propos": "Sopjani-tech Sàrl — chauffage, ventilation, clim et sanitaire | Romont",
-    "contact": "Devis gratuit & dépannage CVCS | Sopjani-tech Sàrl",
-    "prestations": "Prestations CVCS & sprinkler — Suisse romande | Sopjani-tech",
+    "home": "Chauffage, ventilation, clim et sanitaire | Sopjani-tech",
+    "a-propos": "À propos de Sopjani-tech Sàrl | Entreprise CVCS à Romont",
+    "contact": "Contact, devis et dépannage CVCS | Sopjani-tech Sàrl",
+    "prestations": "Prestations CVCS en Suisse romande | Sopjani-tech Sàrl",
     "zones-intervention": "Zones d'intervention | Suisse romande | Sopjani-tech Sàrl",
     "plan-du-site": "Plan du site | Sopjani-tech Sàrl",
-    "chauffage": "Chauffagiste en Suisse romande | PAC, chaudières & dépannage",
+    "chauffage": "Chauffagiste en Suisse romande | PAC, géothermie, dépannage",
     "ventilation": "Entreprise de ventilation en Suisse romande | Sopjani-tech",
     "climatisation": "Climatisation à Nyon, Lausanne & Genève | Sopjani-tech",
-    "depannage-sav": "Dépannage CVCS urgent en Suisse romande | Sopjani-tech",
+    "depannage-sav": "Dépannage et SAV CVCS en Suisse romande | Sopjani-tech",
     "sanitaire": "Installations sanitaires en Suisse romande | Sopjani-tech",
-    "sprinkler-protection-incendie": "Sprinkler & protection incendie en Suisse romande | Sopjani-tech",
+    "sprinkler-protection-incendie": "Montage réseaux sprinkler en sous-traitance | Sopjani-tech",
     "geneve": ZONE_PAGE_TITLES["geneve"],
     "vaud": ZONE_PAGE_TITLES["vaud"],
     "lausanne": ZONE_PAGE_TITLES["lausanne"],
@@ -223,18 +220,18 @@ PAGE_TITLES = {
     "fribourg": ZONE_PAGE_TITLES["fribourg"],
     "romont": ZONE_PAGE_TITLES["romont"],
     "neuchatel": ZONE_PAGE_TITLES["neuchatel"],
-    "realisations": "Nos réalisations CVCS & sprinkler — Sopjani-tech Sàrl",
-    "merci": f"Demande envoyée | {COMPANY_NAME}",
-    "404": f"404 — Mauvais tuyau | {COMPANY_NAME}",
+    "realisations": "Réalisations CVCS en Suisse romande | Sopjani-tech Sàrl",
+    "merci": "Demande envoyée | Sopjani-tech Sàrl",
+    "404": f"404 - Mauvais tuyau | {COMPANY_NAME}",
 }
 
 SERVICES = [
-    ("chauffage", "Chauffage", "Conception, installation et dépannage de systèmes de chauffage."),
-    ("ventilation", "Ventilation", "Conception, installation et équilibrage de systèmes de ventilation."),
-    ("climatisation", "Climatisation", "Étude et installation de systèmes de climatisation."),
-    ("sanitaire", "Sanitaire", "Installations sanitaires, dépannage et rénovations en Suisse romande."),
-    ("depannage-sav", "Dépannage SAV", "Maintenance et dépannage de vos installations CVCS."),
-    ("sprinkler-protection-incendie", "Sprinkler / protection incendie", "Réseaux sprinkler en sous-traitance spécialisée."),
+    ("chauffage", "Chauffage", "Pompes à chaleur, chaudières, réseaux et émetteurs : étude, pose, mise en service et entretien."),
+    ("ventilation", "Ventilation", "Ventilation contrôlée simple ou double flux, monoblocs, réseaux de gaines et équilibrage des débits."),
+    ("climatisation", "Climatisation", "Climatisation split et multi-split, pompes à chaleur air-air réversibles."),
+    ("sanitaire", "Sanitaire", "Eau potable, eau chaude sanitaire, évacuations, chauffe-eau (boiler) et adoucisseurs."),
+    ("depannage-sav", "Dépannage SAV", "Dépannage, entretien périodique et service après-vente de vos installations CVCS."),
+    ("sprinkler-protection-incendie", "Sprinkler (sous-traitance)", "Montage de réseaux sprinkler en sous-traitance, selon les plans de l'entreprise sprinkler."),
 ]
 
 # Icônes SVG identiques sur desktop, mobile et pages prestations (Lucide, stroke linéaire).
@@ -394,7 +391,7 @@ ORG_SCHEMA = {
     "name": COMPANY_NAME,
     "legalName": COMPANY_NAME,
     "url": SITE,
-    "description": f"{CVCS_GROUP}, dépannage SAV et sprinkler en Suisse romande.",
+    "description": "Entreprise de chauffage, ventilation, climatisation et sanitaire (CVCS) basée à Romont FR. Installation, entretien, SAV et dépannage dans toute la Suisse romande.",
     "telephone": PHONE,
     "email": EMAIL,
     "address": {
@@ -437,7 +434,6 @@ ORG_SCHEMA = {
     "areaServed": [
         {"@type": "AdministrativeArea", "name": n} for _, n, _ in ZONES
     ] + [{"@type": "AdministrativeArea", "name": "Suisse romande"}],
-    "priceRange": "$$",
     "currenciesAccepted": "CHF",
     "inLanguage": "fr-CH",
     "logo": LOGO_SCHEMA,
@@ -450,7 +446,7 @@ WEBSITE_SCHEMA = {
     "@id": f"{SITE}/#website",
     "url": SITE,
     "name": COMPANY_NAME,
-    "description": f"{CVCS_GROUP} et dépannage en Suisse romande.",
+    "description": "Site de Sopjani-tech Sàrl, entreprise CVCS à Romont FR : chauffage, ventilation, climatisation, sanitaire et dépannage en Suisse romande.",
     "publisher": {"@id": f"{SITE}/#organization"},
     "inLanguage": "fr-CH",
     "potentialAction": {
@@ -487,11 +483,11 @@ HOME_ABOUT_TEASER = """
 def hero_side_panel():
     zone_links = "".join(f'<a class="zone-pill" href="/{z}/">{n}</a>' for z, n, _ in ZONES[:4])
     return f"""<aside class="hero-panel" aria-label="Contact et zones d'intervention">
-  <div class="panel-header"><span class="panel-header-text">Interventions près de vous</span></div>
+  <div class="panel-header"><span class="panel-header-text">Où intervient Sopjani-tech Sàrl</span></div>
   <div class="panel-body">
     <div class="panel-item">
       <div>
-        <div class="pi-name">Siège — {ADDRESS_LOCALITY}</div>
+        <div class="pi-name">Siège à {ADDRESS_LOCALITY}</div>
         <p class="pi-desc">{ADDRESS_FULL}</p>
       </div>
     </div>
@@ -503,7 +499,7 @@ def hero_side_panel():
     </div>
     <div class="panel-item">
       <div>
-        <div class="pi-name">Zones prioritaires</div>
+        <div class="pi-name">Zones</div>
         <div class="zone-links" style="margin-top:8px;">{zone_links}</div>
         <p class="pi-desc" style="margin-top:8px;"><a href="/zones-intervention/">Toutes les zones →</a></p>
       </div>
@@ -515,16 +511,16 @@ def hero_side_panel():
 def geo_presence_block(compact=False):
     zones = "".join(f'<a class="zone-pill" href="/{z}/">{n}</a>' for z, n, _ in ZONES)
     lead = (
-        f"Basés à {ADDRESS_FULL}, nous intervenons en Suisse romande pour l'installation, la maintenance et le dépannage CVCS."
+        f"Sopjani-tech Sàrl, entreprise CVCS basée {ADDRESS_FULL}, installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire dans toute la Suisse romande, avec une équipe mobile."
         if not compact else
-        f"Entreprise CVCS basée à {ADDRESS_LOCALITY}, active en Suisse romande."
+        "Sopjani-tech Sàrl, entreprise CVCS basée à Romont FR, intervient dans toute la Suisse romande."
     )
     return f"""<section class="geo-presence content-section{' alt' if not compact else ''}" aria-labelledby="geo-title">
   <div class="container">
     <span class="label">Proximité</span>
     <div class="rule"></div>
-    <h2 class="section-title" id="geo-title">Une entreprise CVCS près de vous en Suisse romande</h2>
-    <p class="section-lead">{lead} Contactez-nous pour vérifier la disponibilité dans votre commune.</p>
+    <h2 class="section-title" id="geo-title">Une entreprise CVCS de Romont, active dans toute la Suisse romande</h2>
+    <p class="section-lead">{lead}</p>
     <div class="zone-links">{zones}</div>
     <p style="margin-top:16px;"><a href="/contact/" class="text-link">Devis ou dépannage</a></p>
   </div>
@@ -532,13 +528,13 @@ def geo_presence_block(compact=False):
 
 
 def urgence_band():
-    return f"""<section class="urgence-band" aria-label="Dépannage urgent">
+    return f"""<section class="urgence-band" aria-label="Dépannage">
   <div class="container urgence-band__inner">
     <div class="urgence-band__content">
       {service_icon("depannage-sav", "urgence")}
       <div>
-        <p class="urgence-band__label">Dépannage urgent</p>
-        <p class="urgence-band__text">Panne de {CVCS_PROSE} ? Contactez-nous pour évaluer la situation et la disponibilité d'intervention.</p>
+        <p class="urgence-band__label">Dépannage</p>
+        <p class="urgence-band__text">Une panne de chauffage, de ventilation, de climatisation ou de sanitaire ? Appelez Sopjani-tech Sàrl et indiquez votre commune et ce qui est à l'arrêt.</p>
       </div>
     </div>
     <div class="urgence-band__actions">
@@ -593,30 +589,31 @@ def chauffagiste_local_block():
 
 # Photos de chantiers réels (fichier, largeur, hauteur, alt SEO, catégorie, légende)
 REALISATIONS = [
-    ("sprinkler-poste-controle.jpg", 960, 1280, "Poste de contrôle sprinkler avec tuyauterie rouge, vannes bleues et manomètres installé par Sopjani-tech Sàrl", "sprinkler", "Poste de contrôle sprinkler"),
-    ("sprinkler-technicien-brasure.jpg", 720, 1280, "Technicien de Sopjani-tech Sàrl soude au TIG sous station de chauffage à distance sur chantier", "sprinkler", "Soude au TIG sous station chauffage à distance"),
-    ("sprinkler-vanne-arret-secteur.jpg", 720, 1280, "Poste d'alarme sous eau d'un réseau sprinkler avec manomètres de contrôle, par Sopjani-tech Sàrl", "sprinkler", "Poste d'alarme sous eau"),
-    ("sprinkler-collecteur-rouges.jpg", 1280, 720, "Centrale sprinkler sous eau avec tuyauterie rouge et vannes en local technique, par Sopjani-tech Sàrl", "sprinkler", "Centrale sprinkler sous eau"),
-    ("sprinkler-vanne-seche-victaulic.jpg", 720, 1280, "Poste d'alarme sous air pour installation sprinkler, station Parking Nord, par Sopjani-tech Sàrl", "sprinkler", "Poste d'alarme sous air"),
-    ("sprinkler-vanne-alarme-humide.jpg", 720, 1280, "Poste d'alarme sous eau avec pompe de suppression et vanne d'arrêt générale d'un réseau sprinkler, par Sopjani-tech Sàrl", "sprinkler", "Poste d'alarme sous eau avec pompe de suppression"),
-    ("sanitaire-collecteur-galvanise.jpg", 1280, 720, "Test de débit sprinkler sur collecteur en acier galvanisé avec raccords laiton et vannes, par Sopjani-tech Sàrl", "sprinkler", "Test débit sprinkler"),
-    ("ventilation-unite-hvac-gaine.jpg", 1280, 720, "Unité de ventilation HVAC raccordée à une gaine souple par Sopjani-tech Sàrl", "ventilation", "Unité de ventilation HVAC"),
-    ("ventilation-conduit-galvanise-chantier.jpg", 1280, 720, "Conduit de ventilation en acier galvanisé installé sur chantier par Sopjani-tech Sàrl", "ventilation", "Conduit de ventilation galvanisé"),
-    ("ventilation-sanitaire-local-technique.jpg", 720, 1280, "Ventilation et pompe à chaleur installées en local technique par Sopjani-tech Sàrl", "ventilation", "Ventilation pompe à chaleur"),
-    ("tuyauterie-fabrication-atelier.jpg", 720, 1280, "Fabrication en atelier d'un assemblage de tuyauterie de chauffage par Sopjani-tech Sàrl", "chauffage", "Fabrication de tuyauterie chauffage en atelier"),
-    ("sanitaire-tuyauterie-plafond-collecteurs.jpg", 1600, 1200, "Tuyauterie sanitaire au plafond avec collecteurs en laiton installés par Sopjani-tech Sàrl", "sanitaire", "Tuyauterie plafond et collecteurs sanitaires"),
-    ("sanitaire-reseau-plafond-tableau.jpg", 1600, 1200, "Réseau technique au plafond et tableau de distribution sur chantier sanitaire Sopjani-tech Sàrl", "sanitaire", "Réseau plafond et tableau technique"),
-    ("sanitaire-collecteurs-laiton-isoles.jpg", 1600, 1200, "Collecteurs sanitaires en laiton avec tuyaux isolés raccordés au plafond par Sopjani-tech Sàrl", "sanitaire", "Collecteurs laiton et tuyaux isolés"),
-    ("sanitaire-local-technique-collecteurs.jpg", 1200, 1600, "Local technique avec collecteurs sanitaires et réseaux métalliques par Sopjani-tech Sàrl", "sanitaire", "Local technique collecteurs sanitaires"),
+    ("sprinkler-poste-controle.jpg", 960, 1280, "Poste de contrôle sprinkler avec tuyauterie rouge, vannes et manomètres, monté en sous-traitance par Sopjani-tech Sàrl", "sprinkler", "Poste de contrôle sprinkler"),
+    ("sprinkler-technicien-brasure.jpg", 720, 1280, "Technicien de Sopjani-tech Sàrl au travail sur une tuyauterie, sur chantier", "sprinkler", "Technicien sur chantier"),
+    ("sprinkler-vanne-arret-secteur.jpg", 720, 1280, "Poste d'alarme sous eau d'un réseau sprinkler avec manomètres de contrôle, monté en sous-traitance par Sopjani-tech Sàrl", "sprinkler", "Poste d'alarme sous eau"),
+    ("sprinkler-collecteur-rouges.jpg", 1280, 720, "Centrale sprinkler sous eau, tuyauterie rouge et vannes en local technique, montée en sous-traitance par Sopjani-tech Sàrl", "sprinkler", "Centrale sprinkler sous eau"),
+    ("sprinkler-poste-alarme-air.jpg", 720, 1280, "Poste d'alarme sous air d'une installation sprinkler, monté en sous-traitance par Sopjani-tech Sàrl", "sprinkler", "Poste d'alarme sous air"),
+    ("sprinkler-vanne-alarme-humide.jpg", 720, 1280, "Poste d'alarme sous eau avec pompe et vanne d'arrêt générale d'un réseau sprinkler, monté en sous-traitance par Sopjani-tech Sàrl", "sprinkler", "Poste d'alarme sous eau et vanne d'arrêt"),
+    ("sanitaire-collecteur-galvanise.jpg", 1280, 720, "Collecteur de distribution en acier galvanisé avec raccords et vannes, posé par Sopjani-tech Sàrl", "sprinkler", "Collecteur de distribution en acier galvanisé"),
+    ("ventilation-unite-hvac-gaine.jpg", 1280, 720, "Monobloc de ventilation raccordé à une gaine souple, posé par Sopjani-tech Sàrl", "ventilation", "Monobloc de ventilation"),
+    ("ventilation-conduit-galvanise-chantier.jpg", 1280, 720, "Conduit de ventilation en acier galvanisé posé sur chantier par Sopjani-tech Sàrl", "ventilation", "Conduit de ventilation galvanisé"),
+    ("ventilation-sanitaire-local-technique.jpg", 720, 1280, "Ventilation et pompe à chaleur en local technique, installées par Sopjani-tech Sàrl", "ventilation", "Ventilation et pompe à chaleur"),
+    ("chauffage-raccordement-cad.jpg", 960, 1274, "Raccordement primaire d'un chauffage à distance à une sous-station, réalisé par Sopjani-tech Sàrl", "chauffage", "Raccordement primaire au chauffage à distance"),
+    ("tuyauterie-fabrication-atelier.jpg", 720, 1280, "Assemblage de tuyauterie de chauffage préparé en atelier par Sopjani-tech Sàrl", "chauffage", "Tuyauterie de chauffage préparée en atelier"),
+    ("sanitaire-tuyauterie-plafond-collecteurs.jpg", 1600, 1200, "Tuyauterie sanitaire au plafond avec collecteurs en laiton, posée par Sopjani-tech Sàrl", "sanitaire", "Tuyauterie et collecteurs au plafond"),
+    ("sanitaire-reseau-plafond-tableau.jpg", 1600, 1200, "Réseau technique au plafond et tableau de distribution sur un chantier sanitaire de Sopjani-tech Sàrl", "sanitaire", "Réseau au plafond et tableau technique"),
+    ("sanitaire-collecteurs-laiton-isoles.jpg", 1600, 1200, "Collecteurs sanitaires en laiton et tuyaux isolés raccordés au plafond par Sopjani-tech Sàrl", "sanitaire", "Collecteurs en laiton et tuyaux isolés"),
+    ("sanitaire-local-technique-collecteurs.jpg", 1200, 1600, "Local technique avec collecteurs sanitaires et réseaux métalliques posés par Sopjani-tech Sàrl", "sanitaire", "Local technique et collecteurs sanitaires"),
     ("sanitaire-reseaux-sol-chantier.jpg", 1600, 1200, "Pose de réseaux sanitaires au sol sur chantier par Sopjani-tech Sàrl", "sanitaire", "Réseaux sanitaires au sol"),
-    ("sanitaire-tuyauterie-sol-raccords.jpg", 1600, 1200, "Tuyauterie sanitaire au sol avec raccords et supportage sur chantier Sopjani-tech Sàrl", "sanitaire", "Tuyauterie sanitaire au sol"),
-    ("sanitaire-bati-support-geberit.jpg", 1600, 1200, "Bâti-support sanitaire Geberit avec réseaux eau et évacuation installé par Sopjani-tech Sàrl", "sanitaire", "Bâti-support sanitaire Geberit"),
-    ("sanitaire-collecteur-bati-metallique.jpg", 1200, 1600, "Collecteur sanitaire sur bâti métallique avec tuyaux isolés par Sopjani-tech Sàrl", "sanitaire", "Collecteur sur bâti métallique"),
-    ("sanitaire-bati-technique-boitier.jpg", 1200, 1600, "Bâti technique sanitaire avec boîtier de distribution et raccords laiton par Sopjani-tech Sàrl", "sanitaire", "Bâti technique sanitaire"),
-    ("sanitaire-percements-gaines.jpg", 1600, 1200, "Percements béton et gaines pour réseaux sanitaires installés par Sopjani-tech Sàrl", "sanitaire", "Percements et gaines sanitaires"),
-    ("sanitaire-bati-wc-geberit-sigma.jpg", 1600, 1200, "Bâti-support WC Geberit Sigma avec colonne d'évacuation installé par Sopjani-tech Sàrl", "sanitaire", "Bâti-support WC Geberit"),
-    ("sanitaire-local-technique-tuyauterie.jpg", 1600, 1200, "Local technique sanitaire avec tuyauterie, manomètre et réseaux suspendus par Sopjani-tech Sàrl", "sanitaire", "Local technique sanitaire"),
-    ("sanitaire-collecteur-vannes-filtre.jpg", 1200, 1600, "Collecteur sanitaire avec vannes, filtre et compteur d'eau installé par Sopjani-tech Sàrl", "sanitaire", "Collecteur, vannes et filtre"),
+    ("sanitaire-tuyauterie-sol-raccords.jpg", 1600, 1200, "Tuyauterie sanitaire au sol avec raccords et supportage, chantier Sopjani-tech Sàrl", "sanitaire", "Tuyauterie sanitaire au sol"),
+    ("sanitaire-bati-support-geberit.jpg", 1600, 1200, "Bâti-support sanitaire avec réseaux d'eau et d'évacuation, posé par Sopjani-tech Sàrl", "sanitaire", "Bâti-support sanitaire"),
+    ("sanitaire-collecteur-bati-metallique.jpg", 1200, 1600, "Collecteur sanitaire sur bâti métallique avec tuyaux isolés, posé par Sopjani-tech Sàrl", "sanitaire", "Collecteur sur bâti métallique"),
+    ("sanitaire-bati-technique-boitier.jpg", 1200, 1600, "Bâti technique sanitaire avec boîtier de distribution et raccords en laiton, posé par Sopjani-tech Sàrl", "sanitaire", "Bâti technique sanitaire"),
+    ("sanitaire-percements-gaines.jpg", 1600, 1200, "Percements dans le béton et gaines pour réseaux sanitaires, chantier Sopjani-tech Sàrl", "sanitaire", "Percements et gaines"),
+    ("sanitaire-bati-wc-geberit-sigma.jpg", 1600, 1200, "Bâti-support WC avec colonne d'évacuation, posé par Sopjani-tech Sàrl", "sanitaire", "Bâti-support WC et colonne d'évacuation"),
+    ("sanitaire-local-technique-tuyauterie.jpg", 1600, 1200, "Local technique sanitaire avec tuyauterie, manomètre et réseaux suspendus, chantier Sopjani-tech Sàrl", "sanitaire", "Local technique sanitaire"),
+    ("sanitaire-collecteur-vannes-filtre.jpg", 1200, 1600, "Collecteur sanitaire avec vannes, filtre et compteur d'eau, posé par Sopjani-tech Sàrl", "sanitaire", "Collecteur, vannes et filtre"),
 ]
 
 REALISATIONS_BY_CAT = {}
@@ -630,24 +627,24 @@ CASE_STUDIES = [
         "location": "Suisse romande",
         "service": "Sprinkler",
         "href": "/sprinkler-protection-incendie/",
-        "summary": "Collecteurs rouges, postes d'alarme et manomètres en local technique.",
-        "image": "sprinkler-collecteur-rouges.jpg",
+        "summary": "Réseau sous eau avec postes d'alarme et manomètres en local technique, monté en sous-traitance.",
+        "image": "sprinkler-collecteur-rouges.jpg"
     },
     {
         "title": "Poste d'alarme sous air",
-        "location": "Parking Nord",
+        "location": "Suisse romande",
         "service": "Sprinkler",
         "href": "/sprinkler-protection-incendie/",
-        "summary": "Station sprinkler sous air avec vanne et contrôles d'alarme.",
-        "image": "sprinkler-vanne-seche-victaulic.jpg",
+        "summary": "Poste d'alarme sous air et réseau sprinkler, montés en sous-traitance.",
+        "image": "sprinkler-poste-alarme-air.jpg"
     },
     {
         "title": "Conduits de ventilation galvanisés",
         "location": "Suisse romande",
         "service": "Ventilation",
         "href": "/ventilation/",
-        "summary": "Pose de gaines en acier galvanisé sur chantier tertiaire.",
-        "image": "ventilation-conduit-galvanise-chantier.jpg",
+        "summary": "Pose de gaines en acier galvanisé sur chantier.",
+        "image": "ventilation-conduit-galvanise-chantier.jpg"
     },
     {
         "title": "Local technique sanitaire",
@@ -655,40 +652,40 @@ CASE_STUDIES = [
         "service": "Sanitaire",
         "href": "/sanitaire/",
         "summary": "Collecteurs, réseaux métalliques et distribution en local technique.",
-        "image": "sanitaire-local-technique-collecteurs.jpg",
+        "image": "sanitaire-local-technique-collecteurs.jpg"
     },
     {
-        "title": "Tuyauterie sanitaire plafond",
+        "title": "Tuyauterie sanitaire au plafond",
         "location": "Suisse romande",
         "service": "Sanitaire",
         "href": "/sanitaire/",
-        "summary": "Réseaux au plafond avec collecteurs laiton et supportage.",
-        "image": "sanitaire-tuyauterie-plafond-collecteurs.jpg",
+        "summary": "Réseaux au plafond avec collecteurs en laiton et supportage.",
+        "image": "sanitaire-tuyauterie-plafond-collecteurs.jpg"
     },
     {
-        "title": "Fabrication tuyauterie chauffage",
+        "title": "Tuyauterie de chauffage préparée en atelier",
         "location": "Atelier",
         "service": "Chauffage",
         "href": "/chauffage/",
-        "summary": "Assemblage de tuyauterie de chauffage préparé en atelier.",
-        "image": "tuyauterie-fabrication-atelier.jpg",
+        "summary": "Assemblage de tuyauterie de chauffage préparé en atelier avant la pose.",
+        "image": "tuyauterie-fabrication-atelier.jpg"
     },
     {
-        "title": "Unité de ventilation HVAC",
+        "title": "Monobloc de ventilation",
         "location": "Suisse romande",
         "service": "Ventilation",
         "href": "/ventilation/",
-        "summary": "Unité HVAC raccordée à une gaine souple en local technique.",
-        "image": "ventilation-unite-hvac-gaine.jpg",
+        "summary": "Monobloc de ventilation raccordé à une gaine souple en local technique.",
+        "image": "ventilation-unite-hvac-gaine.jpg"
     },
     {
-        "title": "Bâti-support WC Geberit",
+        "title": "Bâti-support WC",
         "location": "Suisse romande",
         "service": "Sanitaire",
         "href": "/sanitaire/",
-        "summary": "Installation bâti-support Geberit Sigma avec colonne d'évacuation.",
-        "image": "sanitaire-bati-wc-geberit-sigma.jpg",
-    },
+        "summary": "Bâti-support WC avec colonne d'évacuation.",
+        "image": "sanitaire-bati-wc-geberit-sigma.jpg"
+    }
 ]
 
 
@@ -701,7 +698,7 @@ def case_card_html(case, *, heading="h3"):
     href = case["href"]
     return f"""<article class="case-card">
   <a class="case-card__media" href="/realisations/#cas-chantiers" tabindex="-1">
-    {responsive_img(f"/assets/realisations/{img}", f"{title} — {svc}, {loc}", 640, 480, sizes=CARD_SIZES)}
+    {responsive_img(f"/assets/realisations/{img}", f"{title}, {svc}, {loc}", 640, 480, sizes=CARD_SIZES)}
   </a>
   <div class="case-card__body">
     <p class="case-card__meta"><span>{svc}</span> · <span>{loc}</span></p>
@@ -756,7 +753,7 @@ def realisations_section(cat, limit=None):
 
 # Categories d'images pour le carousel magnétique par prestation.
 SERVICE_CAROUSEL_CATS = {
-    "chauffage": ["chauffage", "ventilation"],
+    "chauffage": ["chauffage"],
     "ventilation": ["ventilation"],
     "climatisation": [],  # pas de photos dédiées pour l'instant (voir /realisations/)
     "sanitaire": ["sanitaire"],
@@ -1007,10 +1004,10 @@ def header(*, show_seat=True):
     </div>"""
     if show_seat:
         topbar_left = (
-            f'Société basée à <a href="/romont/">{ADDRESS_LOCALITY}</a> — Interventions en Suisse romande'
+            f'Sopjani-tech Sàrl, siège à <a href="/romont/">{ADDRESS_LOCALITY}</a>. Interventions dans toute la Suisse romande.'
         )
     else:
-        topbar_left = "Interventions en Suisse romande"
+        topbar_left = "Interventions dans toute la Suisse romande."
     header_phone_svg = (
         '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
         '<path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/>'
@@ -1144,7 +1141,7 @@ def footer():
       <a href="/" class="footer-logo-wrap">
         <img class="logo-img logo-img--responsive" src="{LOGO_FOOTER}" alt="{COMPANY_NAME}" width="120" height="36" loading="lazy" decoding="async">
       </a>
-      <p class="site-footer__tagline">{CVCS_GROUP} · Dépannage SAV · Suisse romande</p>
+      <p class="site-footer__tagline">Chauffage, ventilation, climatisation, sanitaire et dépannage en Suisse romande</p>
     </div>
     <div class="site-footer__rows">
       <div class="site-footer__row">
@@ -1177,7 +1174,7 @@ def footer():
           <li><a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a></li>
           <li><a href="{MAP_URL}" target="_blank" rel="noopener noreferrer">{ADDRESS_FULL}</a></li>
           <li>{HOURS}</li>
-          <li><a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">{google_reviews_proof_label()}</a></li>
+          <li><a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">Fiche Google</a></li>
         </ul>
       </div>
     </div>
@@ -1197,7 +1194,7 @@ def footer():
 def cookie_banner():
     # Barre compacte (mobile) / carte bas-gauche (desktop) : position fixe, aucun voile, zéro CLS.
     return """<div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Information sur les cookies" hidden>
-  <p class="cookie-banner__text">Cookies de statistiques, au choix. <a href="/politique-confidentialite/">En savoir plus</a></p>
+  <p class="cookie-banner__text">Ce site utilise des cookies de mesure d'audience si vous les acceptez. <a href="/politique-confidentialite/">En savoir plus</a></p>
   <div class="cookie-banner__actions">
     <button type="button" class="cookie-banner__btn" id="cookieRefuse">Refuser</button>
     <button type="button" class="cookie-banner__btn" id="cookieAccept">Accepter</button>
@@ -1307,55 +1304,17 @@ def svc_section(tone, section_id, title, inner, lead="", narrow=True, heading_id
 </section>"""
 
 
-def google_reviews_stats():
-    """Note et nombre d'avis Google réels (GOOGLE_REVIEWS) — pas de chiffres inventés."""
-    n = len(GOOGLE_REVIEWS)
-    if not n:
-        return "—", 0
-    avg = round(sum(r["rating"] for r in GOOGLE_REVIEWS) / n, 1)
-    # Toujours une décimale FR (ex. 5,0) — aligné sur le bloc avis
-    avg_disp = f"{avg:.1f}".replace(".", ",")
-    return avg_disp, n
-
-
-def google_reviews_proof_label():
-    """Libellé unique partout : « 5,0/5 · 2 avis » (len(GOOGLE_REVIEWS) uniquement)."""
-    avg_disp, n = google_reviews_stats()
-    if not n:
-        return "Avis Google"
-    return f"{avg_disp}/5 · {n} avis"
-
-
 def trust_strip():
-    """Preuves de confiance compactes — avis Google réels + zones (pas de stats inventées)."""
+    """Zones d'intervention — sans badge d'avis chiffré."""
     zone_list = "".join(f'<li><a href="/{z}/">{n}</a></li>' for z, n, _ in ZONES)
-    avg_disp, n = google_reviews_stats()
-    google_item = ""
-    if n:
-        google_item = f"""<div class="trust-item trust-item--google">
-      <strong>{avg_disp}/5</strong>
-      <span><a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">{n} avis Google</a></span>
-    </div>"""
-    return f"""<section class="trust-bar site-trust" aria-label="Preuves de confiance">
+    return f"""<section class="trust-bar site-trust" aria-label="Zones d'intervention">
   <div class="container trust-bar-grid trust-bar-grid--factual">
-    {google_item}
     <div class="trust-item trust-item--zones">
       <strong>Zones d'intervention</strong>
       <ul>{zone_list}</ul>
     </div>
   </div>
 </section>"""
-
-
-def _stars_svg(rating=5):
-    """Étoiles accessibles (5 max) — SVG inline, pas d’emoji."""
-    full = max(0, min(5, int(rating)))
-    star = (
-        '<svg class="g-review__star" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false">'
-        '<path fill="currentColor" d="M12 2.5l2.9 5.88 6.49.94-4.7 4.58 1.11 6.47L12 17.77l-5.8 3.05 1.11-6.47-4.7-4.58 6.49-.94L12 2.5z"/>'
-        "</svg>"
-    )
-    return f'<span class="g-review__stars" role="img" aria-label="{full} sur 5">{star * full}</span>'
 
 
 def google_g_mark():
@@ -1371,8 +1330,7 @@ def google_g_mark():
 
 def google_reviews_section(*, heading_id="avis-google-title"):
     """Bloc avis Google — citations éditoriales + lien fiche (pas de widget générique)."""
-    avg_disp, n = google_reviews_stats()
-    if not n:
+    if not GOOGLE_REVIEWS:
         return ""
     items = []
     for r in GOOGLE_REVIEWS:
@@ -1384,9 +1342,8 @@ def google_reviews_section(*, heading_id="avis-google-title"):
     <div class="g-review__who">
       <cite class="g-review__name">{r["author"]}</cite>
       {badge}
-      <p class="g-review__when"><time datetime="{r["date_published"]}">{r["date_label"]}</time> · via Google</p>
+      <p class="g-review__when">via Google</p>
     </div>
-    {_stars_svg(r["rating"])}
   </div>
   <p class="g-review__body">« {r["body"]} »</p>
 </blockquote>"""
@@ -1398,7 +1355,6 @@ def google_reviews_section(*, heading_id="avis-google-title"):
         {google_g_mark()}
         <div>
           <h2 class="section-title" id="{heading_id}">Avis clients Google</h2>
-          <p class="g-reviews__score"><strong>{avg_disp}/5</strong> · {n} avis affichés · source Google</p>
         </div>
       </div>
       <a href="{GOOGLE_BUSINESS_URL}" class="btn btn-secondary track-google" target="_blank" rel="noopener noreferrer">Voir la fiche Google</a>
@@ -1416,11 +1372,11 @@ def hero_image_for(key):
 
 # Alt factuels des photos hero (distincts du H1 — voir scripts/build-hero-from-realisations.py)
 HERO_IMAGE_ALTS = {
-    "chauffage": "Fabrication en atelier d'un assemblage de tuyauterie de chauffage par Sopjani-tech Sàrl",
-    "ventilation": "Conduit de ventilation en acier galvanisé installé sur chantier par Sopjani-tech Sàrl",
-    "sanitaire": "Local technique avec collecteurs sanitaires et réseaux métalliques par Sopjani-tech Sàrl",
-    "depannage-sav": "Local technique sanitaire avec tuyauterie, manomètre et réseaux suspendus par Sopjani-tech Sàrl",
-    "sprinkler-protection-incendie": "Centrale sprinkler sous eau avec tuyauterie rouge et vannes en local technique, par Sopjani-tech Sàrl",
+    "chauffage": "Assemblage de tuyauterie de chauffage préparé en atelier par Sopjani-tech Sàrl",
+    "ventilation": "Conduit de ventilation en acier galvanisé posé sur chantier par Sopjani-tech Sàrl",
+    "sanitaire": "Local technique avec collecteurs sanitaires et réseaux métalliques posés par Sopjani-tech Sàrl",
+    "depannage-sav": "Local technique sanitaire avec tuyauterie, manomètre et réseaux suspendus, chantier Sopjani-tech Sàrl",
+    "sprinkler-protection-incendie": "Réseau sprinkler à tuyauterie rouge et vannes en local technique, monté en sous-traitance par Sopjani-tech Sàrl",
 }
 
 
@@ -1558,7 +1514,7 @@ def page_hero(label, h1, sub, *, icon_html="", primary_href="/contact/", primary
 </section>"""
 
 
-def cta_band(title="Besoin d'un devis ou d'un dépannage ?", text="Contactez-nous pour décrire votre besoin. Nous vous répondrons dans les meilleurs délais.", *, phone_first=False):
+def cta_band(title="Besoin d'un devis ou d'un dépannage ?", text=f"Décrivez votre bâtiment et vos travaux par le formulaire, ou appelez le {PHONE_DISP}. Pour une panne en cours, le téléphone reste le plus simple.", *, phone_first=False):
     if phone_first:
         buttons = f"""<a href="tel:{PHONE}" class="btn btn-urgence track-phone">Appeler · {PHONE_DISP}</a>
     <a href="/contact/#contact-form" class="btn btn-brand btn-brand--on-dark track-devis">Demander un devis</a>"""
@@ -1804,22 +1760,22 @@ def zone_action_paths(place):
     """3 rangées d'action (pas de cards) — pages zone."""
     paths = [
         (
-            "Climatisation",
-            "Étude, pose et entretien — split, multi-split, PAC air-air.",
-            "/climatisation/",
-            "Voir",
-            "",
-        ),
-        (
             "Chauffage",
-            "Installation, entretien et dépannage — chaudières et pompes à chaleur.",
+            "Pompe à chaleur ou chaudière : pose, entretien et dépannage.",
             "/chauffage/",
             "Voir",
             "",
         ),
         (
+            "Climatisation",
+            "Split, multi-split et pompes à chaleur air-air réversibles.",
+            "/climatisation/",
+            "Voir",
+            "",
+        ),
+        (
             "Dépannage",
-            "Panne en cours ? Appelez pour une intervention rapide.",
+            "Pour une panne en cours, appelez directement.",
             f"tel:{PHONE}",
             "Appeler",
             "zone-action--urgent",
@@ -1876,14 +1832,13 @@ def zone_proof_quote():
     # Préférer un avis qui mentionne le chantier / dépannage si possible
     review = next((r for r in GOOGLE_REVIEWS if "panne" in r["body"].lower() or "chauffage" in r["body"].lower()), GOOGLE_REVIEWS[0])
     return f"""<figure class="zone-quote">
-  {_stars_svg(review["rating"])}
   <blockquote cite="{GOOGLE_BUSINESS_URL}">
     <p>« {review["body"]} »</p>
   </blockquote>
   <figcaption class="zone-quote__cap">
     <cite>{review["author"]}</cite>
     <span aria-hidden="true">·</span>
-    <a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">{google_reviews_proof_label()}</a>
+    <a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">via Google</a>
   </figcaption>
 </figure>"""
 
@@ -1917,12 +1872,21 @@ def zone_page(slug, name, region, title, desc, h1, local_text, faq, svc_slugs, r
         faq_trim.append((q, a))
         if len(faq_trim) >= 5:
             break
-    # Hors /romont/, le corps et le bandeau ne citent pas la ville du siège.
     show_seat = slug == "romont"
-    seat_note = (
-        f"Siège à <strong>{ADDRESS_FULL}</strong> — équipe mobile. "
-        if show_seat
-        else ""
+    if show_seat:
+        geo_note = (
+            f"Siège à {ADDRESS_FULL}. {COMPANY_NAME} intervient depuis Romont dans toute la Suisse romande. "
+            f'<a href="tel:{PHONE}" class="track-phone">Appelez le {PHONE_DISP}</a> pour décrire votre projet.'
+        )
+    else:
+        geo_note = (
+            f"{COMPANY_NAME} intervient depuis Romont dans toute la Suisse romande, y compris {place}. "
+            f'<a href="tel:{PHONE}" class="track-phone">Appelez le {PHONE_DISP}</a> pour décrire votre projet.'
+        )
+    subsidy = (
+        '<h2 class="section-title">Aides et subventions</h2>'
+        "<p>Selon le canton et le bâtiment, certains travaux de chauffage ou de ventilation peuvent être éligibles aux aides du Programme Bâtiments ou de programmes cantonaux/communaux (sous réserve des conditions en vigueur et d'une demande déposée avant le début des travaux).</p>"
+        "<p>Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation ou de demande de subvention (déposé par vous, votre architecte ou votre bureau technique).</p>"
     )
     body = f"""
 {hero}
@@ -1931,8 +1895,9 @@ def zone_page(slug, name, region, title, desc, h1, local_text, faq, svc_slugs, r
   <div class="container prose-block">
     <h2 class="section-title" id="local-title">{local_heading or f"Interventions dans {region}"}</h2>
     {local_text}
+    {subsidy}
     {zone_proof_quote()}
-    <p class="geo-local-note">{seat_note}{COMPANY_NAME} intervient dans toute la Suisse romande, y compris {place}. <a href="tel:{PHONE}" class="track-phone">Appelez le {PHONE_DISP}</a> pour discuter de votre projet.</p>
+    <p class="geo-local-note">{geo_note}</p>
   </div>
 </section>
 {zone_regional_project_block(ZONE_REGIONAL_PROJECTS.get(slug))}
@@ -1943,7 +1908,7 @@ def zone_page(slug, name, region, title, desc, h1, local_text, faq, svc_slugs, r
     {faq_html(faq_trim)}
   </div>
 </section>
-{cta_band(f"Un projet {place} ?", f"Appelez le {PHONE_DISP} ou décrivez votre besoin par WhatsApp / formulaire.", phone_first=True)}"""
+{cta_band(f"Un projet {place} ?", f"Appelez le {PHONE_DISP} ou décrivez votre bâtiment et vos travaux dans le formulaire de demande.", phone_first=True)}"""
     graph = base_graph(title, desc, SITE + url, crumbs, faq_trim)
     write_page([slug, "index.html"], page_shell(title, desc, SITE + url, graph, body, crumbs, show_seat=show_seat))
 
@@ -1959,25 +1924,25 @@ def svc_strip_card(slug, name, tag):
 
 
 def path_strip_html():
-    """3 chemins clairs : Installation / Maintenance / Dépannage."""
+    """3 chemins : Installation, entretien ou dépannage."""
     paths = [
         (
             "Installation",
-            "Étude, pose et mise en service de vos systèmes CVCS.",
+            "Sopjani-tech Sàrl étudie, pose et met en service vos installations de chauffage, de ventilation, de climatisation et de sanitaire.",
             "/contact/#contact-form",
             "Demander un devis",
             "path-card--install",
         ),
         (
-            "Maintenance",
-            "Entretien préventif pour fiabilité et conformité.",
+            "Entretien et SAV",
+            "Une intervention ponctuelle ou un contrat d'entretien, selon votre installation.",
             "/contact/#contact-form",
-            "Planifier un entretien",
+            "Demander un entretien",
             "path-card--maint",
         ),
         (
             "Dépannage",
-            "Intervention rapide en cas de panne — appelez-nous.",
+            "Pour une panne en cours, appelez directement.",
             f"tel:{PHONE}",
             f"Appeler · {PHONE_DISP}",
             "path-card--urgent",
@@ -1992,11 +1957,11 @@ def path_strip_html():
             f'<span class="path-card__lead">{lead}</span>'
             f'<span class="path-card__cta">{cta} →</span></a>'
         )
-    return f"""<section class="path-strip" aria-label="Comment pouvons-nous vous aider ?">
+    return f"""<section class="path-strip" aria-label="Choisir votre besoin">
   <div class="container">
     <div class="path-strip__head">
-      <h2 class="section-title">Installation · Maintenance · Dépannage</h2>
-      <p class="section-lead">Choisissez votre besoin — on vous oriente immédiatement.</p>
+      <h2 class="section-title">Installation, entretien ou dépannage</h2>
+      <p class="section-lead">Choisissez votre besoin.</p>
     </div>
     <div class="path-grid">{"".join(cards)}</div>
     <p class="path-strip__more"><a href="/prestations/" class="text-link">Toutes les prestations</a></p>
@@ -2021,73 +1986,95 @@ def smart_contact_form_html():
     <input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+41 79 …">
   </div>
   <div class="form-field">
-    <label for="need">Besoin <span class="form-required" aria-hidden="true">*</span></label>
+    <label for="need">Type de travaux <span class="form-required" aria-hidden="true">*</span></label>
     <select id="need" name="need" required>
-      <option value="" disabled selected>Choisir un besoin</option>
+      <option value="" disabled selected>Choisir</option>
       <option value="Chauffage">Chauffage</option>
       <option value="Ventilation">Ventilation</option>
       <option value="Climatisation">Climatisation</option>
       <option value="Sanitaire">Sanitaire</option>
+      <option value="Entretien ou SAV">Entretien ou SAV</option>
       <option value="Dépannage">Dépannage</option>
-      <option value="Sprinkler / protection incendie (sous-traitance)">Sprinkler — sous-traitance</option>
+      <option value="Sprinkler (sous-traitance)">Sprinkler (sous-traitance)</option>
     </select>
   </div>
   <div class="form-field">
-    <label for="email">Email <span class="form-optional">(optionnel)</span></label>
+    <label for="email">E-mail <span class="form-optional">(facultatif)</span></label>
     <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.ch">
   </div>
   <div class="form-field">
-    <label for="canton">Canton / Commune <span class="form-optional">(optionnel)</span></label>
-    <input id="canton" name="canton" type="text" placeholder="Ex. Lausanne, Vaud">
+    <label for="canton">Commune <span class="form-optional">(facultatif)</span></label>
+    <input id="canton" name="canton" type="text" placeholder="Ex. Bulle, Lausanne, Sion">
   </div>
   <fieldset class="form-urgency">
-    <legend class="form-urgency__legend">Urgence <span class="form-optional">(optionnel)</span></legend>
-    <div class="form-choice-grid form-choice-grid--2" role="radiogroup" aria-label="Urgence">
-      <label class="form-choice form-choice--urgent"><input type="radio" name="urgency" value="Urgent"><span>Oui — panne en cours</span></label>
-      <label class="form-choice"><input type="radio" name="urgency" value="Non urgent"><span>Non — devis / planification</span></label>
+    <legend class="form-urgency__legend">Panne en cours ? <span class="form-optional">(facultatif)</span></legend>
+    <div class="form-choice-grid form-choice-grid--2" role="radiogroup" aria-label="Panne en cours">
+      <label class="form-choice form-choice--urgent"><input type="radio" name="urgency" value="Urgent"><span>Oui, une installation est à l'arrêt</span></label>
+      <label class="form-choice"><input type="radio" name="urgency" value="Non urgent"><span>Non, devis ou travaux à planifier</span></label>
     </div>
     <div class="form-urgent-cta" data-urgent-cta hidden>
-      <p>Pour une panne en cours, appelez-nous directement :</p>
+      <p>Pour une panne en cours, appelez directement :</p>
       <a href="tel:{PHONE}" class="btn btn-urgence track-phone">Appeler · {PHONE_DISP}</a>
       <a href="{WA}" class="btn btn-secondary track-whatsapp" target="_blank" rel="noopener noreferrer">WhatsApp</a>
     </div>
   </fieldset>
   <div class="form-field">
-    <label for="message">Message <span class="form-optional">(optionnel)</span></label>
-    <textarea id="message" name="message" rows="4" placeholder="Précisez le bâtiment, la panne ou le projet…"></textarea>
+    <label for="message">Message <span class="form-optional">(facultatif)</span></label>
+    <textarea id="message" name="message" rows="4" placeholder="Type de bâtiment, installation en place, travaux souhaités ou panne constatée…"></textarea>
   </div>
   <p class="form-required-note"><span class="form-required" aria-hidden="true">*</span> Champs obligatoires</p>
   <button type="submit" class="btn btn-brand track-form-submit">Envoyer la demande</button>
+  <p class="form-privacy">Vos données servent uniquement à traiter votre demande. Voir la <a href="/politique-confidentialite/">politique de confidentialité</a>.</p>
   <p class="form-feedback" role="status" aria-live="polite" hidden></p>
 </form>"""
 
 
 def build_home():
-    cases_html = case_studies_grid(CASE_STUDIES, limit=4, heading="h3")
+    by_title = {c["title"]: c for c in CASE_STUDIES}
+    home_cases = [
+        by_title["Tuyauterie de chauffage préparée en atelier"],
+        by_title["Conduits de ventilation galvanisés"],
+        by_title["Local technique sanitaire"],
+        by_title["Centrale sprinkler sous eau"],
+    ]
+    cases_html = case_studies_grid(home_cases, heading="h3")
     faq = [
-        ("Comment obtenir un devis ?", "Via le formulaire contact (quelques questions) ou par téléphone. Le devis est gratuit et sans engagement."),
-        ("Intervenez-vous en dépannage ?", f"Oui, en {CVCS_PROSE} en Suisse romande. Appelez le {PHONE_DISP} pour une panne en cours. Horaires : {HOURS}."),
-        ("Dans quelles zones intervenez-vous ?", f"Genève, Vaud, Lausanne, Nyon, Valais, Fribourg et alentours. Siège à <a href=\"/romont/\">{ADDRESS_LOCALITY}</a>."),
+        (
+            "Comment obtenir un devis pour des travaux de chauffage, de ventilation, de climatisation ou de sanitaire ?",
+            f"Décrivez votre bâtiment et vos travaux dans le formulaire de demande, ou appelez le {PHONE_DISP}. Sopjani-tech Sàrl vous remet ensuite un devis clair, qui explique la nature et le coût des travaux avant l'intervention.",
+        ),
+        (
+            "Sopjani-tech Sàrl intervient-elle en dépannage ?",
+            f"Oui. Sopjani-tech Sàrl assure un dépannage sur les installations de chauffage, de ventilation, de climatisation et de sanitaire. Pour une panne en cours, appelez le {PHONE_DISP}.",
+        ),
+        (
+            "Dans quelles régions Sopjani-tech Sàrl intervient-elle ?",
+            "Depuis son siège de Romont FR, Sopjani-tech Sàrl intervient dans toute la Suisse romande : Fribourg, Vaud, Genève, Valais et Neuchâtel.",
+        ),
+        (
+            "Proposez-vous l'entretien des installations ?",
+            "Oui. Sopjani-tech Sàrl assure l'entretien périodique et le SAV, ponctuellement ou dans le cadre d'un contrat d'entretien. La fréquence et les délais sont convenus avec vous selon votre installation.",
+        ),
     ]
     body = f"""
 <section class="hero hero--photo" aria-labelledby="hero-h1">
   <div class="hero-media">
-    {responsive_img("/assets/heroes/home.png", "Centrale sprinkler installée par Sopjani-tech Sàrl — chantier réel en Suisse romande", 1672, 941, sizes=HERO_SIZES, loading="eager", fetchpriority="high")}
+    {responsive_img("/assets/heroes/home.png", "Réseau sprinkler en local technique, monté en sous-traitance par Sopjani-tech Sàrl en Suisse romande", 1672, 941, sizes=HERO_SIZES, loading="eager", fetchpriority="high")}
   </div>
   <div class="hero-shade" aria-hidden="true"></div>
   <div class="container hero-inner">
     <div class="hero-content">
       <p class="hero-eyebrow">Suisse romande</p>
       <h1 id="hero-h1">Chauffage, ventilation, climatisation et sanitaire en Suisse romande</h1>
-      <p class="hero-sub">Projets CVCS de l'étude à la réalisation — villas, immeubles et appels d'offres en Suisse romande.</p>
+      <p class="hero-sub">Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire, pour les villas, les immeubles et les bâtiments professionnels de toute la Suisse romande.</p>
       <div class="hero-ctas">
         <a href="/contact/#contact-form" class="btn btn-brand btn-brand--on-dark track-devis">Demander un devis</a>
-        <a href="tel:{PHONE}" class="btn btn-urgence track-phone">Dépannage urgent</a>
+        <a href="tel:{PHONE}" class="btn btn-urgence track-phone">Dépannage</a>
       </div>
       <ul class="hero-trust">
-        <li>Devis gratuit</li>
-        <li><a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">{google_reviews_proof_label()}</a></li>
-        <li>Normes suisses</li>
+        <li>Siège à Romont FR</li>
+        <li>Dépannage</li>
+        <li>Toute la Suisse romande</li>
       </ul>
     </div>
   </div>
@@ -2099,7 +2086,7 @@ def build_home():
 <section class="home-cases" aria-labelledby="cases-title">
   <div class="container">
     <div class="home-realisations__head">
-      <h2 class="section-title" id="cases-title">Cas chantiers</h2>
+      <h2 class="section-title" id="cases-title">Chantiers réalisés</h2>
       <a href="/realisations/#cas-chantiers" class="text-link">Toutes les réalisations</a>
     </div>
     {cases_html}
@@ -2112,12 +2099,11 @@ def build_home():
   <div class="container about-split-grid">
     <div class="about-copy">
       <span class="label label--brand">À propos</span>
-      <h2 class="section-title" id="about-title">Un interlocuteur, du devis à la mise en service.</h2>
-      <p>Étude, installation et suivi avec devis clairs et selon les normes SIA et les directives AEAI applicables.</p>
-      <p>Siège à <a href="/romont/">{ADDRESS_FULL}</a> — équipe mobile en Suisse romande.</p>
+      <h2 class="section-title" id="about-title">Une entreprise CVCS de Romont, de l'étude à la mise en service</h2>
+      <p>Sopjani-tech Sàrl, fondée en 2025, réunit une dizaine de personnes à Romont FR. L'équipe étudie, installe, met en service et entretient vos installations, avec un devis clair avant l'intervention.</p>
+      <p>Siège à <a href="/romont/">{ADDRESS_FULL}</a>, interventions dans toute la Suisse romande.</p>
       <p class="about-copy-links">
-        <a href="/a-propos/" class="text-link">Présentation</a>
-        <a href="/contact/#contact-form" class="text-link track-devis">Demander un devis</a>
+        <a href="/a-propos/" class="text-link">Voir la page À propos</a>
       </p>
     </div>
     <div class="about-photo-duo">
@@ -2125,7 +2111,7 @@ def build_home():
         {responsive_img("/assets/equipe/equipe-soudure-logo-dos.jpg", "Technicien Sopjani-tech Sàrl en intervention", 900, 900, sizes=TEAM_SIZES)}
       </figure>
       <figure class="about-photo">
-        {responsive_img("/assets/equipe/equipe-formation-logo-dos.jpg", "Collaborateur Sopjani-tech Sàrl en formation", 775, 1024, sizes=TEAM_SIZES)}
+        {responsive_img("/assets/equipe/equipe-formation-logo-dos.jpg", "Collaborateur de Sopjani-tech Sàrl sur un chantier", 775, 1024, sizes=TEAM_SIZES)}
       </figure>
     </div>
   </div>
@@ -2148,9 +2134,18 @@ def build_home():
 
 def build_prestations():
     faq = [
-        ("Quelles prestations CVCS proposez-vous ?", f"{CVCS_GROUP}, ainsi que dépannage SAV et sprinkler en sous-traitance."),
-        ("Comment choisir la bonne prestation ?", "Chaque page prestation détaille les problématiques traitées et les interventions courantes. En cas de doute, décrivez votre bâtiment et votre besoin via notre page contact : nous vous orienterons vers la prestation adaptée."),
-        ("Intervenez-vous en Suisse romande ?", f"Oui, principalement à Genève, Vaud, Lausanne, Nyon, Valais et Fribourg. Siège à {ADDRESS_LOCALITY}."),
+        (
+            "Quelles prestations Sopjani-tech Sàrl propose-t-elle ?",
+            "Sopjani-tech Sàrl installe, entretient et dépanne les installations de chauffage, de ventilation, de climatisation et de sanitaire, y compris les thermostats, le traitement d'eau, les adoucisseurs et la géothermie. L'entreprise monte aussi des réseaux sprinkler en sous-traitance.",
+        ),
+        (
+            "Travaillez-vous en construction neuve et en rénovation ?",
+            "Oui, Sopjani-tech Sàrl intervient en construction neuve et en rénovation, pour les particuliers comme pour les bureaux d'architectes, les promoteurs, les PPE, les régies et les gérances.",
+        ),
+        (
+            "Pouvez-vous reprendre l'entretien d'une installation existante ?",
+            "Oui. Sopjani-tech Sàrl assure l'entretien périodique, le dépannage et le SAV de votre installation, ponctuellement ou dans le cadre d'un contrat d'entretien convenu avec vous.",
+        ),
     ]
     # Alternance white ↔ muted : CVCS (blanc) → SAV/sprinkler (.alt) → FAQ (blanc) → normes → CTA
     cvcs_slugs = {"chauffage", "ventilation", "climatisation", "sanitaire"}
@@ -2162,23 +2157,24 @@ def build_prestations():
     )
     hero = page_hero(
         "Prestations",
-        f"Nos prestations en {CVCS_PROSE}",
-        "Sopjani-tech Sàrl conçoit, installe, entretient et dépanne vos installations techniques en Suisse romande.",
+        "Prestations CVCS en Suisse romande",
+        "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), réalise vos travaux de chauffage, de ventilation, de climatisation et de sanitaire, assure l'entretien et le dépannage, et monte des réseaux sprinkler en sous-traitance dans toute la Suisse romande.",
         image=hero_image_for("prestations"),
     )
     body = f"""
 {hero}
 {mobile_quick_bar(sticky=True)}
-{svc_reassure_band()}
 <section class="content-section" aria-labelledby="presta-cvcs-title">
   <div class="container">
-    <h2 class="section-title" id="presta-cvcs-title">{CVCS_GROUP}</h2>
+    <h2 class="section-title" id="presta-cvcs-title">Chauffage, ventilation, climatisation et sanitaire</h2>
+    <p class="section-lead">Étude, installation, mise en service et entretien, en construction neuve comme en rénovation.</p>
     <div class="hub-grid hub-grid--2 hub-grid--stack">{cvcs_cards}</div>
   </div>
 </section>
 <section class="content-section alt" aria-labelledby="presta-autres-title">
   <div class="container">
-    <h2 class="section-title" id="presta-autres-title">Dépannage SAV et sprinkler</h2>
+    <h2 class="section-title" id="presta-autres-title">Dépannage, SAV et sprinkler</h2>
+    <p class="section-lead">Dépannage et SAV de vos installations CVCS, et montage de réseaux sprinkler pour des entreprises spécialisées.</p>
     <div class="hub-grid hub-grid--2 hub-grid--stack">{other_cards}</div>
   </div>
 </section>
@@ -2198,23 +2194,41 @@ def build_prestations():
 
 def build_zones_hub():
     faq = [
-        ("Dans quelles zones intervenez-vous ?", "Genève, Vaud, Lausanne, Nyon, Valais et Fribourg, ainsi que d'autres secteurs en Suisse romande selon le projet."),
-        ("Comment savoir si vous intervenez chez moi ?", f"Contactez-nous avec votre commune. Nous sommes basés à {ADDRESS_LOCALITY} et nous déplaçons selon la nature des travaux."),
-        ("Avez-vous une agence dans chaque canton ?", f"Non. Nos interventions sont assurées par une équipe mobile depuis notre <a href=\"/romont/\">siège à {ADDRESS_LOCALITY}</a>."),
+        (
+            "Dans quelles régions Sopjani-tech Sàrl intervient-elle ?",
+            "Depuis son siège de Romont FR, Sopjani-tech Sàrl intervient dans toute la Suisse romande : cantons de Fribourg, Vaud, Genève, Valais et Neuchâtel.",
+        ),
+        (
+            "Sopjani-tech Sàrl a-t-elle des agences locales ?",
+            "Non. Sopjani-tech Sàrl a un seul siège, à Romont, et son équipe mobile se déplace sur vos chantiers.",
+        ),
+        (
+            "Le dépannage est-il assuré dans toutes les zones ?",
+            f"Oui, le dépannage est assuré dans toute la Suisse romande. Appelez le {PHONE_DISP}.",
+        ),
     ]
+    hub_blurbs = {
+        "geneve": "Villas, immeubles, PPE et locaux professionnels dans tout le canton de Genève.",
+        "vaud": "Tout le canton de Vaud, en construction neuve et en rénovation.",
+        "lausanne": "Chauffage, ventilation, climatisation et sanitaire à Lausanne et dans ses environs.",
+        "nyon": "Nyon et La Côte, pour les villas, les immeubles et les locaux professionnels.",
+        "valais": "Villas, chalets, immeubles et locaux professionnels dans le Valais romand.",
+        "fribourg": "Tout le canton de Fribourg, au départ du siège de Romont.",
+        "romont": "Le siège de Sopjani-tech Sàrl, Rue Pierre de Savoie 9.",
+        "neuchatel": "Du littoral aux Montagnes neuchâteloises.",
+    }
     def _zone_hub_blurb(z, r):
-        place = ZONE_PLACE.get(z, f"à {r}")
-        return f"Les règles sur l'énergie {place}. Appelez-nous au {PHONE_DISP}."
+        return hub_blurbs[z]
 
     cards = "".join(
         f'<a class="hub-card" href="/{z}/"><h3>{n}</h3><p>{_zone_hub_blurb(z, r)}</p>'
-        f'<span class="link-arrow">Voir la zone →</span></a>'
+        f'<span class="link-arrow">Voir →</span></a>'
         for z, n, r in ZONES
     )
     hero = page_hero(
         "Géographie",
         "Nos zones d'intervention en Suisse romande",
-        f"Choisissez votre secteur — ou appelez le {PHONE_DISP} pour vérifier la disponibilité.",
+        "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire dans toute la Suisse romande, avec une équipe mobile.",
         primary_href=f"tel:{PHONE}",
         primary_label=f"Appeler · {PHONE_DISP}",
         primary_class="btn-urgence track-phone",
@@ -2228,7 +2242,6 @@ def build_zones_hub():
 {mobile_quick_bar(sticky=True)}
 <section class="content-section zone-hub">
   <div class="container">
-    <p class="section-lead zone-hub__lead">Basés à {ADDRESS_LOCALITY}, équipe mobile en Suisse romande — pas d'agences locales dans chaque canton.</p>
     <div class="hub-grid">{cards}</div>
   </div>
 </section>
@@ -2238,7 +2251,7 @@ def build_zones_hub():
     {faq_html(faq)}
   </div>
 </section>
-{cta_band("Votre commune n'est pas listée ?", f"Appelez le {PHONE_DISP} pour vérifier la faisabilité d'une intervention.", phone_first=True)}"""
+{cta_band("Votre commune n'est pas listée ?", f"Sopjani-tech Sàrl intervient dans toute la Suisse romande. Appelez le {PHONE_DISP} ou décrivez votre projet dans le formulaire.", phone_first=True)}"""
     crumbs = [("Accueil", "/"), ("Zones d'intervention", "/zones-intervention/")]
     zones_title = PAGE_TITLES["zones-intervention"]
     zones_desc = META_DESCRIPTIONS["zones-intervention"]
@@ -2248,144 +2261,159 @@ def build_zones_hub():
 
 def build_about():
     faq = [
-        (f"Où est située {COMPANY_NAME} ?", f"Notre siège est à <a href=\"/romont/\">{ADDRESS_FULL}</a>. Nous intervenons en Suisse romande pour le {CVCS_PROSE} et le dépannage CVCS."),
-        ("Quels services propose l'entreprise ?", f"{CVCS_GROUP}, ainsi que dépannage SAV et sprinkler en sous-traitance."),
-        (f"Comment contacter {COMPANY_NAME} ?", f"Par téléphone au {PHONE_DISP}, par email ({EMAIL}) ou via WhatsApp. Horaires : {HOURS}."),
+        (
+            "Où se trouve Sopjani-tech Sàrl ?",
+            "Le siège de Sopjani-tech Sàrl se trouve Rue Pierre de Savoie 9, 1680 Romont (FR). L'équipe intervient dans toute la Suisse romande pour le chauffage, la ventilation, la climatisation, le sanitaire et le dépannage CVCS.",
+        ),
+        (
+            "Depuis quand existe Sopjani-tech Sàrl, et combien de personnes y travaillent ?",
+            "Sopjani-tech Sàrl a été créée en 2025 et compte une dizaine de collaborateurs.",
+        ),
+        (
+            "Quels services propose Sopjani-tech Sàrl ?",
+            "Sopjani-tech Sàrl s'occupe de chauffage, de ventilation, de climatisation et de sanitaire, ainsi que de l'entretien, du SAV et du dépannage. Elle propose aussi les thermostats, le traitement de l'eau et les adoucisseurs, la géothermie et les fluides à faible PRG. En sous-traitance : montage de réseaux sprinkler, pour le compte d'entreprises sprinkler spécialisées et selon leurs plans.",
+        ),
+        (
+            "Pour quels clients ?",
+            "Sopjani-tech Sàrl travaille pour les particuliers, les bureaux d'architectes, les promoteurs, les PPE, les régies et les gérances.",
+        ),
+        (
+            "Comment contacter Sopjani-tech Sàrl ?",
+            f'Vous pouvez joindre Sopjani-tech Sàrl par téléphone au {PHONE_DISP}, par <a href="{WA}">WhatsApp</a> ou par e-mail à <a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a>. Les horaires de travail sont tous les jours de 7h00 à 17h00.',
+        ),
     ]
     hero = page_hero(
-        "Entreprise",
+        "À propos",
         f"À propos de {COMPANY_NAME}",
-        f"Entreprise technique spécialisée en {CVCS_ALL_PROSE} en Suisse romande.",
+        "Sopjani-tech Sàrl est une entreprise de chauffage, ventilation, climatisation et sanitaire (CVCS) basée Rue Pierre de Savoie 9, 1680 Romont (FR). Créée en 2025, elle compte une dizaine de collaborateurs qui interviennent chez vous dans toute la Suisse romande.",
         image=hero_image_for("a-propos"),
+        image_alt="À propos de Sopjani-tech Sàrl",
+        secondary_label=f"Appeler · {PHONE_DISP}",
         subject_right=True,
     )
     zone_pills = "".join(f'<a class="zone-pill" href="/{z}/">{n}</a>' for z, n, _ in ZONES)
+    facts = [
+        ("Raison sociale", COMPANY_NAME),
+        ("Forme", "Société à responsabilité limitée, inscrite au registre du commerce"),
+        ("IDE", COMPANY_UID),
+        ("Création", "2025"),
+        ("Siège", ADDRESS_FULL),
+        ("Équipe", "Une dizaine de collaborateurs"),
+        ("Zone", "Toute la Suisse romande, équipe mobile, sans agence locale"),
+        ("Clients", "Particuliers, bureaux d'architectes, promoteurs, PPE, régies, gérances"),
+        ("Téléphone", f'<a href="tel:{PHONE}" class="track-phone">{PHONE_DISP}</a>'),
+        ("E-mail", f'<a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a>'),
+        ("Horaires de travail", "Tous les jours, de 7h00 à 17h00"),
+    ]
+    fact_rows = "".join(f"<div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in facts)
+    steps = _premium_timeline(DEFAULT_PROCESS_STEPS)
     body = f"""
 {hero}
 {mobile_quick_bar(sticky=True)}
-<section class="about-intro content-section" aria-labelledby="about-who">
-  <div class="container">
-    <div class="about-intro-grid">
-      <div class="about-intro-copy">
-        <span class="label">Entreprise</span>
-        <div class="rule"></div>
-        <h2 class="section-title" id="about-who">Qui sommes-nous</h2>
-        <p class="about-lead">En charge des projets CVCS (chauffage, ventilation, climatisation et sanitaire) de l'étude à la réalisation — pour les bâtiments résidentiels, tertiaires et techniques en Suisse romande.</p>
-        <p>Basés à <a href="/romont/"><strong>{ADDRESS_FULL}</strong></a>, nous couvrons le {CVCS_PROSE}, le dépannage SAV et le sprinkler / protection incendie. Approche simple : comprendre le besoin, proposer une solution adaptée, intervenir avec sérieux.</p>
-        <p>Nous privilégions la clarté des échanges, la réactivité et l'adaptation aux contraintes du terrain — installation, maintenance ou dépannage.</p>
-        <div class="about-zones">
-          <p class="about-zones-label">Zones prioritaires</p>
-          <div class="zone-links">{zone_pills}</div>
-        </div>
-      </div>
-      <aside class="about-contact-rail" aria-label="Coordonnées">
-        <p class="about-contact-rail__title">Coordonnées</p>
-        <a href="tel:{PHONE}" class="about-contact-row track-phone">
-          <span class="about-contact-row__k">Téléphone</span>
-          <span class="about-contact-row__v">{PHONE_DISP}</span>
-        </a>
-        <a href="mailto:{EMAIL}" class="about-contact-row track-email">
-          <span class="about-contact-row__k">Email</span>
-          <span class="about-contact-row__v">{EMAIL}</span>
-        </a>
-        <a href="{MAP_URL}" class="about-contact-row" target="_blank" rel="noopener noreferrer">
-          <span class="about-contact-row__k">Adresse</span>
-          <span class="about-contact-row__v">{ADDRESS_FULL}</span>
-        </a>
-        <div class="about-contact-row about-contact-row--static">
-          <span class="about-contact-row__k">Horaires</span>
-          <span class="about-contact-row__v">{HOURS}</span>
-        </div>
-        <a href="/contact/" class="btn btn-brand btn-block track-devis" style="margin-top:8px;">Demander un devis</a>
-      </aside>
-    </div>
+<section class="content-section" aria-labelledby="about-brief">
+  <div class="container prose-block">
+    <h2 class="section-title" id="about-brief">L'entreprise en bref</h2>
+    <dl class="legal-meta">{fact_rows}</dl>
   </div>
 </section>
-<section class="about-method content-section alt" aria-labelledby="method-title">
-  <div class="container">
-    <span class="label">Méthode</span>
-    <div class="rule"></div>
-    <h2 class="section-title" id="method-title">Comment nous menons vos projets</h2>
-    <p class="section-lead">De l'étude à la mise en service, nous assurons le pilotage technique du chantier — sans diluer les responsabilités.</p>
-    <ul class="check-list about-check">
-      <li>Gestion technique des chantiers, de la conception à la réception</li>
-      <li>Coordination des intervenants CVCS et des autres corps de métier</li>
-      <li>Suivi de la qualité d'exécution et des coûts tout au long du projet</li>
+<section class="content-section alt" aria-labelledby="about-does">
+  <div class="container prose-block">
+    <h2 class="section-title" id="about-does">Ce que Sopjani-tech Sàrl fait pour vous</h2>
+    <p>Sopjani-tech Sàrl conçoit, installe, entretient et dépanne les installations de chauffage, de ventilation, de climatisation et de sanitaire (CVCS), de l'étude à la réalisation. Elle intervient dans des bâtiments résidentiels, tertiaires et techniques.</p>
+    <ul class="bullet-list">
+      <li><strong>Installation</strong> : dimensionnement, pose et mise en service, avec les dossiers d'autorisation lorsqu'ils sont nécessaires.</li>
+      <li><strong>Entretien et SAV</strong> : contrats d'entretien et de service après-vente CVCS. La fréquence et les délais sont toujours convenus avec vous.</li>
+      <li><strong>Dépannage</strong> : diagnostic et remise en service.</li>
+      <li><strong>Aussi proposé</strong> : thermostats, traitement de l'eau et adoucisseurs, géothermie, fluides à faible PRG.</li>
+      <li><strong>Sprinkler</strong> : Montage de réseaux sprinkler en sous-traitance, pour le compte d'entreprises sprinkler spécialisées et selon leurs plans.</li>
     </ul>
   </div>
 </section>
-<section class="about-engagements content-section" aria-labelledby="engagements-title">
-  <div class="container about-engagements-inner">
-    <header class="about-engagements-head">
-      <span class="label">Engagements</span>
-      <div class="rule"></div>
-      <h2 class="section-title" id="engagements-title">Ce que vous pouvez attendre</h2>
-    </header>
-    <p class="section-lead about-engagements-lead">Des échanges nets, un interlocuteur unique et une entreprise enregistrée en Suisse.</p>
-    <ul class="check-list about-check">
-      <li>Devis gratuit et sans engagement</li>
-      <li>Un interlocuteur unique, du premier contact à la fin des travaux</li>
-      <li>Échanges clairs sur la nature et le coût avant intervention</li>
-      <li>Sàrl inscrite au registre du commerce (UID {COMPANY_UID} · <a href="https://www.zefix.ch" target="_blank" rel="noopener noreferrer">Zefix</a>)</li>
-    </ul>
-    <p class="about-google"><a href="{GOOGLE_BUSINESS_URL}" class="text-link track-google" target="_blank" rel="noopener noreferrer">Fiche Google et avis</a></p>
+<section class="content-section" aria-labelledby="about-who">
+  <div class="container prose-block">
+    <h2 class="section-title" id="about-who">Pour qui</h2>
+    <p>Sopjani-tech Sàrl travaille pour les particuliers, les bureaux d'architectes, les promoteurs, les PPE (propriétés par étages), les régies et les gérances, partout en Suisse romande.</p>
   </div>
 </section>
-<section class="content-section" aria-labelledby="equipe-title">
+<section class="content-section alt" aria-labelledby="about-steps">
   <div class="container">
-    <span class="label">Équipe</span>
-    <div class="rule"></div>
-    <h2 class="section-title" id="equipe-title">Sur le terrain et en formation</h2>
-    <p class="section-lead">Des professionnels Sopjani-tech Sàrl, identifiable à notre tenue — intervention technique et formation continue.</p>
-    <div class="equipe-grid">
-      <figure class="gallery-card">
-        {responsive_img("/assets/equipe/equipe-soudure-logo-dos.jpg", "Technicien Sopjani-tech Sàrl en soudure — logo sur la tenue", 900, 900, sizes=TEAM_SIZES)}
-        <figcaption>Intervention terrain — tenue Sopjani-tech Sàrl</figcaption>
-      </figure>
-      <figure class="gallery-card">
-        {responsive_img("/assets/equipe/equipe-formation-logo-dos.jpg", "Collaborateur Sopjani-tech Sàrl en formation sécurité", 775, 1024, sizes=TEAM_SIZES)}
-        <figcaption>Formation continue — normes et sécurité</figcaption>
-      </figure>
-    </div>
+    <h2 class="section-title" id="about-steps">Comment se déroule votre projet</h2>
+    <ol class="svc-timeline">{steps}</ol>
   </div>
 </section>
-{google_reviews_section(heading_id="about-avis-title")}
+<section class="content-section" aria-labelledby="about-where">
+  <div class="container prose-block">
+    <h2 class="section-title" id="about-where">Où Sopjani-tech Sàrl intervient</h2>
+    <p>Sopjani-tech Sàrl a son siège à Romont, dans le canton de Fribourg, et son équipe mobile intervient dans toute la Suisse romande.</p>
+    <div class="zone-links">{zone_pills}</div>
+  </div>
+</section>
+<section class="content-section alt" aria-labelledby="about-team">
+  <div class="container">
+    <h2 class="section-title" id="about-team">L'équipe</h2>
+    <p class="section-lead">L'équipe compte une dizaine de collaborateurs.</p>
+    <figure class="about-photo">
+      {responsive_img("/assets/equipe/equipe-soudure-logo-dos.jpg", "Technicien de Sopjani-tech Sàrl au travail, logo de l'entreprise sur la tenue", 900, 900, sizes=TEAM_SIZES)}
+    </figure>
+  </div>
+</section>
+<section class="content-section" aria-labelledby="about-proof">
+  <div class="container prose-block">
+    <h2 class="section-title" id="about-proof">Preuves vérifiables</h2>
+    <ul class="bullet-list">
+      <li>Sàrl inscrite au registre du commerce, IDE {COMPANY_UID} (vérifiable sur <a href="https://www.zefix.ch" target="_blank" rel="noopener noreferrer">Zefix</a>).</li>
+      <li>Réalisations en photos : voir la page <a href="/realisations/">Réalisations</a>.</li>
+      <li>Fiche Google : <a href="{GOOGLE_BUSINESS_URL}" class="track-google" target="_blank" rel="noopener noreferrer">Voir la fiche Google</a>.</li>
+    </ul>
+  </div>
+</section>
+{google_reviews_section()}
 <section class="faq content-section alt" aria-labelledby="faq-title">
   <div class="container">
     {faq_section_head()}
     {faq_html(faq)}
   </div>
 </section>
-{trust_strip()}
-{cta_band()}"""
+<section class="cta-band" aria-label="Appel à l'action">
+  <div class="container">
+    <h2>Besoin d'un devis ou d'un dépannage ?</h2>
+    <p>Décrivez votre bâtiment et vos travaux par le formulaire, ou appelez le {PHONE_DISP}. Pour une panne en cours, le téléphone reste le plus simple.</p>
+    <div class="cta-band__actions">
+      <a href="/contact/" class="btn btn-brand track-devis">Demander un devis</a>
+      <a href="tel:{PHONE}" class="btn btn-secondary-on-dark track-phone">Appeler · {PHONE_DISP}</a>
+    </div>
+  </div>
+</section>"""
     crumbs = [("Accueil", "/"), ("À propos", "/a-propos/")]
-    about_title = PAGE_TITLES["a-propos"]
-    about_desc = META_DESCRIPTIONS["a-propos"]
-    graph = base_graph(
-        about_title,
-        about_desc,
-        SITE + "/a-propos/",
-        crumbs,
-        faq,
-        extra={"@type": "AboutPage", "name": "À propos", "url": SITE + "/a-propos/"},
-    )
-    write_page(["a-propos", "index.html"], page_shell(about_title, about_desc, SITE + "/a-propos/", graph, body, crumbs))
+    title = PAGE_TITLES["a-propos"]
+    desc = META_DESCRIPTIONS["a-propos"]
+    graph = base_graph(title, desc, SITE + "/a-propos/", crumbs, faq)
+    write_page(["a-propos", "index.html"], page_shell(title, desc, SITE + "/a-propos/", graph, body, crumbs))
 
 
 def build_contact():
     faq = [
-        ("Comment nous joindre ?", f"Par téléphone ({PHONE_DISP}), email ({EMAIL}) ou WhatsApp."),
-        ("Quelles informations fournir pour un devis ?", "Indiquez votre nom, un téléphone et le type de besoin (chauffage, ventilation, clim, sanitaire ou dépannage). Canton, email et message sont optionnels."),
-        ("Horaires de contact", HOURS + ". Pour un dépannage, contactez-nous par téléphone ou WhatsApp."),
-        ("Qui appeler en cas de panne CVCS ?", f"Appelez le {PHONE_DISP} ou contactez-nous via WhatsApp en décrivant la panne et votre adresse."),
-        ("Proposez-vous un devis gratuit ?", "Oui, le devis est gratuit et sans engagement. Décrivez votre projet via le formulaire ci-dessus ou par téléphone : nous confirmons la faisabilité et les prochaines étapes."),
+        (
+            "Comment demander un devis à Sopjani-tech Sàrl ?",
+            f"Remplissez le formulaire de demande ou appelez le {PHONE_DISP}. Indiquez le type de travaux, votre commune et, si possible, le type de bâtiment et l'installation en place.",
+        ),
+        ("Que faire en cas de panne ?", f"Appelez le {PHONE_DISP}."),
+        ("Quels sont vos horaires ?", "Les horaires de travail sont tous les jours de 7h00 à 17h00."),
+        (
+            "Où se trouve Sopjani-tech Sàrl ?",
+            "Le siège se trouve Rue Pierre de Savoie 9, 1680 Romont (FR). L'équipe mobile intervient dans toute la Suisse romande.",
+        ),
+        (
+            "Que deviennent les données envoyées par le formulaire ?",
+            "Elles servent uniquement à traiter votre demande. Le détail figure dans la politique de confidentialité.",
+        ),
     ]
     body = f"""
 {urgence_band()}
 {page_hero(
         "Contact",
         f"Contactez {COMPANY_NAME}",
-        "Devis, maintenance ou dépannage : décrivez votre besoin et nous vous orienterons vers la solution adaptée.",
+        "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), répond à vos demandes de devis, d'entretien et de dépannage dans toute la Suisse romande. Pour une panne en cours, appelez directement.",
         image=hero_image_for("contact"),
         subject_right=True,
     )}
@@ -2394,8 +2422,8 @@ def build_contact():
   <div class="container contact-page">
     <div class="contact-inner">
       <div class="contact-form-section" id="contact-form">
-        <h2 class="contact-block-title" id="contact-form-title">Formulaire de demande</h2>
-        <p class="contact-block-lead">Nom, téléphone et besoin — on vous recontacte rapidement. Ou appelez directement.</p>
+        <h2 class="contact-block-title" id="contact-form-title">Décrivez votre projet</h2>
+        <p class="contact-block-lead">Quelques informations suffisent pour préparer votre devis.</p>
         {smart_contact_form_html()}
       </div>
       <div class="contact-details-section">
@@ -2405,7 +2433,7 @@ def build_contact():
             <div><div class="cm-label">Téléphone</div><div class="cm-value">{PHONE_DISP}</div></div>
           </a>
           <a href="mailto:{EMAIL}" class="contact-method track-email">
-            <div><div class="cm-label">Email</div><div class="cm-value">{EMAIL}</div></div>
+            <div><div class="cm-label">E-mail</div><div class="cm-value">{EMAIL}</div></div>
           </a>
           <a href="{WA}" class="contact-method track-whatsapp" target="_blank" rel="noopener noreferrer">
             <div><div class="cm-label">WhatsApp</div><div class="cm-value">Envoyer un message</div></div>
@@ -2414,13 +2442,19 @@ def build_contact():
             <div><div class="cm-label">Adresse</div><div class="cm-value">{ADDRESS_FULL}</div></div>
           </a>
           <div class="contact-method contact-method--static">
-            <div><div class="cm-label">Horaires</div><div class="cm-value">{HOURS}</div></div>
+            <div><div class="cm-label">Horaires de travail</div><div class="cm-value">{HOURS}</div></div>
+          </div>
+          <a href="tel:{PHONE}" class="contact-method track-phone">
+            <div><div class="cm-label">Dépannage</div><div class="cm-value">{PHONE_DISP}</div></div>
+          </a>
+          <div class="contact-method contact-method--static">
+            <div><div class="cm-label">IDE</div><div class="cm-value">{COMPANY_UID}</div></div>
           </div>
           <a href="{GOOGLE_BUSINESS_URL}" class="contact-method contact-google-link track-google" target="_blank" rel="noopener noreferrer">
             <div><div class="cm-label">Google</div><div class="cm-value">Voir nos avis sur Google</div></div>
           </a>
         </div>
-        <p class="contact-zone-note">Zone desservie : Suisse romande et alentours selon projet.</p>
+        <p class="contact-zone-note">Toute la Suisse romande, au départ de Romont.</p>
       </div>
     </div>
   </div>
@@ -2468,21 +2502,17 @@ def build_merci():
   <div class="container">
     <p class="hero-eyebrow">Confirmation</p>
     <h1 id="page-h1">Merci, votre demande a bien été envoyée</h1>
-    <p class="hero-sub">Nous vous recontacterons dans les meilleurs délais pour préciser votre besoin. Pour une urgence (panne en cours), appelez-nous.</p>
+    <p class="hero-sub">Sopjani-tech Sàrl a bien reçu votre demande et reprend contact avec vous. Pour une panne en cours, appelez directement le {PHONE_DISP}.</p>
     <div class="hero-ctas">
-      <a href="tel:{PHONE}" class="btn btn-urgence track-phone">Appeler · {PHONE_DISP}</a>
       <a href="/" class="btn btn-secondary">Retour à l'accueil</a>
+      <a href="/prestations/" class="btn btn-brand track-devis">Voir les prestations</a>
     </div>
   </div>
 </section>
 <section class="content-section" aria-labelledby="merci-coords-title">
   <div class="container prose-block">
     <h2 class="section-title" id="merci-coords-title">Coordonnées</h2>
-    <p>{COMPANY_NAME}<br>
-      <a href="{MAP_URL}" target="_blank" rel="noopener noreferrer">{ADDRESS_FULL}</a><br>
-      Téléphone : <a href="tel:{PHONE}" class="track-phone">{PHONE_DISP}</a><br>
-      Email : <a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a><br>
-      Horaires : {HOURS}</p>
+    <p><a href="tel:{PHONE}" class="track-phone">{PHONE_DISP}</a> · <a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a></p>
   </div>
 </section>
 """
@@ -2530,42 +2560,24 @@ def _card_icon(kind):
     return f'<span class="svc-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">{d}</svg></span>'
 
 
-def svc_reassure_band():
-    """Bandeau sous le hero — avis Google factuels uniquement (pas de stats inventées)."""
-    _, n = google_reviews_stats()
-    if not n:
-        return ""
-    label = google_reviews_proof_label()
-    return f"""<section class="svc-reassure" aria-label="Avis Google">
-  <div class="container svc-reassure__grid svc-reassure__grid--single">
-    <a class="svc-reassure__item svc-reassure__google track-google" href="{GOOGLE_BUSINESS_URL}" target="_blank" rel="noopener noreferrer">
-      <strong>{label}</strong>
-      <span>Voir la fiche Google</span>
-    </a>
-  </div>
-</section>"""
-
-
 RELATED_SERVICE_BLURBS = {
-    "chauffage": "Installation, entretien et dépannage",
-    "ventilation": "VMC et qualité de l'air",
-    "climatisation": "Confort été et PAC air-air",
-    "sanitaire": "Réseaux eau et dépannage",
-    "depannage-sav": "Remise en service rapide",
-    "sprinkler-protection-incendie": "Réseaux sprinkler",
+    "chauffage": "Pompes à chaleur, chaudières, émetteurs",
+    "ventilation": "Ventilation contrôlée et monoblocs",
+    "climatisation": "Split, multi-split, PAC air-air",
+    "sanitaire": "Eau potable, chauffe-eau, évacuations",
+    "depannage-sav": "Dépannage et SAV",
+    "sprinkler-protection-incendie": "Montage en sous-traitance",
 }
 
 DEFAULT_PROCESS_STEPS = [
-    "Prise de contact et description du besoin",
-    "Visite ou diagnostic sur place si nécessaire",
-    "Proposition technique et devis détaillé",
-    "Réalisation des travaux et mise en service",
-    "Suivi et maintenance si souhaitée",
+    "Vous décrivez votre besoin par téléphone ou par la demande de devis.",
+    "Sopjani-tech Sàrl vous remet un devis clair, qui explique la nature et le coût des travaux avant l'intervention.",
+    "Sopjani-tech Sàrl réalise l'installation et la met en service.",
+    "L'entretien et le SAV sont convenus avec vous, avec une fréquence et des délais qui dépendent de votre installation.",
 ]
 
 DEFAULT_BUILDINGS_NOTE = (
-    "Pour villas, immeubles, PPE, commerces, bureaux, hôtels, bâtiments tertiaires, "
-    "ateliers, halls et bâtiments publics, selon faisabilité technique."
+    "Pour les particuliers, les bureaux d'architectes, les promoteurs, les PPE, les régies et les gérances, en construction neuve comme en rénovation."
 )
 
 
@@ -2587,13 +2599,18 @@ def _premium_timeline(steps):
 
 
 def _premium_gallery_block(slug, gallery_cat):
-    gallery_imgs = carousel_images_for_service(slug, gallery_cat=gallery_cat, limit=6)
+    if slug == "depannage-sav":
+        gallery_imgs = []
+        for cat in ("chauffage", "ventilation", "sanitaire"):
+            gallery_imgs.extend(REALISATIONS_BY_CAT.get(cat, [])[:2])
+        gallery_imgs = gallery_imgs[:5]
+    else:
+        gallery_imgs = carousel_images_for_service(slug, gallery_cat=gallery_cat, limit=5)
     if not gallery_imgs:
         return (
-            '<p class="section-lead">Galerie en cours de mise à jour — '
-            '<a href="/realisations/" class="text-link">toutes les réalisations</a></p>'
+            '<p class="svc-section__link"><a href="/realisations/" class="text-link">Toutes les réalisations</a></p>'
         ), gallery_imgs
-    featured, rest = gallery_imgs[0], gallery_imgs[1:5]
+    featured, rest = gallery_imgs[0], gallery_imgs[1:]
     fn, w, h, alt, cap = featured
     featured_html = f"""<figure class="svc-gallery__featured">
   {responsive_img(f"/assets/realisations/{fn}", alt, w, h, sizes=GALLERY_SIZES)}
@@ -2610,16 +2627,12 @@ def _premium_gallery_block(slug, gallery_cat):
 
 
 def _premium_equip_visual(gallery_imgs):
-    if gallery_imgs:
-        fn, w, h, alt, cap = gallery_imgs[min(1, len(gallery_imgs) - 1)]
-        return f"""<figure class="svc-equip__visual">
+    if not gallery_imgs:
+        return ""
+    fn, w, h, alt, _cap = gallery_imgs[min(1, len(gallery_imgs) - 1)]
+    return f"""<figure class="svc-equip__visual">
   {responsive_img(f"/assets/realisations/{fn}", alt, w, h, sizes=GALLERY_SIZES)}
 </figure>"""
-    return """<aside class="svc-equip__panel" aria-label="Cadre suisse">
-  <p class="svc-equip__panel-label">Cadre suisse</p>
-  <ul class="svc-equip__panel-list"><li>SIA</li><li>suva</li><li>AEAI</li></ul>
-  <p class="svc-equip__panel-note">Professionnels qualifiés</p>
-</aside>"""
 
 
 def write_premium_service_page(cfg):
@@ -2707,33 +2720,60 @@ def write_premium_service_page(cfg):
         gallery_imgs = []
         gallery_section = ""
 
-    expertise_alt = _next_svc_alt()
-
-    equip_list = "".join(f"<li>{x}</li>" for x in cfg["equip"])
-    equip_visual = _premium_equip_visual(gallery_imgs)
-
-    if reg_items:
-        reg_alt = _next_svc_alt()
-        accordion_inner = "".join(
-            f"""<details class="details-item" name="{slug}-reg">
+    def _details_section(items, section_id, title, lead):
+        if not items or not title:
+            return ""
+        if len(items) == 1 and items[0][0] == title:
+            alt = _next_svc_alt()
+            _t, tx = items[0]
+            lead_html = f'<p class="section-lead">{lead}</p>' if lead else ""
+            return f"""
+<section class="content-section svc-premium{alt}" id="{section_id}" aria-labelledby="{section_id}-title">
+  <div class="container svc-premium__narrow">
+    <div class="svc-premium__head">
+      <h2 class="section-title" id="{section_id}-title">{title}</h2>{lead_html}
+      <p>{tx}</p>
+    </div>
+  </div>
+</section>"""
+        alt = _next_svc_alt()
+        inner = "".join(
+            f"""<details class="details-item" name="{slug}-{section_id}">
   <summary class="details-summary"><span class="faq-q-text">{t}</span><span class="faq-icon" aria-hidden="true"></span></summary>
   <div class="details-panel"><p>{tx}</p></div>
 </details>"""
-            for t, tx in reg_items
+            for t, tx in items
         )
-        accordion = f'<div class="details-accordion"><div class="details-accordion__list">{accordion_inner}</div></div>'
-        reg_section = f"""
-<section class="content-section svc-premium{reg_alt}" id="reglementaire" aria-labelledby="reg-title">
+        lead_html = f'<p class="section-lead">{lead}</p>' if lead else ""
+        return f"""
+<section class="content-section svc-premium{alt}" id="{section_id}" aria-labelledby="{section_id}-title">
   <div class="container svc-premium__narrow">
     <div class="svc-premium__head">
-      <h2 class="section-title" id="reg-title">{cfg["reg_title"]}</h2>
-      <p class="section-lead">{cfg["reg_lead"]}</p>
+      <h2 class="section-title" id="{section_id}-title">{title}</h2>{lead_html}
     </div>
-    {accordion}
+    <div class="details-accordion"><div class="details-accordion__list">{inner}</div></div>
   </div>
 </section>"""
-    else:
-        reg_section = ""
+
+    equip_alt = _next_svc_alt()
+    equip_list = "".join(f"<li>{x}</li>" for x in cfg.get("equip") or [])
+    equip_visual = _premium_equip_visual(gallery_imgs)
+    equip_layout = "svc-equip" if equip_visual else "svc-premium__narrow"
+    equip_section = ""
+    if cfg.get("equip"):
+        equip_section = f"""
+<section class="content-section svc-premium{equip_alt}" id="equipements" aria-labelledby="equipements-title">
+  <div class="container {equip_layout}">
+    <div class="svc-equip__copy">
+      <h2 class="section-title" id="equipements-title">{cfg["equip_title"]}</h2>
+      <p class="section-lead">{cfg["equip_lead"]}</p>
+      <ul class="svc-equip__list">{equip_list}</ul>
+    </div>
+    {equip_visual}
+  </div>
+</section>"""
+    expertise_section = _details_section(cfg.get("expertise") or [], "expertise", cfg.get("expertise_title") or "", cfg.get("expertise_lead") or "")
+    reg_section = _details_section(cfg.get("regulatory") or [], "reglementaire", cfg.get("reg_title") or "", cfg.get("reg_lead") or "")
 
     zones_alt = _next_svc_alt()
     related_alt = _next_svc_alt()
@@ -2755,8 +2795,6 @@ def write_premium_service_page(cfg):
 {hero}
 {urgence}
 {mobile_quick_bar(sticky=True)}
-{svc_reassure_band()}
-
 <section class="content-section svc-premium{problems_alt}" id="problems" aria-labelledby="problems-title" data-svc="{slug}">
   <div class="container">
     <div class="svc-premium__head">
@@ -2790,17 +2828,8 @@ def write_premium_service_page(cfg):
 
 {gallery_section}
 
-<section class="content-section svc-premium{expertise_alt}" id="expertise" aria-labelledby="expertise-title">
-  <div class="container svc-equip">
-    <div class="svc-equip__copy">
-      <h2 class="section-title" id="expertise-title">{cfg["expertise_title"]}</h2>
-      <p class="section-lead">{cfg["expertise_lead"]}</p>
-      <ul class="svc-equip__list">{equip_list}</ul>
-    </div>
-    {equip_visual}
-  </div>
-</section>
-
+{equip_section}
+{expertise_section}
 {reg_section}
 
 <section class="content-section svc-premium{zones_alt}" id="zones" aria-labelledby="zones-title">
@@ -2826,14 +2855,12 @@ def write_premium_service_page(cfg):
 
 <section class="faq content-section svc-premium{faq_alt}" id="faq" aria-labelledby="faq-title">
   <div class="container svc-premium__narrow">
-    <div class="svc-premium__head">
-      <h2 class="section-title" id="faq-title">Questions fréquentes</h2>
-    </div>
+    {faq_section_head()}
     {faq_html(faq, group_name=f"faq-{slug}")}
   </div>
 </section>
 
-{cta_band(cfg.get("cta_title", "Besoin d'un devis ou d'un dépannage ?"), cfg.get("cta_text", "Décrivez-nous votre besoin. Nous vous répondrons dans les meilleurs délais."))}
+{cta_band(cfg["cta_title"], cfg["cta_text"])}
 """
 
     service_schema = {
@@ -2850,499 +2877,386 @@ def write_premium_service_page(cfg):
 
 
 def _premium_service_configs():
-    """Contenus premium pour toutes les pages prestations."""
+    """Textes verrouillés des six pages prestations."""
     return [
         {
             "slug": "chauffage",
             "name": "Chauffage",
-            "h1": "Chauffagiste en Suisse romande : conception, installation et dépannage",
-            "intro": (
-                "En charge des projets CVCS (chauffage, ventilation, climatisation et sanitaire) "
-                "de l'étude à la réalisation. Nous concevons des installations de chauffage "
-                "performantes et adaptées à chaque projet, en intégrant les exigences techniques, "
-                "énergétiques et réglementaires — villas, PPE, immeubles et appels d'offres. "
-                'Installation et dépannage. Le cadre cantonal est décrit sur les pages de zones, par exemple <a href="/vaud/">le canton de Vaud</a>.'
-            ),
-            "problems_title": "Conception chauffage",
-            "problems_lead": (
-                "Avant la pose : dossier, dimensionnement et choix du système — pour un rendement "
-                "durable et un dossier technique cohérent."
-            ),
-            "problems": [
-                ("study", "Étude thermique SIA", "Besoins thermiques calculés selon le cadre SIA du bâtiment."),
-                ("pac", "Choix du système de production", "PAC, chaudière ou solution mixte, selon le projet."),
-                ("balance", "Dimensionnement réseaux et émetteurs", "Distribution et émetteurs dimensionnés au juste besoin."),
-                ("study", "Dossier de mise à l'enquête", "Pièces techniques pour l'autorisation et le suivi du projet."),
-                ("gauge", "Dimensionnement des besoins CVC", "Chauffage, ventilation et climatisation calés ensemble."),
-                ("coord", "Coordination avec les corps de métier CVCS", "Interface claire avec ventilation, clim et sanitaire (plomberie)."),
-            ],
-            "services_title": "Réalisation et mise en service",
-            "services_lead": (
-                "De l'installation de production à la mise en service : réseaux, émetteurs, réglages — "
-                "puis entretien et dépannage pour la durée de vie de l'installation."
-            ),
-            "services": [
-                ("install", "Installation des systèmes de production", "Pose de pompes à chaleur ou chaudières selon le dossier."),
-                ("pipe", "Pose des réseaux de distribution", "Réseaux hydrauliques réalisés selon la conception."),
-                ("radiator", "Émetteurs : sol, radiateurs, batteries", "Plancher chauffant, radiateurs ou batteries selon le local."),
-                ("maintain", "Mise en service et réglages", "Réglages pour atteindre le rendement prévu."),
-                ("water", "Entretien et détartrage", "Contrôles périodiques pour préserver la performance."),
-                ("repair", "Dépannage et remise en service", "Diagnostic et intervention sur panne en cours."),
-            ],
-            "audience_html": (
-                "<p><strong>Particuliers</strong> — villas, maisons individuelles et PPE : remplacement "
-                "de chaudière, pompe à chaleur, entretien et dépannage, avec orientation sur les aides "
-                "du Programme Bâtiments lorsque le projet s'y prête.</p>"
-                "<p><strong>Professionnels et appels d'offres</strong> — immeubles, bâtiments tertiaires, "
-                "ateliers, halls et zones d'activité : conception et réalisation de chauffage dans ces "
-                "bâtiments. Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le cahier des charges.</p>"
-            ),
-            "process_title": "De l'étude à la mise en service",
-            "process_steps": [
-                "Analyse du besoin et dossier de mise à l'enquête",
-                "Dimensionnement CVC et comparaison des solutions techniques",
-                "Conception des réseaux hydrauliques et optimisation du rendement",
-                "Réalisation, coordination CVCS et pose des émetteurs",
-                "Mise en service, réglages et suivi d'entretien",
-            ],
-            "gallery_cat": "chauffage",
-            "gallery_title": "Nos réalisations en chauffage",
-            "gallery_lead": f"Découvrez quelques interventions réalisées par {COMPANY_NAME} en Suisse romande.",
-            "expertise_title": "Production et émetteurs",
-            "expertise_lead": (
-                "Systèmes de production et d'émission courants en Suisse romande — "
-                "conception et réalisation chauffage / CVC, sans spécialités inventées."
-            ),
-            "equip": [
-                "Pompes à chaleur air/eau et sol/eau",
-                "Chaudières gaz, mazout, bois et pellets",
-                "Réseaux hydrauliques de distribution",
-                "Plancher chauffant et radiateurs",
-                "Batteries et émetteurs tertiaires",
-            ],
-            "reg_title": "Cadre technique et réglementaire",
-            "reg_lead": "Exigences SIA, autorisations et aides — du dossier à la pose.",
-            "regulatory": [
-                ("Étude thermique et normes SIA",
-                 "Le dimensionnement et le choix du système s'appuient sur les besoins thermiques du bâtiment et le cadre SIA applicable. Nous intégrons ces exigences dès la conception."),
-                ("Dossier de mise à l'enquête",
-                 "Selon le projet et le canton, un dossier technique peut être requis. Nous préparons les éléments relevant de notre périmètre (production, réseaux, émetteurs)."),
-                ("Subventions Programme Bâtiments",
-                 "Le remplacement d'une chaudière fossile par une pompe à chaleur peut être subventionné via le Programme Bâtiments, avec un barème cantonal. Les conditions évoluent : vérifiez les montants avant les travaux."),
-                ("Contrôle de combustion OPair",
-                 "Le contrôle périodique officiel reste du ressort du maître ramoneur agréé (OPair). Nous intervenons en complément pour l'entretien, le réglage du brûleur et la remise en conformité."),
-            ],
-            "zones_title": "Chauffagiste en Suisse romande",
-            "zones_lead": (
-                "Sopjani-tech Sàrl intervient comme chauffagiste dans toute la Suisse romande, "
-                "pour la conception, la pose, l'entretien et le dépannage."
-            ),
-            "zones_prose": (
-                "<p>Notre bassin d'intervention couvre notamment "
-                '<a href="/geneve/">Genève</a>, <a href="/lausanne/">Lausanne</a>, '
-                '<a href="/fribourg/">Fribourg</a>, <a href="/neuchatel/">Neuchâtel</a>, '
-                "Yverdon, Vevey, Montreux, Monthey, Martigny, Sion et Sierre, ainsi que les cantons "
-                '<a href="/vaud/">Vaud</a>, <a href="/valais/">Valais</a>, '
-                '<a href="/nyon/">Nyon</a> et environs. '
-                "Confirmez la disponibilité via les pages zones ou le formulaire devis.</p>"
-                "<p>Le siège est décrit sur la page <a href=\"/romont/\">Romont</a>. "
-                "Cette adresse n'ouvre pas un second marché : le droit applicable y est celui "
-                "du canton de <a href=\"/fribourg/\">Fribourg</a>.</p>"
-            ),
-            "zone_slugs": ["geneve", "lausanne", "nyon", "vaud", "valais", "fribourg", "neuchatel"],
+            "h1": "Chauffagiste en Suisse romande : pompes à chaleur, installation et dépannage",
+            "intro": "Sopjani-tech Sàrl, entreprise CVCS et chauffagiste basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage dans toute la Suisse romande. Pour remplacer un chauffage au mazout, au gaz ou électrique, ou pour équiper une construction neuve, Sopjani-tech Sàrl pose des pompes à chaleur air-eau et sol-eau (géothermie, avec des sondes forées par une entreprise spécialisée), raccorde les bâtiments au chauffage à distance et installe la distribution de chaleur et la production d'eau chaude.",
+            "zone_slugs": ["geneve", "vaud", "lausanne", "nyon", "valais", "fribourg", "romont", "neuchatel"],
             "related_svc": ["ventilation", "climatisation", "sanitaire", "depannage-sav"],
-            "cta_title": "Besoin d'un devis chauffage ou d'un AO ?",
-            "cta_text": (
-                f"Décrivez votre projet (conception, PAC, chaudière, entretien) ou appelez le {PHONE_DISP}. "
-                "Réponse rapide pour particuliers, régies et entreprises."
-            ),
-            "faq": [
-                ("Qui appeler pour un chauffagiste en Suisse romande ?",
-                 f"{COMPANY_NAME} conçoit et réalise des installations de chauffage (étude SIA, PAC, chaudières, réseaux et émetteurs), avec entretien et dépannage. Appelez le {PHONE_DISP} ou demandez un devis."),
-                ("Proposez-vous la conception et le dossier de mise à l'enquête ?",
-                 "Oui. Étude thermique, dimensionnement, comparaison des solutions et éléments techniques du dossier de mise à l'enquête relevant du chauffage / CVC."),
-                ("Intervenez-vous pour les particuliers et les appels d'offres ?",
-                 "Oui. Particuliers (villas, maisons, PPE) et professionnels (immeubles, tertiaire, ateliers, halls, zones d'activité). Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le besoin. Nous répondons aussi aux appels d'offres."),
-                ("Quels émetteurs installez-vous ?",
-                 "Plancher chauffant, radiateurs et batteries — selon le dimensionnement et le type de bâtiment."),
-                ("Intervenez-vous en dépannage chauffage ?",
-                 "Oui, sur chaudières, pompes à chaleur et radiateurs. Appelez-nous pour une panne en cours."),
-                ("Une pompe à chaleur peut-elle être subventionnée ?",
-                 "Oui, sous conditions, via le Programme Bâtiments, avec un barème cantonal. Contactez-nous pour évaluer votre projet."),
-                ("Dans quelles villes intervenez-vous ?",
-                 "Notamment Genève, Lausanne, Fribourg, Neuchâtel, Yverdon, Vevey, Montreux, Monthey, Martigny, Sion et Sierre, ainsi que Vaud, Valais et Nyon."),
-                ("Qui effectue le contrôle officiel de combustion ?",
-                 "Le contrôle OPair est réalisé par le maître ramoneur agréé. Nous intervenons en complément pour l'entretien, le réglage et la remise en conformité."),
+            "problems_title": "Votre situation",
+            "problems_lead": "Les demandes les plus courantes en chauffage.",
+            "problems": [
+                ("study", "Remplacement d'un chauffage au mazout, au gaz ou électrique", "Vous passez à une pompe à chaleur, ou au chauffage à distance si un réseau dessert votre bâtiment. Sopjani-tech Sàrl étudie le remplacement et réalise la pose."),
+                ("pac", "Pompe à chaleur air-eau", "Pour une villa, en rénovation ou en construction neuve, Sopjani-tech Sàrl étudie si une pompe à chaleur air-eau convient à votre bâtiment."),
+                ("install", "Géothermie", "Pour une pompe à chaleur sol-eau, une entreprise de forage spécialisée réalise les sondes géothermiques, puis Sopjani-tech Sàrl raccorde la pompe à chaleur."),
+                ("pipe", "Construction neuve", "Sopjani-tech Sàrl prévoit le chauffage dès l'étude du projet, de la production de chaleur aux émetteurs, jusqu'à la mise en service."),
+                ("water", "Pièces mal chauffées", "Si certaines pièces restent froides, Sopjani-tech Sàrl contrôle le réseau de distribution, les émetteurs et la régulation."),
+                ("repair", "Chauffage en panne", "Si vous n'avez plus de chauffage ou d'eau chaude, appelez le dépannage."),
             ],
+            "services_title": "Ce que Sopjani-tech Sàrl réalise en chauffage",
+            "services_lead": "Pour les villas, les immeubles et les bâtiments professionnels.",
+            "services": [
+                ("study", "Pompes à chaleur air-eau", "Étude, pose, raccordement et mise en service, en rénovation comme en construction neuve."),
+                ("pac", "Pompes à chaleur sol-eau et géothermie", "Raccordement de la pompe à chaleur aux sondes géothermiques forées par une entreprise spécialisée, puis mise en service."),
+                ("install", "Chauffage à distance", "Raccordement de l'installation de chauffage de votre bâtiment à la sous-station du réseau de chauffage à distance, en coordination avec l'exploitant du réseau, là où un réseau existe."),
+                ("pipe", "Distribution et émetteurs", "Réseaux de distribution, collecteurs, chauffage au sol à basse température et radiateurs équipés de vannes thermostatiques."),
+                ("water", "Eau chaude, régulation et thermostats", "Boiler couplé à la pompe à chaleur, pose et réglage de la régulation et des thermostats."),
+                ("repair", "Entretien, SAV et dépannage", "Entretien et SAV, ponctuels ou sous contrat d'entretien, et dépannage de votre chauffage en panne."),
+            ],
+            "audience_html": "<p><strong>Particuliers</strong> — Villas et appartements, en construction neuve ou en rénovation.</p><p><strong>Professionnels</strong> — Bureaux d'architectes, promoteurs, PPE, régies et gérances.</p>",
+            "process_title": "Les étapes de votre projet",
+            "gallery_title": "Chantiers de chauffage",
+            "gallery_lead": "Photos de chantiers réalisés par Sopjani-tech Sàrl.",
+            "gallery_cat": "chauffage",
+            "equip_title": "Installations prises en charge",
+            "equip_lead": "Selon votre bâtiment :",
+            "equip": [
+                "pompes à chaleur air-eau",
+                "pompes à chaleur sol-eau et géothermie",
+                "raccordement aux sous-stations de chauffage à distance",
+                "chauffage au sol et radiateurs avec vannes thermostatiques",
+                "boilers couplés à la pompe à chaleur",
+                "chaudières à bois et à pellets",
+                "régulation et thermostats",
+            ],
+            "expertise_title": "Bon à savoir",
+            "expertise_lead": "Quelques repères avant de lancer vos travaux.",
+            "expertise": [
+                ("Chauffage au sol ou radiateurs", "Le chauffage au sol fonctionne à basse température, ce qui convient bien à une pompe à chaleur. Les radiateurs peuvent être équipés de vannes thermostatiques."),
+                ("Remplacement d'un chauffage", "Les règles cantonales varient. Consultez la page de votre canton dans les zones d'intervention."),
+            ],
+            "reg_title": "Autorisations et subventions",
+            "reg_lead": "Ce qui peut s'appliquer à votre projet de chauffage.",
+            "regulatory": [
+                ("Aides financières", "Selon le canton et le bâtiment, le remplacement d'un chauffage fossile ou électrique par une PAC peut être subventionné par le Programme Bâtiments ; la demande doit être déposée et acceptée avant le début des travaux."),
+                ("Sondes géothermiques", "Selon le canton et la parcelle, le forage de sondes géothermiques demande une autorisation cantonale et un permis de construire ; certaines zones de protection des eaux l'interdisent."),
+                ("Dossiers", "Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation ou de demande de subvention (déposé par vous, votre architecte ou votre bureau technique)."),
+                ("Vos questions", f"Pour savoir ce qui est obligatoire dans votre canton, ce qui est conseillé pour votre bâtiment et si des aides existent pour la rénovation de votre chauffage, écrivez à Sopjani-tech Sàrl à {EMAIL}. L'entreprise répond à vos questions, puis vous envoie un devis."),
+            ],
+            "zones_title": "Où intervient Sopjani-tech Sàrl en chauffage",
+            "zones_lead": "Depuis Romont, dans toute la Suisse romande.",
+            "zones_prose": "Sopjani-tech Sàrl, chauffagiste basé à Romont (FR), intervient en chauffage à <a href=\"/romont/\">Romont</a> et dans le canton de <a href=\"/fribourg/\">Fribourg</a>, dans le canton de <a href=\"/vaud/\">Vaud</a> (dont <a href=\"/lausanne/\">Lausanne</a> et <a href=\"/nyon/\">Nyon</a>), à <a href=\"/geneve/\">Genève</a>, en <a href=\"/valais/\">Valais</a> et dans le canton de <a href=\"/neuchatel/\">Neuchâtel</a>.",
+            "faq": [
+                ("Quels types de chauffage Sopjani-tech Sàrl installe-t-elle ?", "Sopjani-tech Sàrl, chauffagiste basé à Romont (FR), installe dans toute la Suisse romande les pompes à chaleur air-eau et sol-eau, y compris en géothermie, et raccorde les bâtiments au chauffage à distance là où un réseau existe. L'entreprise pose aussi la distribution de chaleur, le chauffage au sol, les radiateurs, les boilers, la régulation et les thermostats."),
+                ("Pouvez-vous remplacer mon chauffage au mazout, au gaz ou électrique ?", "Oui. Sopjani-tech Sàrl étudie votre bâtiment et ses besoins de chaleur, puis propose le remplacement par une pompe à chaleur ou, si un réseau dessert votre bâtiment, par un raccordement au chauffage à distance. Les règles de remplacement dépendent du canton. Consultez la page de votre canton."),
+                ("Le remplacement de mon chauffage par une pompe à chaleur peut-il être subventionné ?", "Selon le canton et le bâtiment, le remplacement d'un chauffage fossile ou électrique par une PAC peut être subventionné par le Programme Bâtiments ; la demande doit être déposée et acceptée avant le début des travaux. Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à votre dossier, que vous déposez vous-même, avec votre architecte ou votre bureau technique."),
+                ("Comment se passe l'installation d'une pompe à chaleur géothermique ?", "Une entreprise de forage spécialisée réalise les sondes géothermiques verticales, puis Sopjani-tech Sàrl raccorde la pompe à chaleur sol-eau et la met en service. Selon le canton et la parcelle, le forage de sondes géothermiques demande une autorisation cantonale et un permis de construire ; certaines zones de protection des eaux l'interdisent."),
+                ("Faut-il changer les radiateurs pour installer une pompe à chaleur ?", "Pas forcément. Le chauffage au sol fonctionne à basse température et convient bien à une pompe à chaleur. Des radiateurs existants peuvent souvent être conservés si leur puissance suffit à chauffer les pièces avec une eau de départ plus basse. Sinon, certains radiateurs sont remplacés ou agrandis. Sopjani-tech Sàrl vérifie la distribution de chaleur de votre bâtiment avant de choisir le système."),
+                ("Proposez-vous l'entretien de mon chauffage ?", "Oui. Sopjani-tech Sàrl entretient votre chauffage ponctuellement ou dans le cadre d'un contrat d'entretien. La fréquence et les délais sont convenus avec vous selon votre installation."),
+                ("Que faire en cas de panne de chauffage ?", f"Appelez le {PHONE_DISP}. Sopjani-tech Sàrl assure un dépannage dans toute la Suisse romande."),
+            ],
+            "cta_title": "Votre projet de chauffage",
+            "cta_text": f"Décrivez votre bâtiment, votre chauffage actuel et votre commune, avec vos questions sur les obligations ou les aides. Sopjani-tech Sàrl vous répond, puis vous envoie un devis. Vous pouvez aussi appeler le {PHONE_DISP}.",
         },
         {
             "slug": "ventilation",
             "name": "Ventilation",
             "h1": "Entreprise de ventilation en Suisse romande : conception et installation",
-            "intro": (
-                "En charge des projets CVCS (chauffage, ventilation, climatisation et sanitaire) "
-                "de l'étude à la réalisation. Nous concevons des installations de ventilation "
-                "performantes et adaptées à chaque projet — calcul des débits SIA, choix simple ou "
-                "double flux, pose des réseaux et équilibrage."
-            ),
-            "problems_title": "Conception ventilation",
-            "problems_lead": (
-                "Nous définissons le système adapté au bâtiment : débits, réseaux aérauliques et type "
-                "de ventilation — avant la pose, pour un air sain et un rendement maîtrisé."
-            ),
-            "problems": [
-                ("fan", "Calcul des débits d'air (SIA)", "Débits dimensionnés selon le cadre SIA et l'usage des locaux."),
-                ("duct", "Dimensionnement des réseaux aérauliques", "Gaines et parcours conçus pour les pertes de charge prévues."),
-                ("balance", "Choix naturel, simple ou double flux", "Avec récupération de chaleur lorsque le projet le justifie."),
-                ("study", "Dossier de mise à l'enquête", "Éléments techniques ventilation pour l'autorisation du projet."),
-                ("gauge", "Dimensionnement des besoins CVC", "Ventilation calée avec chauffage et climatisation."),
-                ("coord", "Coordination avec les corps de métier CVCS", "Interface avec chauffage, clim et sanitaire (plomberie)."),
-            ],
-            "services_title": "Réalisation et équilibrage",
-            "services_lead": (
-                "De la pose des monoblocs à l'équilibrage des débits : réseaux, gaines, diffuseurs et "
-                "mise en service — puis entretien pour maintenir la qualité de l'air."
-            ),
-            "services": [
-                ("fan", "Monoblocs de ventilation", "Pose des centrales / monoblocs selon le dossier de conception."),
-                ("duct", "Pose des réseaux et gaines", "Réseaux aérauliques réalisés selon le dimensionnement."),
-                ("filter", "Diffuseurs et grilles", "Bouches, diffuseurs et grilles adaptés aux locaux."),
-                ("balance", "Mise en service et équilibrage", "Équilibrage des débits pour atteindre les valeurs prévues."),
-                ("maintain", "Entretien filtres et caissons", "Maintenance pour préserver débit et qualité d'air."),
-                ("repair", "Dépannage et réhabilitation", "Remise en service ou remise à niveau d'installations existantes."),
-            ],
-            "audience_html": (
-                "<p><strong>Particuliers</strong> — villas, maisons et PPE : VMC simple ou double flux, "
-                "entretien des filtres et dépannage, y compris bâtiments Minergie.</p>"
-                "<p><strong>Professionnels et appels d'offres</strong> — immeubles, tertiaire, ateliers, "
-                "halls et zones d'activité : conception et réalisation de ventilation dans ces bâtiments. "
-                "Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le cahier des charges.</p>"
-            ),
-            "process_title": "De l'étude à l'équilibrage",
-            "process_steps": [
-                "Analyse du besoin et dossier de mise à l'enquête",
-                "Calcul des débits SIA et comparaison des solutions (naturel / simple / double flux)",
-                "Conception des réseaux aérauliques et optimisation énergétique",
-                "Pose des monoblocs, gaines, diffuseurs et coordination CVCS",
-                "Mise en service, équilibrage des débits et suivi d'entretien",
-            ],
-            "gallery_cat": "ventilation",
-            "gallery_title": "Nos réalisations en ventilation",
-            "gallery_lead": f"Quelques interventions VMC et réseaux d'air réalisées par {COMPANY_NAME}.",
-            "expertise_title": "Systèmes de ventilation",
-            "expertise_lead": (
-                "Architectures de ventilation courantes en Suisse romande — "
-                "du simple flux au double flux avec récupération de chaleur."
-            ),
-            "equip": [
-                "Ventilation naturelle (selon projet)",
-                "VMC simple flux",
-                "VMC double flux avec récupération de chaleur",
-                "Monoblocs et caissons de ventilation",
-                "Réseaux, gaines, diffuseurs et grilles",
-            ],
-            "reg_title": "Cadre technique et entretien",
-            "reg_lead": "Débits SIA, qualité de l'air et maintenance des réseaux.",
-            "regulatory": [
-                ("Calcul des débits et cadre SIA",
-                 "Les débits d'air sont définis selon l'usage des locaux et le cadre SIA applicable. Ce dimensionnement guide le choix du système et la conception des réseaux."),
-                ("Dossier de mise à l'enquête",
-                 "Lorsque le projet l'exige, nous fournissons les éléments techniques ventilation du dossier de mise à l'enquête, en cohérence avec le chauffage et la climatisation."),
-                ("Bâtiments Minergie et étanchéité à l'air",
-                 "Les constructions étanches ou labellisées Minergie nécessitent une ventilation mécanique correctement dimensionnée et entretenue."),
-                ("Entretien et nettoyage des réseaux",
-                 "Le nettoyage périodique des gaines, bouches et filtres préserve les débits prévus et limite la surconsommation des moteurs."),
-            ],
-            "zones_title": "Entreprise de ventilation en Suisse romande",
-            "zones_lead": (
-                "Sopjani-tech Sàrl conçoit et réalise des installations de ventilation en Suisse romande."
-            ),
-            "zones_prose": (
-                "<p>Interventions notamment à "
-                '<a href="/nyon/">Nyon</a>, <a href="/fribourg/">Fribourg</a>, '
-                '<a href="/geneve/">Genève</a>, <a href="/lausanne/">Lausanne</a>, '
-                '<a href="/vaud/">Vaud</a> et <a href="/valais/">Valais</a> — '
-                "villas, immeubles et bâtiments tertiaires. Confirmez la disponibilité via les pages zones.</p>"
-                "<p>À <a href=\"/neuchatel/\">Neuchâtel</a>, une prise d'air visible sur le tissu "
-                "horloger de La Chaux-de-Fonds ou du Locle se concilie avec l'inscription UNESCO, "
-                "en plus de la loi cantonale. Depuis le siège de <a href=\"/romont/\">Romont</a>, "
-                "la même installation suit l'article 16 fribourgeois.</p>"
-            ),
-            "zone_slugs": ["nyon", "fribourg", "valais", "geneve", "lausanne", "vaud"],
+            "intro": "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe et entretient vos installations de ventilation contrôlée dans toute la Suisse romande, de la ventilation double flux avec récupération de chaleur (SIA 382/1:2025) au monobloc de ventilation, adaptées aux bâtiments neufs, rénovés ou visant le standard Minergie.",
+            "zone_slugs": ["geneve", "vaud", "lausanne", "nyon", "valais", "fribourg", "romont", "neuchatel"],
             "related_svc": ["chauffage", "climatisation", "sanitaire", "depannage-sav"],
-            "cta_title": "Besoin d'un devis ventilation ou d'un AO ?",
-            "cta_text": (
-                f"Décrivez le bâtiment et le type de ventilation souhaité, ou appelez le {PHONE_DISP}. "
-                "Réponse rapide pour particuliers, régies et entreprises."
-            ),
-            "faq": [
-                ("Quelle entreprise de ventilation contacter en Suisse romande ?",
-                 f"{COMPANY_NAME} conçoit et installe la ventilation (débits SIA, simple/double flux, réseaux, équilibrage) à Nyon, Fribourg, Genève, Lausanne, Vaud et Valais."),
-                ("Faites-vous le calcul des débits et le dossier de mise à l'enquête ?",
-                 "Oui. Calcul des débits d'air selon le cadre SIA, dimensionnement des réseaux aérauliques, choix du système et éléments techniques pour le dossier de mise à l'enquête."),
-                ("Quelle différence entre simple flux et double flux ?",
-                 "La VMC simple flux extrait l'air vicié ; la double flux ajoute l'insufflation et, souvent, une récupération de chaleur. Le choix dépend du bâtiment, de l'étanchéité et des objectifs énergétiques."),
-                ("Intervenez-vous pour les particuliers et les appels d'offres ?",
-                 "Oui. Villas et PPE comme immeubles, tertiaire, ateliers et halls. Mandat CVC ou CVCS (CVC + sanitaire / plomberie) selon le besoin. Nous répondons aussi aux AO."),
-                ("Intervenez-vous en urgence pour une panne VMC ?",
-                 f"Oui — appelez le {PHONE_DISP}. Nous évaluons la disponibilité selon le secteur et la nature de la panne."),
-                ("Comment obtenir un devis ventilation ?",
-                 "Indiquez le type de bâtiment, la surface, l'état de l'existant et si un dossier d'enquête ou un AO est prévu. Devis via la page contact ou par téléphone."),
+            "problems_title": "Votre situation",
+            "problems_lead": "Les demandes les plus courantes en ventilation.",
+            "problems": [
+                ("study", "Air vicié ou humidité", "Sopjani-tech Sàrl contrôle le renouvellement d'air et vérifie le réseau."),
+                ("pac", "Débits mal répartis", "Certaines pièces sont trop ou pas assez ventilées : équilibrage des débits."),
+                ("install", "Installation bruyante ou à l'arrêt", "Contrôle, entretien et dépannage du monobloc."),
+                ("pipe", "Rénovation", "Intégration d'une ventilation contrôlée dans un bâtiment existant."),
+                ("water", "Construction neuve", "La ventilation est intégrée au projet, de l'étude à la mise en service."),
+                ("repair", "Locaux professionnels", "Ventilation de bureaux, de commerces et de locaux techniques."),
             ],
+            "services_title": "Ce que Sopjani-tech Sàrl réalise en ventilation",
+            "services_lead": "En logement comme en locaux professionnels.",
+            "services": [
+                ("study", "Ventilation contrôlée", "Ventilation simple flux ou double flux avec récupération de chaleur (VMC)."),
+                ("pac", "Monoblocs de ventilation", "Pose, raccordement et mise en service de la centrale de ventilation."),
+                ("install", "Réseaux de gaines", "Pose de gaines et de conduits en acier galvanisé."),
+                ("pipe", "Diffuseurs", "Pose des bouches et des diffuseurs de soufflage et de reprise."),
+                ("water", "Équilibrage des débits", "Réglage du réseau pour que chaque pièce reçoive le bon débit d'air."),
+                ("repair", "Entretien et SAV", "Entretien périodique, remplacement des filtres et dépannage."),
+            ],
+            "gallery_title": "Chantiers de ventilation",
+            "gallery_lead": "Photos de chantiers réalisés par Sopjani-tech Sàrl.",
+            "gallery_cat": "ventilation",
+            "equip_title": "Installations prises en charge",
+            "equip_lead": "Selon votre bâtiment :",
+            "equip": [
+                "ventilation contrôlée simple flux",
+                "ventilation double flux avec récupération de chaleur",
+                "monoblocs de ventilation",
+                "gaines et diffuseurs",
+                "équilibrage des débits",
+            ],
+            "expertise_title": "Bon à savoir",
+            "expertise_lead": "Quelques repères avant de lancer vos travaux.",
+            "expertise": [
+                ("Double flux", "La ventilation double flux avec récupération de chaleur suit la norme SIA 382/1:2025."),
+                ("Minergie", "Les installations sont adaptées aux bâtiments neufs, rénovés ou visant le standard Minergie."),
+            ],
+            "reg_title": "Autorisations et subventions",
+            "reg_lead": "",
+            "regulatory": [
+                ("Aides financières", "Selon le canton et le bâtiment, le remplacement d'un chauffage fossile ou électrique par une PAC peut être subventionné par le Programme Bâtiments ; la demande doit être déposée et acceptée avant le début des travaux."),
+                ("Dossiers", "Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation ou de demande de subvention (déposé par vous, votre architecte ou votre bureau technique)."),
+            ],
+            "zones_title": "Où intervient Sopjani-tech Sàrl en ventilation",
+            "zones_lead": "Depuis Romont, dans toute la Suisse romande.",
+            "zones_prose": "Sopjani-tech Sàrl intervient en ventilation à <a href=\"/fribourg/\">Fribourg</a> et <a href=\"/romont/\">Romont</a>, dans le canton de <a href=\"/vaud/\">Vaud</a> (dont <a href=\"/lausanne/\">Lausanne</a> et <a href=\"/nyon/\">Nyon</a>), à <a href=\"/geneve/\">Genève</a>, en <a href=\"/valais/\">Valais</a> et dans le canton de <a href=\"/neuchatel/\">Neuchâtel</a>.",
+            "faq": [
+                ("Quelle différence entre ventilation simple flux et double flux ?", "La ventilation simple flux extrait l'air vicié. La ventilation double flux insuffle aussi l'air neuf et récupère la chaleur de l'air extrait. Le choix dépend du bâtiment et du projet."),
+                ("Installez-vous une ventilation contrôlée en rénovation ?", "Oui. Sopjani-tech Sàrl intègre une ventilation contrôlée dans les bâtiments rénovés comme dans les constructions neuves, en logement et en locaux professionnels."),
+                ("Ces installations conviennent-elles à un bâtiment Minergie ?", "Les installations de ventilation sont adaptées aux bâtiments neufs, rénovés ou visant le standard Minergie."),
+                ("Assurez-vous l'entretien de la ventilation ?", "Oui. Sopjani-tech Sàrl remplace les filtres, contrôle les débits et assure l'entretien périodique et le dépannage, ponctuellement ou dans le cadre d'un contrat d'entretien."),
+                ("Ma ventilation est à l'arrêt, que faire ?", f"Appelez le {PHONE_DISP}. Sopjani-tech Sàrl assure un dépannage dans toute la Suisse romande."),
+                ("Des aides existent-elles pour la ventilation ?", "Selon le canton et le bâtiment, certains travaux de chauffage ou de ventilation peuvent être éligibles aux aides du Programme Bâtiments ou de programmes cantonaux/communaux (sous réserve des conditions en vigueur et d'une demande déposée avant le début des travaux)."),
+            ],
+            "cta_title": "Un projet de ventilation ?",
+            "cta_text": f"Décrivez votre bâtiment et votre projet, ou appelez le {PHONE_DISP}.",
         },
-
         {
             "slug": "climatisation",
             "name": "Climatisation",
             "h1": "Climatisation à Nyon, Lausanne et Genève : étude et installation",
-            "intro": "Besoin d'une climatisation à Nyon ou ailleurs en Suisse romande ? Nous réalisons l'étude et l'installation de systèmes adaptés aux particuliers et aux professionnels — split, multi-split et pompes à chaleur air-air.",
-            "problems_title": "Un problème de climatisation ?",
-            "problems_lead": "Diagnostic, entretien et installation de climatisations en Suisse romande.",
+            "intro": "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), réalise dans toute la Suisse romande l'installation de systèmes de climatisation et de pompes à chaleur air-air réversibles utilisant des fluides frigorigènes à faible potentiel de réchauffement global (PRG).",
+            "zone_slugs": ["geneve", "vaud", "lausanne", "nyon", "valais", "fribourg", "romont", "neuchatel"],
+            "related_svc": ["chauffage", "ventilation", "sanitaire", "depannage-sav"],
+            "problems_title": "Votre situation",
+            "problems_lead": "Les demandes les plus courantes en climatisation.",
             "problems": [
-                ("snow", "Climatiseur qui ne refroidit plus", "Perte de froid ou arrêt de production."),
-                ("noise", "Unité extérieure bruyante ou givrée", "Fonctionnement anormal du groupe."),
-                ("leak", "Fuite de gaz réfrigérant", "Circuit frigorifique à contrôler."),
-                ("balance", "Mauvaise répartition du froid", "Pièces trop chaudes ou trop froides."),
-                ("pac", "Besoin d'une PAC air-air", "Appoint chaud/froid réversible."),
-                ("filter", "Filtres et entretien à faire", "Rendement et qualité d'air à préserver."),
+                ("study", "Pièces trop chaudes en été", "La climatisation est choisie selon la pièce et son usage."),
+                ("pac", "Chauffer et rafraîchir", "Une pompe à chaleur air-air réversible assure les deux."),
+                ("install", "Plusieurs pièces", "Un système multi-split dessert plusieurs pièces avec une seule unité extérieure."),
+                ("pipe", "Locaux professionnels", "Climatisation de bureaux, de commerces et de locaux techniques."),
+                ("water", "Installation existante", "Entretien, contrôle et dépannage de votre climatisation."),
+                ("repair", "Construction ou rénovation", "Le système est prévu avec le reste des travaux, puis mis en service."),
             ],
-            "services_title": "Étude, installation et entretien",
-            "services_lead": "Du dimensionnement au dépannage, pour le confort d'été et d'hiver.",
+            "services_title": "Ce que Sopjani-tech Sàrl réalise en climatisation",
+            "services_lead": "Pour les logements et les locaux professionnels.",
             "services": [
-                ("study", "Dimensionnement selon les pièces", "Volume, exposition et besoins de confort."),
-                ("install", "Installation split et multi-split", "Pose soignée et mise en service."),
-                ("pac", "PAC air-air réversibles", "Chauffage et rafraîchissement."),
-                ("gauge", "Contrôle et recharge de fluide", "Circuit frigorifique conforme."),
-                ("maintain", "Entretien filtres et unités", "Contrôle de performance annuel."),
-                ("repair", "Dépannage climatisation", "Perte de froid, fuite, unité à l'arrêt."),
+                ("study", "Climatisation split", "Une unité intérieure raccordée à une unité extérieure."),
+                ("pac", "Multi-split", "Plusieurs unités intérieures sur une même unité extérieure."),
+                ("install", "PAC air-air réversibles", "Chauffage en hiver, rafraîchissement en été."),
+                ("pipe", "Fluides à faible PRG", "Des systèmes utilisant des fluides frigorigènes à faible potentiel de réchauffement global."),
+                ("water", "Mise en service", "Raccordement, contrôle et réglage de l'installation."),
+                ("repair", "Entretien et SAV", "Entretien périodique et dépannage, ponctuellement ou par contrat d'entretien."),
             ],
             "show_gallery": False,
-            "gallery_cat": None,
-            "expertise_title": "Des solutions adaptées à votre usage",
-            "expertise_lead": "Nous intervenons sur climatisations split, multi-split et PAC air-air — notamment à Nyon, Lausanne et Genève.",
+            "equip_title": "Installations prises en charge",
+            "equip_lead": "Selon votre projet :",
             "equip": [
-                "Climatiseurs split",
-                "Systèmes multi-split",
-                "Pompes à chaleur air-air réversibles",
-                "Unités murales et consoles",
-                "Groupes extérieurs",
+                "climatisation split",
+                "multi-split",
+                "pompes à chaleur air-air réversibles",
+                "unités murales, consoles ou gainables",
+                "entretien et contrôle",
             ],
-            "reg_title": "Cadre technique et entretien",
-            "reg_lead": "Fluides frigorigènes et bonnes pratiques d'entretien.",
+            "expertise_title": "Bon à savoir",
+            "expertise_lead": "Quelques repères avant de lancer vos travaux.",
+            "expertise": [
+                ("Unité extérieure", "Son emplacement se décide au début du projet, avec vous et selon les règles de votre commune."),
+                ("Fluides frigorigènes", "Les systèmes posés utilisent des fluides frigorigènes à faible potentiel de réchauffement global (PRG)."),
+            ],
+            "reg_title": "Votre dossier",
+            "reg_lead": "Les démarches dépendent de la commune et du bâtiment.",
             "regulatory": [
-                ("Fluides frigorigènes — cadre suisse",
-                 "La manipulation des fluides réfrigérants est strictement encadrée par la législation suisse sur la protection de l'environnement. Toute intervention sur le circuit frigorifique (recharge, détection de fuite) est réalisée avec le soin et les précautions requises par ce cadre."),
-                ("Entretien recommandé",
-                 "Un contrôle annuel (nettoyage des filtres et de l'unité extérieure, vérification du bon fonctionnement) permet de préserver le rendement énergétique de l'installation et sa durée de vie."),
+                ("Dossiers", "Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation ou de demande de subvention (déposé par vous, votre architecte ou votre bureau technique)."),
             ],
-            "zones_title": "Climatisation en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Nyon, Lausanne, Genève, en Valais et à Fribourg.",
-            "zones_prose": (
-                "<p>Le froid de confort ne suit pas le même article partout. À "
-                '<a href="/fribourg/">Fribourg</a>, la loi cantonale soumet la climatisation '
-                "de locaux à une autorisation. À <a href=\"/geneve/\">Genève</a>, GeniLac peut "
-                "livrer du froid. À <a href=\"/nyon/\">Nyon</a>, ThermorésÔ est un réseau de "
-                "chaleur, pas le rafraîchissement d'une villa. En <a href=\"/valais/\">Valais</a>, "
-                "la plaine et l'altitude ne posent pas le même besoin. <a href=\"/lausanne/\">Lausanne</a> "
-                "et le <a href=\"/vaud/\">canton de Vaud</a> restent sous la loi vaudoise. "
-                "Le siège est à <a href=\"/romont/\">Romont</a>.</p>"
-            ),
-            "zone_slugs": ["geneve", "nyon", "lausanne", "valais", "vaud", "fribourg"],
-            "related_svc": ["chauffage", "ventilation", "sanitaire", "depannage-sav"],
+            "zones_title": "Où intervient Sopjani-tech Sàrl en climatisation",
+            "zones_lead": "Depuis Romont, dans toute la Suisse romande.",
+            "zones_prose": "Sopjani-tech Sàrl intervient en climatisation à <a href=\"/fribourg/\">Fribourg</a> et <a href=\"/romont/\">Romont</a>, dans le canton de <a href=\"/vaud/\">Vaud</a> (dont <a href=\"/lausanne/\">Lausanne</a> et <a href=\"/nyon/\">Nyon</a>), à <a href=\"/geneve/\">Genève</a>, en <a href=\"/valais/\">Valais</a> et dans le canton de <a href=\"/neuchatel/\">Neuchâtel</a>.",
             "faq": [
-                ("Installez-vous la climatisation à Nyon ?", "Oui. Nous étudions et installons la climatisation (split, multi-split, PAC air-air) à Nyon et dans les communes voisines (Gland, Rolle, Coppet, Prangins…). Consultez aussi notre page zone Nyon."),
-                ("Quels types de bâtiments équipez-vous ?", "Résidentiel et tertiaire selon faisabilité — villas, appartements, bureaux et commerces."),
-                ("Intervenez-vous en dépannage climatisation ?", "Oui, nous diagnostiquons et réparons les pannes courantes : perte de froid, fuite de fluide réfrigérant, unité extérieure givrée ou bruyante. Contactez-nous avec le modèle de l'appareil si possible."),
-                ("Installez-vous la climatisation près de chez moi ?", f"Nous intervenons en Suisse romande depuis {ADDRESS_LOCALITY}, notamment à Nyon, Lausanne, Genève et en Valais. Contactez-nous avec votre commune."),
-                ("Comment obtenir un devis climatisation ?", "Via notre page contact : précisez le type de bâtiment, la surface et vos besoins de confort."),
+                ("Quelle différence entre une climatisation et une pompe à chaleur air-air réversible ?", "Une pompe à chaleur air-air réversible rafraîchit en été et chauffe en hiver. Sopjani-tech Sàrl vous aide à choisir le système qui correspond à votre bâtiment."),
+                ("Un système peut-il climatiser plusieurs pièces ?", "Oui. Un système multi-split raccorde plusieurs unités intérieures à une seule unité extérieure."),
+                ("Quels fluides frigorigènes utilisez-vous ?", "Sopjani-tech Sàrl installe des systèmes de climatisation et de pompes à chaleur air-air réversibles utilisant des fluides frigorigènes à faible potentiel de réchauffement global (PRG)."),
+                ("Faut-il une autorisation pour installer une climatisation ?", "Cela dépend de la commune et du bâtiment. Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation (déposé par vous, votre architecte ou votre bureau technique)."),
+                ("Assurez-vous l'entretien de la climatisation ?", "Oui, ponctuellement ou dans le cadre d'un contrat d'entretien, et en dépannage."),
             ],
+            "cta_title": "Un projet de climatisation ?",
+            "cta_text": f"Indiquez les pièces à rafraîchir et votre commune, ou appelez le {PHONE_DISP}.",
         },
         {
             "slug": "sanitaire",
             "name": "Sanitaire",
             "h1": "Installations et dépannages sanitaires en Suisse romande",
-            "intro": f"{COMPANY_NAME} intervient également pour vos installations et dépannages sanitaires en Suisse romande.",
-            "problems_title": "Un problème sanitaire ?",
-            "problems_lead": "Fuites, évacuations, chauffe-eau et rénovations — nous intervenons rapidement.",
-            "problems": [
-                ("leak", "Fuite sous évier ou en chape", "Recherche et réparation de conduites."),
-                ("flush", "WC qui fuit ou se bouche", "Remise en service des appareils."),
-                ("water", "Chauffe-eau en panne ou qui fuit", "Remplacement ou entretien."),
-                ("gauge", "Pression d'eau insuffisante", "Diagnostic du réseau."),
-                ("pipe", "Canalisation bouchée", "Débouchage des évacuations."),
-                ("study", "Rénovation de salle de bains", "Réseaux et appareils sanitaires."),
-            ],
-            "services_title": "Installation, dépannage et rénovation",
-            "services_lead": "De l'étude des réseaux à la remise en service.",
-            "services": [
-                ("study", "Étude et dimensionnement", "Installations sanitaires adaptées."),
-                ("pipe", "Réseaux EF / EC / évacuation", "Pose et remplacement de conduites."),
-                ("install", "Appareils et robinetterie", "Pose et remplacement soignés."),
-                ("water", "Chauffe-eau et boilers", "Installation et entretien."),
-                ("leak", "Recherche de fuites", "Localisation et réparation."),
-                ("repair", "SAV et dépannage", "Remise en service rapide."),
-            ],
-            "gallery_cat": "sanitaire",
-            "gallery_title": "Nos réalisations sanitaires",
-            "gallery_lead": f"Interventions sanitaires réalisées par {COMPANY_NAME} en Suisse romande.",
-            "expertise_title": "Des réseaux adaptés à votre bâtiment",
-            "expertise_lead": "Nous intervenons sur les réseaux eau froide et eau chaude, évacuations, robinetterie et chauffe-eau.",
-            "equip": [
-                "Réseaux cuivre, PER et multicouche",
-                "Évacuations et colonnes",
-                "Robinetterie et appareils sanitaires",
-                "Chauffe-eau et boilers",
-                "Recherche de fuites",
-            ],
-            "reg_title": "Méthodes et bonnes pratiques",
-            "reg_lead": "Limiter les dégâts et cibler l'intervention.",
-            "regulatory": [
-                ("Recherche de fuite non destructive",
-                 "Avant d'ouvrir une chape ou un mur, une recherche de fuite non destructive (contrôle de pression, écoute) permet souvent de localiser précisément le point de fuite et de limiter les travaux de reprise."),
-            ],
-            "zones_title": "Sanitaire en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Genève, Lausanne, Nyon, Fribourg et dans le canton de Vaud.",
-            "zones_prose": (
-                "<p>Les colonnes et les appareils se jugent dans le bâtiment. C'est le circuit "
-                "après l'échangeur à <a href=\"/lausanne/\">Lausanne</a>, l'immeuble à "
-                '<a href="/geneve/">Genève</a>, la villa de <a href="/nyon/">Nyon</a> et la maison '
-                "dans le <a href=\"/vaud/\">canton de Vaud</a> ou à <a href=\"/fribourg/\">Fribourg</a>. "
-                "Le siège, à <a href=\"/romont/\">Romont</a>, ne change pas ce partage.</p>"
-            ),
-            "zone_slugs": ["geneve", "lausanne", "nyon", "fribourg", "vaud"],
+            "intro": "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), réalise vos installations sanitaires (eau potable, eau chaude sanitaire selon SIA 385/1, évacuation des eaux usées et colonnes de chute), en construction neuve et en rénovation, dans toute la Suisse romande.",
+            "zone_slugs": ["geneve", "vaud", "lausanne", "nyon", "valais", "fribourg", "romont", "neuchatel"],
             "related_svc": ["chauffage", "ventilation", "climatisation", "depannage-sav"],
-            "faq": [
-                ("Intervenez-vous en dépannage sanitaire ?", "Oui, nous intervenons sur les fuites, canalisations bouchées, chauffe-eau en panne et robinetterie défectueuse. Décrivez le problème lors de votre appel pour évaluer l'urgence."),
-                ("Réalisez-vous des rénovations complètes de salle de bain ?", "Oui pour la partie sanitaire d'une rénovation (réseaux eau chaude/froide, évacuations, robinetterie, WC, douche). Contactez-nous pour décrire votre projet et vérifier la faisabilité selon son ampleur."),
-                ("Comment obtenir un devis sanitaire ?", "Via notre page contact ou par téléphone : précisez le type de bâtiment, la localisation et la nature des travaux."),
+            "problems_title": "Votre situation",
+            "problems_lead": "Les demandes les plus courantes en sanitaire.",
+            "problems": [
+                ("study", "Fuite ou panne", "Une fuite, plus d'eau chaude : appelez le dépannage."),
+                ("pac", "Chauffe-eau à remplacer", "Remplacement du chauffe-eau (boiler) ou passage à un chauffe-eau thermodynamique (boiler PAC)."),
+                ("install", "Eau calcaire", "Traitement d'eau potable et pose d'adoucisseurs."),
+                ("pipe", "Rénovation de salle de bains", "Nouvelles alimentations et évacuations, bâtis-supports et raccordements."),
+                ("water", "Construction neuve", "Sopjani-tech Sàrl étudie et pose les réseaux sanitaires, puis les met en service."),
+                ("repair", "Réseaux anciens", "Remplacement des colonnes et des conduites d'un immeuble."),
             ],
+            "services_title": "Ce que Sopjani-tech Sàrl réalise en sanitaire",
+            "services_lead": "Pour les villas, les immeubles et les bâtiments professionnels.",
+            "services": [
+                ("study", "Eau potable", "Distribution d'eau potable, collecteurs, vannes et filtres."),
+                ("pac", "Eau chaude sanitaire", "Production et distribution d'eau chaude sanitaire selon SIA 385/1."),
+                ("install", "Évacuations", "Évacuation des eaux usées et colonnes de chute."),
+                ("pipe", "Chauffe-eau", "Chauffe-eau (boiler) et chauffe-eau thermodynamique (boiler PAC)."),
+                ("water", "Traitement d'eau", "Traitement d'eau potable et pose d'adoucisseurs, conformément à la directive SSIGE W3."),
+                ("repair", "Entretien et dépannage", "Entretien, SAV et dépannage de vos installations sanitaires."),
+            ],
+            "gallery_title": "Chantiers sanitaires",
+            "gallery_lead": "Photos de chantiers réalisés par Sopjani-tech Sàrl.",
+            "gallery_cat": "sanitaire",
+            "equip_title": "Installations prises en charge",
+            "equip_lead": "En neuf et en rénovation :",
+            "equip": [
+                "eau potable et eau chaude sanitaire",
+                "évacuation des eaux usées et colonnes de chute",
+                "chauffe-eau (boiler) et chauffe-eau thermodynamique (boiler PAC)",
+                "traitement d'eau potable et adoucisseurs",
+                "bâtis-supports et appareils sanitaires",
+            ],
+            "expertise_title": "Bon à savoir",
+            "expertise_lead": "Quelques repères avant de lancer vos travaux.",
+            "expertise": [
+                ("Eau chaude sanitaire", "Les installations d'eau chaude sanitaire suivent la norme SIA 385/1."),
+                ("Adoucisseurs", "Le traitement d'eau potable et la pose d'adoucisseurs se font conformément à la directive SSIGE W3."),
+            ],
+            "reg_title": "Votre dossier",
+            "reg_lead": "Pour les projets qui demandent une autorisation.",
+            "regulatory": [
+                ("Dossiers", "Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation ou de demande de subvention (déposé par vous, votre architecte ou votre bureau technique)."),
+            ],
+            "zones_title": "Où intervient Sopjani-tech Sàrl en sanitaire",
+            "zones_lead": "Depuis Romont, dans toute la Suisse romande.",
+            "zones_prose": "Sopjani-tech Sàrl intervient en sanitaire à <a href=\"/fribourg/\">Fribourg</a> et <a href=\"/romont/\">Romont</a>, dans le canton de <a href=\"/vaud/\">Vaud</a> (dont <a href=\"/lausanne/\">Lausanne</a> et <a href=\"/nyon/\">Nyon</a>), à <a href=\"/geneve/\">Genève</a>, en <a href=\"/valais/\">Valais</a> et dans le canton de <a href=\"/neuchatel/\">Neuchâtel</a>.",
+            "faq": [
+                ("Quels travaux sanitaires Sopjani-tech Sàrl réalise-t-elle ?", "Sopjani-tech Sàrl réalise les installations sanitaires (eau potable, eau chaude sanitaire selon SIA 385/1, évacuation des eaux usées et colonnes de chute), en construction neuve et en rénovation."),
+                ("Pouvez-vous remplacer mon chauffe-eau ?", "Oui. Sopjani-tech Sàrl remplace les chauffe-eau (boiler) et installe des chauffe-eau thermodynamiques (boiler PAC)."),
+                ("Installez-vous des adoucisseurs ?", "Oui. Sopjani-tech Sàrl traite l'eau potable et pose des adoucisseurs, conformément à la directive SSIGE W3."),
+                ("J'ai une fuite, que faire ?", f"Coupez l'arrivée d'eau si vous le pouvez, puis appelez le {PHONE_DISP}. Sopjani-tech Sàrl assure un dépannage."),
+            ],
+            "cta_title": "Un projet sanitaire ?",
+            "cta_text": f"Décrivez votre bâtiment et vos travaux, ou appelez le {PHONE_DISP}.",
         },
         {
             "slug": "depannage-sav",
             "name": "Dépannage SAV",
             "h1": "Dépannage CVCS et SAV en Suisse romande",
-            "intro": "Panne de chauffage, ventilation, climatisation ou sanitaire ? Intervention SAV pour diagnostiquer et remettre en service — y compris en urgence.",
-            "problems_title": "Une panne sur votre installation ?",
-            "problems_lead": "Urgence ventilation, chauffage, climatisation ou sanitaire — nous diagnostiquons et remettons en service.",
+            "intro": "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), assure l'entretien périodique, le dépannage et le service après-vente (SAV) de vos installations CVCS, ponctuellement ou dans le cadre d'un contrat d'entretien, dans toute la Suisse romande.",
+            "zone_slugs": ["geneve", "vaud", "lausanne", "nyon", "valais", "fribourg", "romont", "neuchatel"],
+            "related_svc": ["chauffage", "ventilation", "climatisation", "sanitaire"],
+            "problems_title": "Votre situation",
+            "problems_lead": "Les pannes et demandes les plus courantes.",
             "problems": [
-                ("boiler", "Panne de chaudière ou de PAC", "Absence de chaleur ou arrêt inattendu."),
-                ("fan", "VMC à l'arrêt", "Plus de renouvellement d'air."),
-                ("snow", "Climatiseur hors service", "Plus de froid ou unité bloquée."),
-                ("leak", "Fuite sur réseau sanitaire", "Dégât des eaux ou pression anormale."),
-                ("alert", "Anomalie après un contrôle", "Remise en conformité nécessaire."),
-                ("maintain", "Besoin d'un contrat d'entretien", "Maintenance préventive planifiée."),
+                ("study", "Plus de chauffage", "Un technicien pose le diagnostic et remet l'installation en service."),
+                ("pac", "Plus d'eau chaude", "Contrôle du chauffe-eau ou de la production d'eau chaude."),
+                ("install", "Ventilation à l'arrêt", "Contrôle du monobloc de ventilation et du réseau."),
+                ("pipe", "Climatisation en panne", "Contrôle des unités intérieure et extérieure, puis remise en service."),
+                ("water", "Fuite d'eau", "Intervention sur les réseaux sanitaires."),
+                ("repair", "Entretien à planifier", "Entretien périodique, ponctuel ou par contrat."),
             ],
-            "services_title": "Diagnostic, remise en service et maintenance",
-            "services_lead": "Une intervention claire, du constat à la fiabilisation.",
+            "services_title": "Ce que couvre le service",
+            "services_lead": "Entretien, dépannage et SAV.",
             "services": [
-                ("study", "Diagnostic de panne sur site", "Chauffage, VMC, clim, sanitaire."),
-                ("gauge", "Devis avant travaux", "Sauf urgence nécessitant une action immédiate."),
-                ("repair", "Remise en service", "Chaudières, PAC, VMC et climatisateurs."),
-                ("leak", "Intervention fuites sanitaires", "Réseaux et dysfonctionnements."),
-                ("maintain", "Contrats de maintenance", "Prévention et suivi régulier."),
-                ("balance", "Optimisation des réglages", "Réduction de la consommation d'énergie."),
+                ("study", "Dépannage", "Diagnostic et remise en service."),
+                ("pac", "Entretien périodique", "Contrôle et entretien de vos installations CVCS."),
+                ("install", "Contrat d'entretien", "Une fréquence et des délais convenus avec vous."),
+                ("pipe", "Service après-vente", "Suivi des installations posées par Sopjani-tech Sàrl."),
+                ("water", "Chauffage et eau chaude", "Pompes à chaleur, chaudières, chauffe-eau."),
+                ("repair", "Ventilation et climatisation", "Monoblocs de ventilation, climatisation et PAC air-air."),
+            ],
+            "process_title": "Comment se passe un dépannage",
+            "process_steps": [
+                f"Vous appelez le {PHONE_DISP} et décrivez la panne.",
+                "Un technicien de Sopjani-tech Sàrl se déplace et pose un diagnostic.",
+                "L'installation est remise en service, ou les travaux nécessaires vous sont expliqués avant l'intervention.",
+                "Si vous le souhaitez, un entretien périodique est convenu avec vous.",
             ],
             "show_urgence": True,
-            "show_gallery": True,
-            "gallery_cat": None,
-            "gallery_title": "Nos interventions sur site",
-            "gallery_lead": f"Exemples d'interventions CVCS réalisées par {COMPANY_NAME}.",
-            "expertise_title": "Un SAV multi-techniques",
-            "expertise_lead": "Nos dépannages couvrent le chauffage, la ventilation, la climatisation et les réseaux sanitaires.",
+            "gallery_title": "Chantiers réalisés",
+            "gallery_lead": "Photos de chantiers réalisés par Sopjani-tech Sàrl.",
+            "gallery_cat": "depannage",
+            "equip_title": "Installations prises en charge",
+            "equip_lead": "Sur toutes les installations CVCS :",
             "equip": [
-                "Chaudières et pompes à chaleur",
-                "VMC et caissons de ventilation",
-                "Climatisateurs et PAC air-air",
-                "Réseaux sanitaires",
-                "Contrats de maintenance préventive",
+                "chauffage et pompes à chaleur",
+                "eau chaude sanitaire et chauffe-eau",
+                "ventilation contrôlée et monoblocs",
+                "climatisation et PAC air-air",
+                "réseaux sanitaires",
             ],
-            "reg_title": "Diagnostic avant travaux",
-            "reg_lead": "Transparence sur le coût et la nature de l'intervention.",
-            "regulatory": [
-                ("Devis avant intervention corrective",
-                 "Sauf urgence nécessitant une action immédiate, nous établissons un diagnostic et un devis avant toute intervention corrective, afin que vous validiez le coût et la nature des travaux avant leur réalisation."),
+            "expertise_title": "Bon à savoir",
+            "expertise_lead": "Ce qui aide le technicien quand vous appelez.",
+            "expertise": [
+                ("Les bonnes informations", "Indiquez votre commune, le type d'installation et ce qui est à l'arrêt."),
+                ("Contrat d'entretien", "La fréquence et les délais sont convenus avec vous selon votre installation."),
             ],
-            "zones_title": "Dépannage en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Genève, Lausanne, Fribourg, en Vaud et en Valais.",
-            "zones_prose": (
-                "<p>Le signalement gagne à dire où se trouve l'installation : sous-station à "
-                '<a href="/lausanne/">Lausanne</a>, immeuble raccordé à un réseau structurant à '
-                '<a href="/geneve/">Genève</a>, villa à <a href="/nyon/">Nyon</a>, chaufferie de '
-                'maison depuis le siège de <a href="/romont/">Romont</a>, altitude en '
-                '<a href="/valais/">Valais</a>, cadre du <a href="/vaud/">canton de Vaud</a> ou '
-                'autorisation de l\'article 16 à <a href="/fribourg/">Fribourg</a>. À '
-                '<a href="/neuchatel/">Neuchâtel</a>, précisez si le bâtiment est sous ou au-dessus '
-                "de 800 mètres.</p>"
-            ),
-            "zone_slugs": ["geneve", "lausanne", "fribourg", "vaud", "valais"],
-            "related_svc": ["chauffage", "ventilation", "climatisation", "sanitaire"],
-            "cta_title": "Besoin d'un dépannage ?",
-            "cta_text": f"Appelez le {PHONE_DISP} ou décrivez-nous la panne. Nous évaluons la disponibilité selon l'urgence.",
+            "zones_title": "Où intervient Sopjani-tech Sàrl en dépannage",
+            "zones_lead": "Depuis Romont, dans toute la Suisse romande.",
+            "zones_prose": "Sopjani-tech Sàrl intervient en dépannage à <a href=\"/fribourg/\">Fribourg</a> et <a href=\"/romont/\">Romont</a>, dans le canton de <a href=\"/vaud/\">Vaud</a> (dont <a href=\"/lausanne/\">Lausanne</a> et <a href=\"/nyon/\">Nyon</a>), à <a href=\"/geneve/\">Genève</a>, en <a href=\"/valais/\">Valais</a> et dans le canton de <a href=\"/neuchatel/\">Neuchâtel</a>.",
             "faq": [
-                ("Qui appeler en urgence ventilation ?", f"Appelez {COMPANY_NAME} au {PHONE_DISP} ou WhatsApp : indiquez votre adresse et si la VMC / ventilation est totalement à l'arrêt."),
-                ("Comment signaler une urgence ?", f"Appelez le {PHONE_DISP} ou contactez-nous via WhatsApp en décrivant la situation."),
-                ("Quel délai d'intervention ?", "Le délai dépend de la nature de la panne (une absence totale de chauffage en hiver ou une VMC arrêtée est traitée en priorité) et du secteur. Un appel direct permet une évaluation immédiate de la disponibilité."),
-                ("Qui appeler pour un dépannage chauffage ou climatisation ?", f"{COMPANY_NAME} au {PHONE_DISP}. Indiquez votre adresse et le type de panne — notamment à Lausanne, Nyon ou Genève."),
-                ("Intervenez-vous le week-end ?", f"Oui, nos horaires sont : {HOURS}, y compris le week-end. Appelez-nous pour évaluer la disponibilité selon la nature de la panne."),
+                ("Sur quelles installations intervenez-vous en dépannage ?", "Sur les installations de chauffage, de ventilation, de climatisation et de sanitaire : pompes à chaleur, chaudières, chauffe-eau, monoblocs de ventilation, climatisation et réseaux d'eau."),
+                ("Proposez-vous un contrat d'entretien ?", "Oui. Sopjani-tech Sàrl assure l'entretien périodique, ponctuellement ou dans le cadre d'un contrat d'entretien. La fréquence et les délais sont convenus avec vous selon votre installation."),
+                ("Dans quelles régions assurez-vous le dépannage ?", "Depuis Romont, dans toute la Suisse romande : Fribourg, Vaud, Genève, Valais et Neuchâtel."),
             ],
+            "cta_title": "Une panne en cours ?",
+            "cta_text": f"Appelez le {PHONE_DISP}. Pour un entretien ou un contrat, décrivez votre installation dans le formulaire.",
         },
         {
             "slug": "sprinkler-protection-incendie",
-            "name": "Sprinkler / protection incendie",
-            "h1": "Sprinkler et protection incendie",
-            "intro": "Intervention en sous-traitance sur des installations sprinkler, avec exécution soignée et coordination chantier.",
-            "problems_title": "Un besoin sprinkler sur chantier ?",
-            "problems_lead": "Nous exécutons les réseaux selon plans et spécifications du mandant.",
-            "problems": [
-                ("fire", "Montage de réseaux sprinkler", "Sous eau, sous air ou à préaction."),
-                ("coord", "Coordination multi-corps de métier", "Planning et interfaces chantier."),
-                ("study", "Respect des plans du mandant", "Spécifications techniques à suivre."),
-                ("valve", "Finitions et supportage", "Conformité aux exigences du projet."),
-                ("gauge", "Essais avant mise en service", "Pression et débit à valider."),
-                ("install", "Sous-traitance spécialisée", "Pour bureaux d'ingénieurs et EG."),
-            ],
-            "services_title": "Exécution et coordination chantier",
-            "services_lead": "Pose, raccordements, essais et finitions techniques.",
-            "services": [
-                ("valve", "Collecteurs et postes de contrôle", "Vannes d'alarme et équipements."),
-                ("pipe", "Raccordements et supportage", "Dont raccords Victaulic."),
-                ("coord", "Sous-traitance pour ingénieurs / EG", "Exécution selon mandats."),
-                ("study", "Coordination chantier", "Interfaces avec les autres corps."),
-                ("gauge", "Essais de pression et de débit", "Avant mise en service."),
-                ("install", "Finitions et mise en conformité", "Selon plans du projet."),
-            ],
-            "buildings_note": "Bâtiments soumis à des exigences de protection incendie (ERP, hôtels, industriel, logistique), selon obligations applicables.",
-            "gallery_cat": "sprinkler",
-            "gallery_title": "Nos réalisations sprinkler",
-            "gallery_lead": f"Exemples d'exécutions sprinkler réalisées par {COMPANY_NAME}.",
-            "expertise_title": "Réseaux sprinkler sous-traités",
-            "expertise_lead": "Nous intervenons sur des réseaux sous eau, sous air ou à préaction.",
-            "equip": [
-                "Réseaux sous eau",
-                "Réseaux sous air",
-                "Systèmes à préaction",
-                "Postes de contrôle et vannes d'alarme",
-                "Supportage et raccords Victaulic",
-            ],
-            "reg_title": "Cadre AEAI et exécution",
-            "reg_lead": "Exécution selon plans du mandant et directives applicables.",
-            "regulatory": [
-                ("Normes AEAI et classes de risque",
-                 "Les exigences de protection incendie applicables (classes de risque, catégories de bâtiments concernées) sont définies par les directives de l'Association des établissements cantonaux d'assurance incendie (AEAI). Nous exécutons les réseaux selon les plans et spécifications du mandant et du bureau d'ingénieurs en charge du projet."),
-            ],
-            "zones_title": "Intervention sprinkler en Suisse romande",
-            "zones_lead": f"{COMPANY_NAME} intervient notamment à Genève, en Vaud et en Valais.",
-            "zones_prose": (
-                "<p>Ces interventions restent de la sous-traitance, selon les plans du mandant. "
-                "Le cadre du chauffage, lorsqu'il est distinct, se lit à <a href=\"/geneve/\">Genève</a>, "
-                "dans le <a href=\"/vaud/\">canton de Vaud</a> et en <a href=\"/valais/\">Valais</a>.</p>"
-            ),
-            "zone_slugs": ["geneve", "vaud", "valais"],
+            "name": "Sprinkler (sous-traitance)",
+            "h1": "Montage sprinkler en sous-traitance",
+            "intro": "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), assure en sous-traitance le montage des réseaux (tuyauteries, raccords rainurés, supportage) et essais d'étanchéité / de pression, pour le compte d'entreprises sprinkler spécialisées en Suisse romande.",
+            "zone_slugs": ["geneve", "vaud", "lausanne", "nyon", "valais", "fribourg", "romont", "neuchatel"],
             "related_svc": ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
-            "faq": [
-                ("Les travaux sprinkler sont-ils réalisés directement ?", "Les interventions sont assurées en sous-traitance spécialisée, selon la nature du projet."),
-                ("Un sprinkler est-il obligatoire ?", "Selon les directives AEAI, certaines catégories de bâtiments peuvent être concernées selon leur classe de risque. Nous pouvons analyser votre situation sur demande."),
+            "problems_title": "Pour les entreprises sprinkler",
+            "problems_lead": "Un renfort de montage sur vos chantiers.",
+            "problems": [
+                ("study", "Renfort de montage", "Une équipe de montage pour vos chantiers en Suisse romande."),
+                ("pac", "Selon vos plans", "Montage exécuté selon les plans fournis par l'entreprise sprinkler spécialisée (établis d'après les directives AEAI)."),
+                ("install", "Essais", "Essais d'étanchéité / de pression du réseau monté."),
             ],
+            "services_title": "Ce que comprend le montage",
+            "services_lead": "Sur les plans de l'entreprise sprinkler.",
+            "services": [
+                ("study", "Tuyauteries", "Montage des tuyauteries du réseau."),
+                ("pac", "Raccords rainurés", "Assemblage des tuyauteries par raccords rainurés."),
+                ("install", "Supportage", "Pose des supports et fixations du réseau."),
+                ("pipe", "Essais", "Essais d'étanchéité / de pression."),
+            ],
+            "buildings_note": "Entreprises sprinkler spécialisées (sous-traitance uniquement).",
+            "process_steps": [
+                "L'entreprise sprinkler transmet les plans et le planning du chantier.",
+                "Sopjani-tech Sàrl monte les réseaux : tuyauteries, raccords rainurés, supportage.",
+                "Les essais d'étanchéité / de pression sont réalisés.",
+                "Le réseau monté est remis à l'entreprise sprinkler.",
+            ],
+            "gallery_title": "Réseaux sprinkler montés",
+            "gallery_lead": "Photos de réseaux montés par Sopjani-tech Sàrl en sous-traitance.",
+            "gallery_cat": "sprinkler",
+            "equip_title": "Étendue du montage",
+            "equip_lead": "Selon les plans fournis :",
+            "equip": [
+                "tuyauteries",
+                "raccords rainurés",
+                "supportage",
+                "essais d'étanchéité / de pression",
+            ],
+            "reg_title": "Plans",
+            "reg_lead": "",
+            "regulatory": [
+                ("Plans", "Montage exécuté selon les plans fournis par l'entreprise sprinkler spécialisée (établis d'après les directives AEAI)."),
+            ],
+            "zones_title": "Zone d'intervention",
+            "zones_lead": "Depuis Romont.",
+            "zones_prose": "Sopjani-tech Sàrl monte des réseaux sprinkler en sous-traitance dans toute la Suisse romande.",
+            "faq": [
+                ("Sopjani-tech Sàrl conçoit-elle des installations sprinkler ?", "Non. Sopjani-tech Sàrl assure uniquement le montage, en sous-traitance. Le montage est exécuté selon les plans fournis par l'entreprise sprinkler spécialisée (établis d'après les directives AEAI)."),
+                ("Que comprend le montage ?", "Le montage des réseaux (tuyauteries, raccords rainurés, supportage) et essais d'étanchéité / de pression."),
+            ],
+            "cta_title": "Vous êtes une entreprise sprinkler ?",
+            "cta_text": f"Envoyez le descriptif de votre chantier par le formulaire, ou appelez le {PHONE_DISP}.",
         },
     ]
 
@@ -3380,556 +3294,157 @@ SUBSIDY_NOTE = (
 
 
 def build_zones():
-    """Pages de zones différenciées : bâti et droit cantonal publics, sans commune desservie inventée."""
+    """Pages zones : textes verrouillés. Titres et H1 inchangés."""
 
     def p(t):
         return f"<p>{t}</p>"
 
-    def subsidy(body):
-        return (
-            '<details class="zone-details zone-details--subsidy">'
-            "<summary>Aides et subventions</summary>"
-            '<div class="zone-details__body">'
-            f"<p>{body}</p>"
-            "</div></details>"
-        )
-
-    def pending(name):
-        return (
-            f"<!-- [à compléter] {name} : références de chantiers, photos et certifications publiables. "
-            "Ne publier que des faits "
-            f"confirmés par {COMPANY_NAME}. -->"
-        )
-
-    zone_page(
-        "geneve", "Genève", "la région de Genève",
-        PAGE_TITLES["geneve"], META_DESCRIPTIONS["geneve"], ZONE_H1["geneve"],
-        pending("Genève")
-        + p(
-            "Genève est un canton urbain et dense. On y trouve surtout des immeubles "
-            "d'habitation, des PPE et des bureaux. Dans la vieille ville, il reste peu "
-            "de place pour une chaufferie ou un groupe en façade."
-        )
-        + p(
-            "Deux réseaux des Services industriels de Genève (SIG) fournissent l'énergie. "
-            "GeniTerre livre de la chaleur. GeniLac livre du chaud et du froid, produits "
-            "avec l'eau du Léman. Depuis le 1<sup>er</sup> janvier 2025, si votre bâtiment "
-            "se trouve dans la zone d'influence d'un "
-            '<a href="https://www.ge.ch/installer-remplacer-chauffage/reseaux-thermiques-structurants-rts" '
-            'target="_blank" rel="noopener noreferrer">réseau thermique structurant</a>, '
-            "vous devez vous y raccorder quand vous installez ou renouvelez votre production "
-            "de chaleur. Les villas et les petits immeubles dont la sous-station a une "
-            "puissance thermique nominale inférieure à 50 kW n'y sont pas obligés : pour eux, "
-            "le raccordement reste volontaire. L'Office cantonal de l'énergie (OCEN) n'accorde "
-            "une dérogation qu'à deux conditions réunies : le raccordement n'apporte pas une "
-            "utilisation plus rationnelle de l'énergie, et il n'est pas proportionné. La base "
-            "légale est l'article 22 de la loi cantonale sur l'énergie du 18 septembre 1986 "
-            "(LEn, rsGE L 2 30), complété par l'article 13P du règlement (REn, rsGE L 2 30.01)."
-        )
-        + p(
-            "Après le point de livraison, le travail se fait dans l'immeuble : émetteurs, "
-            "régulation, eau chaude. Sur GeniLac, la directive technique des SIG plafonne "
-            "en plus les températures de départ. En tant que chauffagiste, nous traitons ces sujets en "
-            '<a href="/chauffage/">chauffage</a>, ainsi qu\'en '
-            '<a href="/climatisation/">climatisation</a> et en '
-            '<a href="/sanitaire/">sanitaire</a>. L\'emprise du réseau figure sur le plan '
-            "directeur des énergies de réseau. Notre périmètre d'intervention couvre toute la Suisse romande : "
-            "contactez-nous pour discuter de votre projet."
-        )
-        + p(
-            "Une panne sur un circuit déjà en service se décrit sur la page "
-            '<a href="/depannage-sav/">dépannage</a>. La '
-            '<a href="/ventilation/">ventilation</a> d\'un immeuble tertiaire relève de la LEn, '
-            "pas du réseau GeniLac."
-        )
-        + subsidy(
-            "À Genève, votre demande de subvention doit arriver à l'OCEN au moins 14 jours "
-            "avant le début des travaux. Les aides du Programme Bâtiments et celles de "
-            "SIG-éco21 se demandent séparément. Les démarches sont décrites sur la "
-            '<a href="https://www.ge.ch/energie-aides-financieres/subvention-energie-batiments" '
-            'target="_blank" rel="noopener noreferrer">page cantonale des subventions</a>. '
-            "Nous n'indiquons pas de montants ici."
-        ),
-        [
-            (
-                "Peut-on remplacer une chaudière à Genève sans se raccorder à un réseau ?",
-                "Pas librement, si le bâtiment se trouve dans la zone d'influence et que "
-                "l'obligation s'applique. Elle ne touche pas les villas et les petits immeubles "
-                "dont la sous-station reste sous 50 kW. Pour les autres, le raccordement est "
-                "la règle, après une demande d'information thermique auprès des SIG. L'OCEN "
-                "n'accorde une dérogation que si le raccordement n'est ni plus rationnel ni "
-                "proportionné. Hors de cette zone, c'est la LEn qui s'applique.",
-            ),
-            (
-                "GeniLac et GeniTerre demandent-ils la même installation dans l'immeuble ?",
-                "Non. GeniTerre livre de la chaleur. GeniLac livre du chaud et du froid, avec "
-                "des températures plafonnées par la directive technique des SIG. Le circuit "
-                "du bâtiment (émetteurs, régulation, eau chaude) doit fonctionner avec ces niveaux.",
-            ),
-            (
-                "Qui s'occupe de l'énergie des bâtiments à Genève ?",
-                "L'Office cantonal de l'énergie (OCEN), qui applique la loi sur l'énergie "
-                "(rsGE L 2 30). Si une aide existe pour votre projet, demandez-la avant les travaux.",
-            ),
-        ],
-        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
-        ["vaud", "nyon", "lausanne"],
-        hero_sub=f"Immeubles, réseaux GeniLac et GeniTerre. Appelez-nous au {PHONE_DISP} pour savoir quand nous pouvons venir.",
-        local_heading="Immeubles et réseaux GeniLac / GeniTerre",
-    )
-
-    zone_page(
-        "vaud", "Vaud", "le canton de Vaud",
-        PAGE_TITLES["vaud"], META_DESCRIPTIONS["vaud"], ZONE_H1["vaud"],
-        pending("Vaud")
-        + p(
-            "Le canton de Vaud réunit le Plateau, le pied du Jura, les Préalpes et les rives "
-            "du Léman. L'altitude retenue par le chauffagiste pour calculer un "
-            '<a href="/chauffage/">chauffage</a> change donc d\'un site à l\'autre. La loi, '
-            "elle, est la même pour tout le canton."
-        )
-        + p(
-            "La loi sur l'énergie actuelle reste en vigueur jusqu'au 31 décembre 2026. "
-            "Le Grand Conseil a adopté le 3 février 2026 la nouvelle loi vaudoise sur l'énergie "
-            "(LVLEne). Elle entre en vigueur le 1<sup>er</sup> janvier 2027, avec son règlement "
-            "(RLVLEne), adopté par le Conseil d'État le 7 octobre 2026. Votre interlocuteur est "
-            "la Direction de l'énergie (DGE-DIREN), qui fait partie de la Direction générale de "
-            "l'environnement. Les règles pour les bâtiments suivent le Modèle de prescriptions "
-            "énergétiques des cantons (MoPEC), préparé par la Conférence des directeurs cantonaux "
-            "de l'énergie. Ce modèle fait des propositions, et chaque canton décide de ce qu'il "
-            "en reprend. Vous trouverez le détail sur "
-            '<a href="https://www.vd.ch/environnement/energie/legislation" '
-            'target="_blank" rel="noopener noreferrer">la page officielle de la législation vaudoise</a>.'
-        )
-        + p(
-            "Lausanne et Nyon ont chacune leur page, parce que leurs bâtiments et leurs réseaux "
-            "de chaleur sont différents du reste du canton. Cette page présente le cadre commun "
-            "pour une villa, un immeuble ou un bâtiment d'activité ailleurs dans le canton. "
-            "Notre équipe mobile intervient dans toute la Suisse romande, y compris dans les communes de ce canton. Contactez-nous pour discuter de votre projet."
-        )
-        + p(
-            "Ce cadre cantonal couvre aussi une "
-            '<a href="/ventilation/">ventilation</a>, une '
-            '<a href="/climatisation/">climatisation</a> ou un réseau '
-            '<a href="/sanitaire/">sanitaire</a>. Une installation à l\'arrêt se signale sur la page '
-            '<a href="/depannage-sav/">dépannage</a>. Aucun délai n\'est promis ici.'
-        )
-        + subsidy(
-            "Dans le canton de Vaud, adressez-vous à la Direction de l'énergie (DGE-DIREN). "
-            "Déposez votre demande d'aide avant de commencer les travaux. Les barèmes de l'année "
-            "sont publiés sur leprogrammebatiments.ch. Nous ne les reprenons pas ici."
-        ),
-        [
-            (
-                "La LVLEne s'applique-t-elle déjà dans le canton de Vaud ?",
-                "Non. Selon l'État de Vaud, la loi actuelle s'applique jusqu'au 31 décembre 2026. "
-                "La LVLEne et le RLVLEne entrent en vigueur le 1<sup>er</sup> janvier 2027. "
-                "Pour savoir quelle date compte pour votre dossier, renseignez-vous auprès de "
-                "la Direction de l'énergie.",
-            ),
-            (
-                "Le MoPEC est-il la loi du canton de Vaud ?",
-                "Non. C'est un modèle commun aux cantons. Vaud le reprend dans sa loi et son "
-                "règlement. Le même projet déposé à Genève ne relève donc pas du même article.",
-            ),
-            (
-                "Où demander une aide pour un chauffage dans le canton de Vaud ?",
-                "À la Direction de l'énergie, avant le début des travaux. Ce sont les conditions "
-                "de l'année qui comptent. Nous n'indiquons pas de montants ici.",
-            ),
-        ],
-        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
-        ["lausanne", "nyon", "geneve", "fribourg"],
-        hero_sub=f"La loi vaudoise actuelle, puis la LVLEne en 2027. Appelez-nous au {PHONE_DISP}.",
-        local_heading="Plateau, Jura et Préalpes : une seule loi",
-    )
-
-    zone_page(
-        "lausanne", "Lausanne", "Lausanne et environs",
-        PAGE_TITLES["lausanne"], META_DESCRIPTIONS["lausanne"], ZONE_H1["lausanne"],
-        pending("Lausanne")
-        + p(
-            "Lausanne n'a pas sa propre loi sur l'énergie. C'est la loi cantonale qui s'applique, "
-            'présentée sur la page <a href="/vaud/">Vaud</a>, avec le changement de 2027. '
-            "Ce qui distingue la ville, c'est le chauffage à distance des Services industriels "
-            "(SiL), que la Municipalité développe depuis 1934. Les immeubles sont bâtis en "
-            "terrasses : logements locatifs, bureaux et bâtiments plus anciens sur les collines."
-        )
-        + p(
-            "Selon les conditions publiées par les SiL, le réseau primaire va de la centrale "
-            "jusqu'à l'échangeur installé dans le bâtiment. La responsabilité des SiL s'arrête "
-            "au point de fourniture. Après ce point, le poste de raccordement et le circuit "
-            "secondaire appartiennent au propriétaire, qui les exploite et les entretient. "
-            "Un immeuble raccordé garde donc son installation "
-            '<a href="/sanitaire/">sanitaire</a> et son installation de '
-            '<a href="/chauffage/">chauffage</a>, qui reste l\'affaire du chauffagiste. Les SiL fixent des seuils pour accepter un '
-            "raccordement : la consommation annuelle et la densité énergétique du branchement. "
-            "Ils précisent qu'atteindre ces seuils ne donne pas, à lui seul, un droit au "
-            "raccordement. Source : "
-            '<a href="https://www.lausanne.ch/vie-pratique/energies-et-eau/services-industriels/professionnels/les-offres/chaleur.html" '
-            'target="_blank" rel="noopener noreferrer">l\'offre de chaleur des SiL</a>.'
-        )
-        + p(
-            'La <a href="/ventilation/">ventilation</a> d\'un immeuble et la '
-            '<a href="/climatisation/">climatisation</a> d\'un bureau doivent en plus respecter '
-            "la loi cantonale. Les documents des SiL montrent où passe leur réseau, pas où "
-            "nous intervenons. Pour le savoir, appelez-nous."
-        )
-        + p(
-            "Si la chaleur manque dans le circuit après l'échangeur, l'entrée est la page "
-            '<a href="/depannage-sav/">dépannage</a>, distincte du contrat de fourniture des SiL.'
-        )
-        + subsidy(
-            "Pour une aide, adressez-vous au guichet du canton, pas à la Ville. Le contrat "
-            "de chaleur des SiL est un contrat de fourniture d'énergie : ce n'est pas une "
-            "subvention cantonale."
-        ),
-        [
-            (
-                "Un immeuble raccordé aux SiL a-t-il encore un circuit de chauffage ?",
-                "Oui. Les SiL livrent la chaleur jusqu'au point de fourniture. Le poste de "
-                "raccordement et le circuit secondaire appartiennent au propriétaire.",
-            ),
-            (
-                "Lausanne a-t-elle sa propre loi sur l'énergie ?",
-                "Non. C'est la loi cantonale qui s'applique. Ce qui change à Lausanne, c'est "
-                "le fournisseur de chaleur (les SiL) et une ville construite en pente, sans interruption.",
-            ),
-            (
-                "Tout bâtiment lausannois peut-il exiger d'être raccordé au réseau ?",
-                "Non. La directive des SiL fixe des seuils, et les SiL peuvent refuser un "
-                "raccordement même si ces seuils sont atteints. C'est à eux qu'il faut demander "
-                "si c'est faisable : nous ne pouvons pas le garantir.",
-            ),
-        ],
-        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
-        ["nyon", "vaud", "geneve"],
-        hero_sub=f"Sous-station des SiL et circuit de l'immeuble. Appelez-nous au {PHONE_DISP}.",
-        local_heading="L'échangeur des SiL et la distribution dans l'immeuble",
-    )
-
-    zone_page(
-        "nyon", "Nyon", "la région de Nyon",
-        PAGE_TITLES["nyon"], META_DESCRIPTIONS["nyon"], ZONE_H1["nyon"],
-        pending("Nyon")
-        + p(
-            "Nyon et La Côte relèvent du droit vaudois : même autorité et même calendrier "
-            "que le reste du canton. Les bâtiments, eux, ne sont pas ceux de Lausanne. "
-            "Au bord du lac, des villas et des PPE récentes côtoient des villages aux maisons plus anciennes."
-        )
-        + p(
-            "La société "
-            '<a href="https://www.thermoreso-nyon.ch/" target="_blank" rel="noopener noreferrer">ThermorésÔ Nyon</a> '
-            "fait partie de la feuille de route climatique « Nyon s'engage » de la Municipalité, "
-            "avec les SI Nyon et Romande Energie. D'après le projet publié, le réseau démarre "
-            "avec du bois de la région, puis doit ajouter la géothermie d'EnergeÔ La Côte et "
-            "l'eau du lac. Il vise d'abord les logements collectifs. Une villa hors du tracé "
-            "garde sa propre production, et son chauffagiste applique les règles cantonales du "
-            '<a href="/chauffage/">chauffage</a>. Ce réseau ne fournit pas la '
-            '<a href="/climatisation/">climatisation</a> d\'une maison ou d\'un petit local commercial.'
-        )
-        + p(
-            "Minergie est un label volontaire, pas une exigence de la loi vaudoise. Si votre "
-            "projet vise ce label, la "
-            '<a href="/ventilation/">ventilation</a> mécanique fait partie du dossier. '
-            "Nous ne savons pas combien de maisons sont labellisées dans la région. "
-            "Pour savoir si nous intervenons dans votre commune, appelez-nous."
-        )
-        + p(
-            "L'eau froide, l'eau chaude et les évacuations d'une villa de La Côte sont sur la page "
-            '<a href="/sanitaire/">sanitaire</a>. Une machine à l\'arrêt se signale sur la page '
-            '<a href="/depannage-sav/">dépannage</a>.'
-        )
-        + subsidy(
-            "Les aides sont celles du canton de Vaud, présentées sur la page Vaud. "
-            "Un raccordement à ThermorésÔ est un contrat avec le réseau, pas une subvention."
-        ),
-        [
-            (
-                "ThermorésÔ remplace-t-il les règles vaudoises à Nyon ?",
-                "Non. C'est un réseau communal, présenté par la Ville et les SI Nyon. "
-                "L'enveloppe du bâtiment et le remplacement d'une production de chaleur restent "
-                "soumis aux règles du canton, puis à la LVLEne à la date publiée par l'État de Vaud.",
-            ),
-            (
-                "Ce réseau de chaleur concerne-t-il une villa de La Côte ?",
-                "Seulement si elle se trouve sur le tracé publié. ThermorésÔ indique qu'il vise "
-                "d'abord les logements collectifs. Une maison hors du tracé garde sa propre "
-                "production de chaleur.",
-            ),
-            (
-                "Minergie impose-t-il une ventilation double flux à Nyon ?",
-                "Non, tant que vous ne visez pas le label. Minergie n'est pas une obligation "
-                "cantonale. Si vous le visez, la ventilation suit son cahier des charges. "
-                "Sinon, ce sont la loi vaudoise et les normes SIA du projet qui s'appliquent.",
-            ),
-        ],
-        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
-        ["geneve", "lausanne", "vaud"],
-        hero_sub=f"Villas de La Côte et réseau ThermorésÔ. Appelez-nous au {PHONE_DISP}.",
-        local_heading="Villas de La Côte et réseau ThermorésÔ",
-    )
-
-    zone_page(
-        "valais", "Valais", "le canton du Valais",
-        PAGE_TITLES["valais"], META_DESCRIPTIONS["valais"], ZONE_H1["valais"],
-        pending("Valais")
-        + p(
-            "Le Valais a adopté sa loi sur l'énergie (LcEne) le 8 septembre 2023. Elle est "
-            "en vigueur depuis le 1<sup>er</sup> janvier 2025, avec une ordonnance d'application. "
-            "Pour toute installation de production de chaleur qui utilise encore une énergie "
-            "fossile, l'autorité compétente demande un préavis du Service de l'énergie et des "
-            "forces hydrauliques (SEFH)."
-        )
-        + p(
-            "Quand vous remplacez une chaudière à mazout ou à gaz, ou un chauffe-eau à gaz "
-            "central, dans un bâtiment d'habitation existant, l'article 38 de la LcEne demande "
-            "de choisir de préférence une production renouvelable. Sinon, vous devez réduire "
-            "d'au moins 20 % la part d'énergies non renouvelables qui couvre les besoins globaux "
-            "(chaleur et eau chaude), avec une production renouvelable ou en réduisant les besoins "
-            "de chaleur. Les bâtiments classés D ou mieux au CECB (classe de performance énergétique "
-            "globale) en sont exemptés. Le modèle commun aux cantons de 2014 (MoPEC) pose une autre "
-            "exigence à son article 1.29 : cette part ne doit pas dépasser 90 % des besoins globaux. "
-            "Ce n'est pas le seuil valaisan. Les 20 % viennent de la "
-            '<a href="https://lex.vs.ch/app/fr/texts_of_law/730.1" '
-            'target="_blank" rel="noopener noreferrer">LcEne</a> : ce n\'est pas une moyenne tirée de nos chantiers.'
-        )
-        + p(
-            "Le relief ajoute ses propres contraintes. En altitude, la protection contre le gel "
-            "et les résidences secondaires occupées une partie de l'année comptent beaucoup quand un chauffagiste étudie une installation de "
-            '<a href="/chauffage/">chauffage</a>. Dans la plaine du Rhône, on trouve plus '
-            "d'immeubles et de bâtiments d'activité. Notre équipe mobile intervient dans toute la Suisse romande, y compris dans ce secteur. "
-            "commune ou votre station, contactez-nous pour discuter de votre projet."
-        )
-        + p(
-            "Le même dossier cantonal peut inclure une "
-            '<a href="/ventilation/">ventilation</a> de logement, une '
-            '<a href="/climatisation/">climatisation</a> en plaine ou un réseau '
-            '<a href="/sanitaire/">sanitaire</a>. L\'arrêt d\'une installation, y compris un risque '
-            'de gel, se décrit sur la page <a href="/depannage-sav/">dépannage</a>.'
-        )
-        + subsidy(
-            "La LcEne confie au département le soin de fixer les conditions des aides financières. "
-            "Il peut déléguer cette tâche au service chargé de l'énergie. Le barème est publié "
-            "par l'État du Valais. Nous ne le reprenons pas ici."
-        ),
-        [
-            (
-                "Peut-on reposer une chaudière à mazout en Valais ?",
-                "Seulement dans le cadre de l'article 38. Il faut réduire d'au moins 20 % la part "
-                "d'énergies non renouvelables pour les besoins globaux (chaleur et eau chaude), "
-                "avec une production renouvelable ou en réduisant les besoins, sauf si le bâtiment "
-                "est classé D ou mieux au CECB. Sinon, la loi oriente vers une production renouvelable. "
-                "Pour une installation fossile, l'autorité demande un préavis du SEFH.",
-            ),
-            (
-                "Le plafond de 90 % du modèle de 2014 s'applique-t-il en Valais ?",
-                "Non. L'article 1.29 du MoPEC 2014 limite la part non renouvelable à 90 % des "
-                "besoins globaux. En Valais, l'article 38 de la LcEne demande de réduire cette "
-                "part d'au moins 20 %, ou d'avoir un bâtiment classé D ou mieux au CECB.",
-            ),
-            (
-                "Qu'est-ce que l'altitude change pour un projet de chauffage en Valais ?",
-                "La température de calcul et le risque de gel ne sont pas les mêmes qu'en plaine. "
-                "Une résidence occupée une partie de l'année n'a pas besoin de la même protection "
-                "contre le gel qu'un logement habité toute l'année. Indiquez-nous ces données avec "
-                "votre demande. (Ce ne sont pas des références de chantiers.)",
-            ),
-        ],
-        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
-        ["geneve", "vaud", "fribourg"],
-        hero_sub=f"La LcEne depuis 2025, de la plaine à la montagne. Appelez-nous au {PHONE_DISP}.",
-        local_heading="Plaine du Rhône, altitude et LcEne",
-    )
-
     zone_page(
         "fribourg", "Fribourg", "le canton de Fribourg",
         PAGE_TITLES["fribourg"], META_DESCRIPTIONS["fribourg"], ZONE_H1["fribourg"],
-        pending("Fribourg")
-        + p(
-            "Le canton de Fribourg applique la loi sur l'énergie (LEn) du 9 juin 2000, dans "
-            "sa version en vigueur au 1<sup>er</sup> juin 2023. C'est le Service de l'énergie "
-            "(SdE) qui l'applique. Les justificatifs se basent sur la norme SIA 380/1 et sur "
-            "le MoPEC 2014, mais plusieurs articles cantonaux ajoutent des règles qui ne "
-            "figurent pas telles quelles dans le modèle."
-        )
-        + p(
-            "L'article 16 vise expressément les installations de ventilation, de refroidissement "
-            "et de climatisation. Elles doivent consommer peu et utiliser des énergies renouvelables "
-            "ou des rejets de chaleur. Leur installation doit être autorisée par le Service. "
-            "Depuis le 1<sup>er</sup> janvier 2015, une production de froid de confort neuve ou "
-            "rénovée doit être alimentée uniquement par des énergies renouvelables produites sur "
-            "place, ou par une production solaire équivalente ailleurs si la technique l'exige. "
-            "L'article 17 demande de récupérer la chaleur rejetée par les installations d'extraction "
-            "et de ventilation. Ces règles concernent nos prestations en "
-            '<a href="/ventilation/">ventilation</a>, en '
-            '<a href="/climatisation/">climatisation</a> et, comme chauffagiste, en '
-            '<a href="/chauffage/">chauffage</a>. Le canton les résume sur sa page '
-            '<a href="https://www.fr.ch/energie-agriculture-et-environnement/energie/permis-de-construire-energie" '
-            'target="_blank" rel="noopener noreferrer">permis de construire et énergie</a>.'
-        )
-        + p(
-            "Le canton réunit une ville historique compacte et des districts ruraux "
-            "où les maisons sont dispersées, comme la Gruyère, la Broye et la Glâne."
-        )
-        + p(
-            "Les colonnes et les appareils d'eau sont présentés sur la page "
-            '<a href="/sanitaire/">sanitaire</a>. Un arrêt de chaudière, de ventilation ou de froid '
-            'se décrit sur la page <a href="/depannage-sav/">dépannage</a>, sans confondre cet échange '
-            "avec l'autorisation prévue à l'article 16."
-        )
-        + subsidy(
-            "Le SdE publie les formulaires sur l'énergie, dont celui sur la chaleur renouvelable "
-            "lors du remplacement d'une production de chaleur (EN-120). Faites votre demande "
-            "d'aide auprès de lui, avant de commencer les travaux. Nous ne reprenons pas les barèmes ici."
-        ),
+        p("Sopjani-tech Sàrl a son siège à Romont et intervient dans tout le canton de Fribourg, en construction neuve et en rénovation, pour les particuliers, les PPE, les régies et les professionnels.") + p("Dans le canton de Fribourg, la loi sur l'énergie du 9 juin 2000 (LEn) fixe les règles applicables. Son article 16 demande des installations de ventilation et de climatisation peu énergivores, et soumet le refroidissement et la climatisation de locaux à une autorisation du Service de l'énergie. Son article 17 prévoit la récupération de la chaleur rejetée par les installations d'extraction et de ventilation. Son article 11a prévoit un certificat énergétique des bâtiments, obligatoire pour les nouveaux bâtiments et en cas d'aliénation.") + p("Pour un remplacement de chauffage ou un projet de climatisation, Sopjani-tech Sàrl étudie votre bâtiment et vous indique les démarches à prévoir."),
         [
-            (
-                "Faut-il une autorisation pour climatiser un local dans le canton de Fribourg ?",
-                "Oui. Selon l'article 16 de la LEn, l'installation d'un refroidissement ou d'une "
-                "climatisation de locaux doit être autorisée par le Service de l'énergie. Depuis 2015, "
-                "le froid de confort neuf ou rénové doit être couvert par des énergies renouvelables "
-                "produites sur place, avec l'exception photovoltaïque prévue par la loi.",
-            ),
-            (
-                "À qui envoyer les justificatifs énergétiques dans le canton de Fribourg ?",
-                "Au Service de l'énergie. Ses prescriptions renvoient à la SIA 380/1 et au MoPEC 2014. "
-                "L'article 11a de la LEn prévoit un certificat énergétique des bâtiments.",
-            ),
-            (
-                "Une maison de la Glâne suit-elle une autre loi que la ville de Fribourg ?",
-                "Non. La LEn s'applique dans tout le canton, y compris pour une maison de la Glâne.",
-            ),
+            ("Sopjani-tech Sàrl intervient-elle dans tout le canton de Fribourg ?", "Oui. Depuis son siège de Romont, Sopjani-tech Sàrl intervient dans tout le canton de Fribourg pour le chauffage, la ventilation, la climatisation, le sanitaire et le dépannage."),
+            ("Quelle loi encadre l'énergie dans les bâtiments fribourgeois ?", "La loi fribourgeoise sur l'énergie du 9 juin 2000 (LEn). Elle demande notamment des installations de ventilation et de climatisation peu énergivores (article 16) et la récupération de la chaleur rejetée par la ventilation (article 17)."),
+            ("Une climatisation est-elle soumise à des règles dans le canton de Fribourg ?", "Oui. L'article 16 de la loi sur l'énergie soumet le refroidissement et la climatisation de locaux à une autorisation du Service de l'énergie. Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à votre dossier."),
+            ("Des aides existent-elles pour remplacer mon chauffage ?", "Selon le canton et le bâtiment, certains travaux de chauffage ou de ventilation peuvent être éligibles aux aides du Programme Bâtiments ou de programmes cantonaux/communaux (sous réserve des conditions en vigueur et d'une demande déposée avant le début des travaux)."),
+            ("Le dépannage est-il assuré dans le canton de Fribourg ?", f"Oui. Appelez le {PHONE_DISP}."),
         ],
         ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
         ["romont", "vaud", "neuchatel"],
-        hero_sub=f"L'article 16 encadre la ventilation et le froid de confort. Appelez-nous au {PHONE_DISP}.",
-        local_heading="La loi du 9 juin 2000 et son article 16",
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire dans tout le canton de Fribourg.",
+        local_heading="Vos travaux CVCS dans le canton de Fribourg",
     )
 
     zone_page(
         "romont", "Romont", "Romont et la Glâne",
         PAGE_TITLES["romont"], META_DESCRIPTIONS["romont"], ZONE_H1["romont"],
-        pending("Romont")
-        + p(
-            f"Le siège de {COMPANY_NAME} est au {ADDRESS_STREET}, {ADDRESS_POSTAL} Romont, "
-            "dans le district de la Glâne. Les règles sur l'énergie sont celles du canton de Fribourg."
-        )
-        + p(
-            "Romont est une petite ville au centre ancien, avec des maisons mitoyennes, "
-            "entourée de l'habitat dispersé de la Glâne. Pour remplacer une production de chaleur, "
-            "vous et votre chauffagiste suivez la loi fribourgeoise et les formulaires du SdE, présentés sur la page "
-            '<a href="/fribourg/">Fribourg</a>, en particulier pour le '
-            '<a href="/chauffage/">chauffage</a>.'
-        )
-        + p(
-            "Nous traitons aussi depuis Romont les demandes en "
-            '<a href="/ventilation/">ventilation</a>, en '
-            '<a href="/climatisation/">climatisation</a> et en '
-            '<a href="/sanitaire/">sanitaire</a>. L\'article 16 de la loi fribourgeoise, qui '
-            "encadre le froid de confort, s'applique aussi ici. Nous l'expliquons sur la page du canton."
-        )
-        + p(
-            "Une panne sur une chaufferie de maison, signalée depuis cette adresse, se décrit sur "
-            'la page <a href="/depannage-sav/">dépannage</a>. Ce paragraphe ne répète pas l\'article 16.'
-        )
-        + subsidy(
-            "Il n'y a pas de barème communal présenté sur cette page. Les aides sont cantonales : "
-            "renseignez-vous auprès du Service de l'énergie, comme partout dans le canton de Fribourg."
-        ),
+        p("Romont est le siège de Sopjani-tech Sàrl. L'équipe y installe, entretient et dépanne les installations de chauffage, de ventilation, de climatisation et de sanitaire des villas, des immeubles et des bâtiments professionnels.") + p("Les règles cantonales applicables sont celles de la loi fribourgeoise sur l'énergie du 9 juin 2000 : voir la page <a href=\"/fribourg/\">Fribourg</a>."),
         [
-            (
-                "Intervenez-vous seulement à Romont ?",
-                "Non. Romont est notre siège. Les autres pages de zones présentent les bâtiments "
-                "et les règles de chaque canton. Notre adresse ne dit pas où nous pouvons intervenir : "
-                "pour le savoir, appelez-nous.",
-            ),
-            (
-                "Quelle loi s'applique pour une maison à Romont ?",
-                "La loi fribourgeoise du 9 juin 2000, appliquée par le SdE. Nous ne présentons "
-                "ici aucun règlement communal sur l'énergie.",
-            ),
-            (
-                "Peut-on passer au siège sans rendez-vous ?",
-                f"Notre adresse légale est {ADDRESS_FULL}. Nos horaires : {HOURS}. "
-                "Cette page ne prévoit pas d'accueil sans rendez-vous.",
-            ),
+            ("Où se trouve Sopjani-tech Sàrl à Romont ?", "Le siège de Sopjani-tech Sàrl se trouve Rue Pierre de Savoie 9, 1680 Romont (FR)."),
+            ("Quels travaux Sopjani-tech Sàrl réalise-t-elle à Romont ?", "Chauffage, ventilation, climatisation, sanitaire, entretien, SAV et dépannage, ainsi que les thermostats, le traitement d'eau, les adoucisseurs et la géothermie."),
+            ("Intervenez-vous dans les communes autour de Romont ?", "Oui. Depuis Romont, Sopjani-tech Sàrl intervient dans la Glâne, dans tout le canton de Fribourg et dans toute la Suisse romande."),
+            ("Quels sont vos horaires ?", "Les horaires de travail sont tous les jours de 7h00 à 17h00."),
+            ("Comment obtenir un devis à Romont ?", f"Décrivez vos travaux dans le formulaire de demande ou appelez le {PHONE_DISP}. Sopjani-tech Sàrl vous remet un devis clair avant l'intervention."),
         ],
         ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
         ["fribourg", "vaud", "neuchatel"],
-        hero_sub=f"Notre siège est à Romont, sous la loi fribourgeoise. Appelez-nous au {PHONE_DISP}.",
-        local_heading="Notre siège dans la Glâne, avec les mêmes règles que le canton",
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée Rue Pierre de Savoie 9 à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire à Romont et dans la Glâne.",
+        local_heading="Votre entreprise CVCS à Romont",
+    )
+
+    zone_page(
+        "vaud", "Vaud", "le canton de Vaud",
+        PAGE_TITLES["vaud"], META_DESCRIPTIONS["vaud"], ZONE_H1["vaud"],
+        p("Sopjani-tech Sàrl intervient depuis Romont dans tout le canton de Vaud, dont <a href=\"/lausanne/\">Lausanne</a> et <a href=\"/nyon/\">Nyon</a>, en construction neuve et en rénovation.") + p("Dans le canton de Vaud, la loi sur l'énergie (LVLEne, en vigueur dès le 1er janvier 2027) encadre le remplacement des chauffages fossiles et l'assainissement énergétique des bâtiments.") + p("Pour un remplacement de chauffage, Sopjani-tech Sàrl étudie votre bâtiment et prépare les éléments techniques de votre dossier."),
+        [
+            ("Sopjani-tech Sàrl intervient-elle dans tout le canton de Vaud ?", "Oui, depuis Romont, dans tout le canton de Vaud, y compris Lausanne et Nyon."),
+            ("Quelle loi encadre le remplacement d'un chauffage dans le canton de Vaud ?", "Dans le canton de Vaud, la loi sur l'énergie (LVLEne, en vigueur dès le 1er janvier 2027) encadre le remplacement des chauffages fossiles et l'assainissement énergétique des bâtiments."),
+            ("Qui prépare le dossier de mon projet ?", "Sopjani-tech Sàrl prépare les données techniques, fiches matériel et schémas utiles à la constitution de votre dossier d'autorisation ou de demande de subvention (déposé par vous, votre architecte ou votre bureau technique)."),
+            ("Des aides existent-elles dans le canton de Vaud ?", "Selon le canton et le bâtiment, certains travaux de chauffage ou de ventilation peuvent être éligibles aux aides du Programme Bâtiments ou de programmes cantonaux/communaux (sous réserve des conditions en vigueur et d'une demande déposée avant le début des travaux)."),
+            ("Le dépannage est-il assuré dans le canton de Vaud ?", f"Oui. Appelez le {PHONE_DISP}."),
+        ],
+        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
+        ["lausanne", "nyon", "geneve", "fribourg"],
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire dans tout le canton de Vaud.",
+        local_heading="Vos travaux CVCS dans le canton de Vaud",
+    )
+
+    zone_page(
+        "lausanne", "Lausanne", "Lausanne et environs",
+        PAGE_TITLES["lausanne"], META_DESCRIPTIONS["lausanne"], ZONE_H1["lausanne"],
+        p("Sopjani-tech Sàrl intervient à Lausanne pour les villas, les immeubles, les PPE et les locaux professionnels, en construction neuve et en rénovation.") + p("Lausanne dispose d'un réseau de chauffage à distance exploité par les Services industriels de Lausanne (SiL). Le raccordement dépend de la situation de votre bâtiment : renseignez-vous auprès des SiL.") + p("Les règles cantonales applicables sont présentées sur la page <a href=\"/vaud/\">Vaud</a>."),
+        [
+            ("Sopjani-tech Sàrl intervient-elle à Lausanne ?", "Oui, depuis Romont, pour le chauffage, la ventilation, la climatisation, le sanitaire et le dépannage."),
+            ("Mon immeuble peut-il être raccordé au chauffage à distance ?", "Cela dépend de la situation de votre bâtiment. Les Services industriels de Lausanne (SiL) vous renseignent sur le raccordement."),
+            ("Quelle loi s'applique à Lausanne ?", "La loi vaudoise sur l'énergie (LVLEne, en vigueur dès le 1er janvier 2027), qui encadre le remplacement des chauffages fossiles et l'assainissement énergétique des bâtiments."),
+            ("Installez-vous la climatisation à Lausanne ?", "Oui : climatisation split et multi-split, et pompes à chaleur air-air réversibles utilisant des fluides frigorigènes à faible PRG."),
+            ("Le dépannage est-il assuré à Lausanne ?", f"Oui. Appelez le {PHONE_DISP}."),
+        ],
+        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
+        ["nyon", "vaud", "geneve"],
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire à Lausanne et dans ses environs.",
+        local_heading="Vos travaux CVCS à Lausanne",
+    )
+
+    zone_page(
+        "nyon", "Nyon", "la région de Nyon",
+        PAGE_TITLES["nyon"], META_DESCRIPTIONS["nyon"], ZONE_H1["nyon"],
+        p("Sopjani-tech Sàrl intervient à Nyon et sur La Côte pour les villas, les immeubles, les PPE et les locaux professionnels, en construction neuve et en rénovation.") + p("Nyon développe un réseau thermique, ThermorésÔ. Le raccordement dépend de la situation de votre bâtiment : renseignez-vous auprès de la Ville de Nyon.") + p("Les règles cantonales applicables sont présentées sur la page <a href=\"/vaud/\">Vaud</a>."),
+        [
+            ("Sopjani-tech Sàrl intervient-elle à Nyon ?", "Oui, depuis Romont, à Nyon et sur La Côte."),
+            ("Quelle loi s'applique à Nyon ?", "La loi vaudoise sur l'énergie (LVLEne, en vigueur dès le 1er janvier 2027), qui encadre le remplacement des chauffages fossiles et l'assainissement énergétique des bâtiments."),
+            ("Installez-vous la climatisation à Nyon ?", "Oui : climatisation split et multi-split, et pompes à chaleur air-air réversibles utilisant des fluides frigorigènes à faible PRG."),
+            ("Proposez-vous un contrat d'entretien à Nyon ?", "Oui. L'entretien et le SAV sont convenus avec vous, avec une fréquence et des délais qui dépendent de votre installation."),
+            ("Le dépannage est-il assuré à Nyon ?", f"Oui. Appelez le {PHONE_DISP}."),
+        ],
+        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
+        ["geneve", "lausanne", "vaud"],
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de climatisation, de ventilation et de sanitaire à Nyon et sur La Côte.",
+        local_heading="Vos travaux CVCS à Nyon",
+    )
+
+    zone_page(
+        "geneve", "Genève", "la région de Genève",
+        PAGE_TITLES["geneve"], META_DESCRIPTIONS["geneve"], ZONE_H1["geneve"],
+        p("Sopjani-tech Sàrl intervient dans le canton de Genève pour les villas, les immeubles, les PPE et les locaux professionnels.") + p("À Genève, la loi sur l'énergie du 18 septembre 1986 (LEn, L 2 30) encadre les réseaux thermiques structurants (article 22). Dans la zone d'alimentation d'un réseau thermique structurant, l'autorité peut imposer le raccordement lors d'une demande d'autorisation de construire ou d'un changement d'installation de production de chaleur.") + p("Le raccordement peut être imposé si deux conditions sont réunies : il permet une utilisation plus rationnelle de l'énergie que les autres solutions, et il reste proportionné pour l'usager (art. 22 al. 6 LEn). Pour une sous-station d'une puissance thermique nominale inférieure à 50 kW, le raccordement est volontaire (art. 13P du règlement, REn).") + p("Sopjani-tech Sàrl vérifie avec vous ce qui s'applique à votre bâtiment avant de choisir un système."),
+        [
+            ("Sopjani-tech Sàrl intervient-elle à Genève ?", "Oui, depuis Romont, dans tout le canton de Genève."),
+            ("Mon bâtiment doit-il être raccordé à un réseau thermique ?", "Dans la zone d'alimentation d'un réseau thermique structurant, l'autorité peut imposer le raccordement lors d'une demande d'autorisation de construire ou d'un changement d'installation de production de chaleur (art. 22 al. 6 LEn). Pour une sous-station de moins de 50 kW, le raccordement est volontaire (art. 13P REn)."),
+            ("Installez-vous des pompes à chaleur à Genève ?", "Oui, Sopjani-tech Sàrl étudie, pose et met en service des pompes à chaleur, y compris en géothermie."),
+            ("Des aides existent-elles à Genève ?", "Selon le canton et le bâtiment, certains travaux de chauffage ou de ventilation peuvent être éligibles aux aides du Programme Bâtiments ou de programmes cantonaux/communaux (sous réserve des conditions en vigueur et d'une demande déposée avant le début des travaux)."),
+            ("Le dépannage est-il assuré à Genève ?", f"Oui. Appelez le {PHONE_DISP}."),
+        ],
+        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
+        ["vaud", "nyon", "lausanne"],
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire dans le canton de Genève.",
+        local_heading="Vos travaux CVCS à Genève",
+    )
+
+    zone_page(
+        "valais", "Valais", "le canton du Valais",
+        PAGE_TITLES["valais"], META_DESCRIPTIONS["valais"], ZONE_H1["valais"],
+        p("Sopjani-tech Sàrl intervient en Valais pour les villas, les chalets, les immeubles et les locaux professionnels, en construction neuve et en rénovation.") + p("En Valais, la loi cantonale sur l'énergie du 8 septembre 2023 (LcEne) est en vigueur depuis le 1er janvier 2025. Son article 38 fixe les exigences lors du remplacement d'un chauffage dans un bâtiment existant : les énergies renouvelables sont à privilégier ; à défaut, la part d'énergie non renouvelable pour le chauffage et l'eau chaude doit être réduite d'au moins 20 %. Les bâtiments classés D ou mieux au CECB en sont exemptés.") + p("Sopjani-tech Sàrl étudie avec vous la solution de remplacement qui convient à votre bâtiment."),
+        [
+            ("Sopjani-tech Sàrl intervient-elle en Valais ?", "Oui, depuis Romont, dans le Valais romand."),
+            ("Quelle loi s'applique au remplacement d'un chauffage en Valais ?", "La loi cantonale sur l'énergie du 8 septembre 2023 (LcEne), en vigueur depuis le 1er janvier 2025. Son article 38 demande de privilégier les énergies renouvelables ; à défaut, la part d'énergie non renouvelable pour le chauffage et l'eau chaude doit être réduite d'au moins 20 %. Les bâtiments classés D ou mieux au CECB en sont exemptés."),
+            ("Quels travaux Sopjani-tech Sàrl réalise-t-elle en Valais ?", "Chauffage, dont pompes à chaleur et géothermie, ventilation, climatisation, sanitaire avec traitement d'eau et adoucisseurs, thermostats, entretien et SAV."),
+            ("Des aides existent-elles en Valais ?", "Selon le canton et le bâtiment, certains travaux de chauffage ou de ventilation peuvent être éligibles aux aides du Programme Bâtiments ou de programmes cantonaux/communaux (sous réserve des conditions en vigueur et d'une demande déposée avant le début des travaux)."),
+            ("Le dépannage est-il assuré en Valais ?", f"Oui. Appelez le {PHONE_DISP}."),
+        ],
+        ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
+        ["geneve", "vaud", "fribourg"],
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire en Valais.",
+        local_heading="Vos travaux CVCS en Valais",
     )
 
     zone_page(
         "neuchatel", "Neuchâtel", "le canton de Neuchâtel",
         PAGE_TITLES["neuchatel"], META_DESCRIPTIONS["neuchatel"], ZONE_H1["neuchatel"],
-        pending("Neuchâtel")
-        + p(
-            "Le canton de Neuchâtel a adopté sa loi sur l'énergie (LCEn) le 1<sup>er</sup> septembre 2020. "
-            "Son règlement d'exécution (RELCEn) date du 17 mars 2021. Le service de l'énergie et de "
-            "l'environnement (SENE) applique la loi. Sauf disposition contraire, c'est aussi lui "
-            "qui accorde les dérogations."
-        )
-        + p(
-            "Le règlement prévoit deux climats de calcul. Quand la performance globale doit être "
-            "justifiée, on utilise les données de la station de Neuchâtel jusqu'à 800 mètres, et "
-            "celles de La Chaux-de-Fonds au-dessus. Un "
-            '<a href="/chauffage/">chauffage</a> que le chauffagiste a calculé pour le littoral ne convient donc pas pour un bâtiment des Montagnes. Cette règle figure à l\'article 16 du RELCEn. Sur les '
-            "pages Vaud et Valais, l'altitude compte aussi, mais aucun règlement n'y désigne deux stations."
-        )
-        + p(
-            "Les bâtiments ajoutent une deuxième contrainte. Depuis 2009, La Chaux-de-Fonds et "
-            "Le Locle sont inscrits au patrimoine mondial de l'UNESCO pour leur "
-            '<a href="https://www.ne.ch/themes/culture-et-patrimoine/decouvrir-le-patrimoine-cantonal-et-unesco/patrimoine-mondial-de-lunesco" '
-            'target="_blank" rel="noopener noreferrer">urbanisme horloger</a> : un plan en damier, '
-            "des logements et des ateliers conçus pour la lumière. Une unité extérieure, une grille de "
-            '<a href="/ventilation/">ventilation</a> ou un groupe de '
-            '<a href="/climatisation/">climatisation</a> visible doit aussi respecter ce patrimoine '
-            "protégé. Sur le littoral, la ville borde le lac et les immeubles sont plus ordinaires. "
-            "Pour savoir si nous intervenons dans votre commune, appelez-nous. Le SENE présente ses "
-            'missions sur <a href="https://www.ne.ch/autorites/ddte/sene" '
-            'target="_blank" rel="noopener noreferrer">sa page officielle</a>.'
-        )
-        + p(
-            "Les colonnes d'eau d'un immeuble du littoral ou d'un atelier des montagnes sont sur "
-            'la page <a href="/sanitaire/">sanitaire</a>. Une installation arrêtée se signale via le '
-            '<a href="/depannage-sav/">dépannage</a>, en précisant si le bâtiment est sous ou au-dessus de 800 mètres.'
-        )
-        + subsidy(
-            "Le SENE soutient les énergies renouvelables et traite les dérogations à la LCEn. "
-            "Nous n'indiquons pas les montants des aides ici. Demandez-les au service, "
-            "rue du Tombet 24 à Peseux."
-        ),
+        p("Sopjani-tech Sàrl intervient dans tout le canton de Neuchâtel, du littoral aux Montagnes, pour les villas, les immeubles, les PPE et les locaux professionnels.") + p("Dans le canton de Neuchâtel, la loi cantonale sur l'énergie du 1er septembre 2020 (LCEn) fixe les règles applicables aux bâtiments. Sopjani-tech Sàrl vérifie avec vous ce qui s'applique à votre projet."),
         [
-            (
-                "Pourquoi le règlement neuchâtelois cite-t-il deux stations météo ?",
-                "Pour la performance globale, l'article 16 du RELCEn impose les données de Neuchâtel "
-                "jusqu'à 800 mètres, et celles de La Chaux-de-Fonds au-dessus. Le calcul change avec "
-                "l'altitude : c'est la règle, pas un choix de notre part.",
-            ),
-            (
-                "L'inscription à l'UNESCO interdit-elle les installations techniques ?",
-                "Non. L'inscription de 2009 protège l'urbanisme horloger de La Chaux-de-Fonds et du Locle. "
-                "Elle ne remplace pas la LCEn. En revanche, l'aspect des équipements en façade ou en toiture "
-                "doit respecter ce patrimoine. Cela se règle au cas par cas dans le permis de construire. "
-                "Il n'y a pas d'interdiction générale.",
-            ),
+            ("Sopjani-tech Sàrl intervient-elle dans le canton de Neuchâtel ?", "Oui, depuis Romont, du littoral aux Montagnes neuchâteloises."),
+            ("Quels travaux Sopjani-tech Sàrl réalise-t-elle dans le canton de Neuchâtel ?", "Chauffage, dont pompes à chaleur et géothermie, ventilation, climatisation, sanitaire avec traitement d'eau et adoucisseurs, thermostats, entretien et SAV."),
+            ("Proposez-vous un contrat d'entretien ?", "Oui. L'entretien et le SAV sont convenus avec vous, avec une fréquence et des délais qui dépendent de votre installation."),
+            ("Quelle loi s'applique dans le canton de Neuchâtel ?", "La loi cantonale sur l'énergie du 1er septembre 2020 (LCEn)."),
+            ("Le dépannage est-il assuré dans le canton de Neuchâtel ?", f"Oui. Appelez le {PHONE_DISP}."),
         ],
         ["chauffage", "ventilation", "climatisation", "sanitaire", "depannage-sav"],
         ["vaud", "fribourg", "geneve"],
-        hero_sub=f"Le littoral, les Montagnes et la LCEn. Appelez-nous au {PHONE_DISP}.",
-        local_heading="Le littoral et les Montagnes, deux stations climatiques",
+        hero_sub="Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), installe, entretient et dépanne vos installations de chauffage, de ventilation, de climatisation et de sanitaire dans le canton de Neuchâtel.",
+        local_heading="Vos travaux CVCS dans le canton de Neuchâtel",
     )
+
+
 def legal_identity_block():
     return f"""<dl class="legal-meta">
   <div><dt>Raison sociale</dt><dd>{COMPANY_NAME}</dd></div>
   <div><dt>Forme juridique</dt><dd>Société à responsabilité limitée (Sàrl)</dd></div>
   <div><dt>Siège social</dt><dd>{ADDRESS_FULL}, Suisse</dd></div>
-  <div><dt>Numéro IDE (UID)</dt><dd>{COMPANY_UID}</dd></div>
+  <div><dt>Numéro IDE</dt><dd>{COMPANY_UID}</dd></div>
   <div><dt>Responsable de publication</dt><dd>{PUBLICATION_MANAGER}</dd></div>
   <div><dt>Téléphone</dt><dd><a href="tel:{PHONE}" class="track-phone">{PHONE_DISP}</a></dd></div>
-  <div><dt>Email</dt><dd><a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a></dd></div>
+  <div><dt>E-mail</dt><dd><a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a></dd></div>
 </dl>"""
 
 
@@ -3941,7 +3456,7 @@ def build_legal_pages():
     <h2 class="section-title">Éditeur du site</h2>
     {legal_identity_block()}
     <h3>Hébergement</h3>
-    <p>Ce site est hébergé par {HOST_NAME}, {HOST_ADDRESS}.</p>
+    <p>Ce site est hébergé par {HOST_NAME}, {HOST_ADDRESS}. Le réseau de diffusion et la protection du site sont assurés par Cloudflare, Inc.</p>
     <h3 id="propriete-intellectuelle">Propriété intellectuelle</h3>
     <p>L'ensemble des contenus présents sur ce site (textes, images, graphismes, logo, structure) est la propriété de {COMPANY_NAME} ou de ses partenaires, sauf mention contraire. Toute reproduction, représentation ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.</p>
     <p>Les photographies de réalisations publiées sur ce site sont protégées par le droit d'auteur ({IMAGE_COPYRIGHT_NOTICE}). Crédit photo : {COMPANY_NAME}. Pour demander une autorisation d'utilisation ou obtenir une licence, <a href="{IMAGE_ACQUIRE_LICENSE_URL}">contactez-nous</a>.</p>
@@ -3973,15 +3488,15 @@ def build_legal_pages():
         "Ce site ne dispose actuellement d'aucun outil de mesure d'audience tiers activé."
     )
     privacy_body = f"""
-{page_hero("Protection des données", "Politique de confidentialité", f"Comment {COMPANY_NAME} traite les données personnelles collectées via ce site, conformément à la loi suisse sur la protection des données (nLPD).", show_ctas=False)}
+{page_hero("Protection des données", "Politique de confidentialité", f"Comment {COMPANY_NAME} traite les données personnelles collectées via ce site, conformément à la loi fédérale sur la protection des données (LPD).", show_ctas=False)}
 <section class="content-section">
   <div class="container prose-block">
     <h2 class="section-title">Responsable du traitement</h2>
     {legal_identity_block()}
     <h3>Données collectées</h3>
-    <p>Nous pouvons traiter les catégories de données suivantes :</p>
+    <p>Sopjani-tech Sàrl peut traiter les catégories de données suivantes :</p>
     <ul class="bullet-list">
-      <li><strong>Formulaire de contact</strong> : nom, téléphone, adresse email, canton/commune, type de besoin et message que vous nous transmettez volontairement.</li>
+      <li><strong>Formulaire de contact</strong> : nom, téléphone, adresse e-mail, commune, type de travaux et message que vous transmettez volontairement.</li>
       <li><strong>Données de navigation</strong> : pages consultées, durée de visite, type d'appareil et navigateur, dans le cadre de la mesure d'audience si activée.</li>
       <li><strong>Données techniques</strong> : journaux serveur et cookies strictement nécessaires au fonctionnement du site.</li>
     </ul>
@@ -3993,6 +3508,7 @@ def build_legal_pages():
     <p>Les données peuvent être accessibles aux collaborateurs habilités de {COMPANY_NAME}, ainsi qu'à nos prestataires techniques dans la mesure nécessaire :</p>
     <ul class="bullet-list">
       <li><strong>{HOST_NAME}</strong> — hébergement du site ({HOST_ADDRESS}).</li>
+      <li><strong>Cloudflare, Inc.</strong> — réseau de diffusion et protection du site, qui traite l'adresse IP et les données techniques de connexion de chaque visiteur. <a href="https://www.cloudflare.com/fr-fr/privacypolicy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Cloudflare</a>.</li>
       <li><strong>FormSubmit</strong> — transmission sécurisée des messages du formulaire de contact vers {EMAIL}.</li>
       {"<li><strong>Google LLC</strong> — mesure d'audience via Google Analytics 4.</li>" if GA4_MEASUREMENT_ID else ""}
       <li><strong>Microsoft Clarity</strong> — mesure d'audience (pages consultées, clics, défilement). <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Microsoft</a>.</li>
@@ -4000,14 +3516,13 @@ def build_legal_pages():
     <h3>Durée de conservation</h3>
     <p>Les demandes de contact sont conservées le temps nécessaire au traitement de votre demande et au suivi commercial, puis archivées ou supprimées selon les obligations légales applicables. Les données de mesure d'audience sont conservées selon les paramètres configurés dans l'outil concerné.</p>
     <h3>Cookies et mesure d'audience</h3>
-    <p>{ga4_note}</p>
-    <p>Microsoft Clarity est chargé sur chaque page pour comprendre comment le site est utilisé (pages vues, clics, défilement). Microsoft peut déposer des cookies de mesure à cette fin.</p>
+    <p>Ce site peut utiliser Google Analytics 4 (ID de mesure : {GA4_MEASUREMENT_ID}) et Microsoft Clarity pour mesurer l'audience. Ces deux outils ne sont chargés qu'après un clic sur « Accepter » dans le bandeau cookies. Si vous cliquez sur « Refuser », aucun des deux n'est chargé.</p>
+    <p>Google peut traiter des données techniques (adresse IP anonymisée, pages consultées, type d'appareil, navigateur). Pour en savoir plus : <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">politique de confidentialité de Google</a>. Microsoft peut déposer des cookies de mesure à cette fin. Pour en savoir plus : <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">Politique de confidentialité de Microsoft</a>.</p>
     <p>Vous pouvez limiter le dépôt de cookies via les paramètres de votre navigateur. La désactivation de certains cookies peut affecter le fonctionnement du site.</p>
     <h3>Vos droits</h3>
-    <p>Conformément à la nLPD, vous disposez notamment d'un droit d'accès, de rectification et, le cas échéant, d'effacement de vos données personnelles, ainsi que du droit de vous opposer à certains traitements ou de demander leur limitation.</p>
-    <p>Pour exercer vos droits, contactez-nous à <a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a> ou par téléphone au <a href="tel:{PHONE}" class="track-phone">{PHONE_DISP}</a>. Vous pouvez également saisir le Préposé fédéral à la protection des données et à la transparence (PFPDT) en cas de litige.</p>
+    <p>Conformément à la LPD, vous disposez notamment d'un droit d'accès, de rectification et, le cas échéant, d'effacement de vos données personnelles, ainsi que du droit de vous opposer à certains traitements ou de demander leur limitation. Pour exercer vos droits, écrivez à <a href="mailto:{EMAIL}" class="track-email">{EMAIL}</a> ou appelez le <a href="tel:{PHONE}" class="track-phone">{PHONE_DISP}</a>. En cas de litige, vous pouvez aussi saisir le Préposé fédéral à la protection des données et à la transparence (PFPDT).</p>
     <h3>Sécurité</h3>
-    <p>Nous mettons en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données contre l'accès non autorisé, la perte ou la divulgation.</p>
+    <p>Sopjani-tech Sàrl met en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données contre l'accès non autorisé, la perte ou la divulgation.</p>
     <h3>Modifications</h3>
     <p>Cette politique peut être mise à jour pour refléter l'évolution du site ou de la réglementation. La version en vigueur est celle publiée sur cette page.</p>
     <p style="margin-top:28px;"><a href="/mentions-legales/" class="text-link">Mentions légales</a></p>
@@ -4224,10 +3739,11 @@ def build_404():
   <main class="page-404__main" aria-labelledby="page-h1">
     <p class="page-404__code" aria-hidden="true">404</p>
     <h1 id="page-h1" class="page-404__title">404 - Mauvais tuyau</h1>
-    <p class="page-404__sub">Résoudre les bugs informatiques n'est pas notre domaine. En revanche, pour la réparation et la maintenance de vos installations CVCS et systèmes Sprinkler, vous êtes au bon endroit.</p>
+    <p class="page-404__sub">Cette page n'existe pas ou a été déplacée. Revenez à l'accueil ou décrivez votre besoin à Sopjani-tech Sàrl.</p>
     <div class="page-404__ctas">
       <a href="/" class="btn page-404__btn page-404__btn--primary">Retourner à l'accueil</a>
-      <a href="/contact/" class="btn page-404__btn page-404__btn--secondary track-devis">Demander une intervention CVCS / Sprinkler</a>
+      <a href="/contact/" class="btn page-404__btn page-404__btn--secondary track-devis">Demander un devis</a>
+      <a href="tel:{PHONE}" class="btn page-404__btn page-404__btn--secondary track-phone">Appeler · {PHONE_DISP}</a>
     </div>
   </main>
 {footer()}
@@ -4296,7 +3812,7 @@ def build_realisations():
   <span class="label">{label}</span>
   <div class="rule"></div>
   <h2 class="section-title" id="real-{cat}">{label}</h2>
-  <p class="section-lead">Survolez ou touchez une photo pour l'agrandir. Faites défiler pour voir la suite.</p>
+  <p class="section-lead">Touchez ou survolez une photo pour lire sa légende.</p>
   {carousel}
 </div>"""
 
@@ -4326,7 +3842,7 @@ def build_realisations():
     )
     duo_san_spr = duo_section(
         ("sanitaire", "Sanitaire"),
-        ("sprinkler", "Sprinkler"),
+        ("sprinkler", "Sprinkler (montage en sous-traitance)"),
         "Sanitaire et sprinkler",
         alt=True,
     )
@@ -4334,14 +3850,13 @@ def build_realisations():
     body = f"""
 {page_hero(
         "Réalisations",
-        "Nos réalisations CVCS et sprinkler",
-        f"Projets réalisés par {COMPANY_NAME} en Suisse romande — photos de chantiers réels.",
+        "Nos réalisations en Suisse romande",
+        "Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR), présente ici des photos de ses chantiers de chauffage, de ventilation et de sanitaire, ainsi que des réseaux sprinkler montés en sous-traitance en Suisse romande.",
         image=hero_image_for("realisations"),
     )}
 <section class="content-section home-cases" id="cas-chantiers" aria-labelledby="cases-h2">
   <div class="container">
-    <h2 class="section-title" id="cases-h2">Cas chantiers</h2>
-    <p class="section-lead">Quelques interventions représentatives — titres concrets, photos prises sur site.</p>
+    <h2 class="section-title" id="cases-h2">Chantiers en bref</h2>
     {case_studies_grid(CASE_STUDIES, heading="h3")}
   </div>
 </section>
@@ -4349,7 +3864,7 @@ def build_realisations():
 {duo_san_spr}
 <p class="gallery-legal-note container"><a href="{IMAGE_LICENSE_URL}">Droits et utilisation des images</a> · {IMAGE_COPYRIGHT_NOTICE}</p>
 {trust_strip()}
-{cta_band()}"""
+{cta_band("Un projet comparable ?", f"Décrivez votre bâtiment et vos travaux, ou appelez le {PHONE_DISP}.")}"""
     crumbs = [("Accueil", "/"), ("Réalisations", "/realisations/")]
     title = PAGE_TITLES.get("realisations", f"Réalisations CVCS, sprinkler et sanitaire | {COMPANY_NAME}")
     desc = META_DESCRIPTIONS.get("realisations", f"Réalisations de {COMPANY_NAME} en Suisse romande : installations sprinkler, ventilation et tuyauterie sanitaire. Photos de chantiers réels.")
@@ -4377,7 +3892,7 @@ def build_sitemap_page():
         blocks += f'<div class="sitemap-section"><h2 class="section-title">{sec_title}</h2><ul class="sitemap-list">{items}</ul></div>'
         all_links.extend(links)
     body = f"""
-{page_hero("Navigation", "Plan du site", f"Accès direct à toutes les pages de {COMPANY_NAME} : prestations, zones d'intervention et informations de contact.", show_ctas=False)}
+{page_hero("Navigation", "Plan du site", "Toutes les pages du site de Sopjani-tech Sàrl, entreprise CVCS basée à Romont (FR).", show_ctas=False)}
 <section class="content-section">
   <div class="container sitemap-grid">{blocks}</div>
 </section>"""
@@ -4726,11 +4241,7 @@ document.querySelectorAll('.track-form').forEach(form => {
       return;
     } catch (err) {
       if (feedback) {
-        if (err && err.message === 'activation') {
-          feedback.textContent = 'Le formulaire n’est pas encore activé. Ouvrez la boîte info@sopjanitech.ch (et les indésirables), cherchez l’e-mail FormSubmit « Activate Form », puis cliquez le lien. Ensuite renvoyez une demande.';
-        } else {
-          feedback.textContent = 'Envoi impossible pour le moment. Appelez-nous au +41\u00a079\u00a0932\u00a068\u00a062 ou écrivez à info@sopjanitech.ch.';
-        }
+        feedback.textContent = '__FORM_FAIL__';
         feedback.hidden = false;
       }
     } finally {
@@ -4753,7 +4264,9 @@ document.querySelectorAll('.contact-form--short').forEach(form => {
       clim: 'Climatisation',
       sanitaire: 'Sanitaire',
       depannage: 'Dépannage',
-      sprinkler: 'Sprinkler / protection incendie (sous-traitance)',
+      entretien: 'Entretien ou SAV',
+      sav: 'Entretien ou SAV',
+      sprinkler: 'Sprinkler (sous-traitance)',
     };
     const needKey = (params.get('need') || '').toLowerCase();
     if (needMap[needKey]) {
@@ -4939,7 +4452,14 @@ document.querySelectorAll('.track-google').forEach(el => {
   });
 })();
 """
-    js = js_head + ga4_js + js_cookie + js_tail
+    form_fail = (
+        "L'envoi du formulaire n'a pas abouti. Appelez-nous au "
+        + PHONE_DISP
+        + " ou écrivez à "
+        + EMAIL
+        + "."
+    )
+    js = js_head + ga4_js + js_cookie + js_tail.replace("__FORM_FAIL__", form_fail.replace("'", "\\'"))
     (ROOT / "js" / "main.js").write_text(js, encoding="utf-8")
 
 
