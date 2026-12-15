@@ -314,11 +314,7 @@ document.querySelectorAll('.track-form').forEach(form => {
       return;
     } catch (err) {
       if (feedback) {
-        if (err && err.message === 'activation') {
-          feedback.textContent = 'Le formulaire n’est pas encore activé. Ouvrez la boîte info@sopjanitech.ch (et les indésirables), cherchez l’e-mail FormSubmit « Activate Form », puis cliquez le lien. Ensuite renvoyez une demande.';
-        } else {
-          feedback.textContent = 'Envoi impossible pour le moment. Appelez-nous au +41 79 932 68 62 ou écrivez à info@sopjanitech.ch.';
-        }
+        feedback.textContent = 'L\'envoi du formulaire n\'a pas abouti. Appelez-nous au +41 79 932 68 62 ou écrivez à info@sopjanitech.ch.';
         feedback.hidden = false;
       }
     } finally {
@@ -341,7 +337,9 @@ document.querySelectorAll('.contact-form--short').forEach(form => {
       clim: 'Climatisation',
       sanitaire: 'Sanitaire',
       depannage: 'Dépannage',
-      sprinkler: 'Sprinkler / protection incendie (sous-traitance)',
+      entretien: 'Entretien ou SAV',
+      sav: 'Entretien ou SAV',
+      sprinkler: 'Sprinkler (sous-traitance)',
     };
     const needKey = (params.get('need') || '').toLowerCase();
     if (needMap[needKey]) {
